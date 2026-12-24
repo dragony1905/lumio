@@ -10,6 +10,7 @@ import com.dragony.faturatakibi.ui.MainActivity as FaturaMainActivity
 import com.dragony.ilachatirlatici.ui.MainActivity as IlacMainActivity
 import com.cagri.titresim.MainActivity as BuzzlyMainActivity
 import com.dragony.sesyukseltici.MainActivity as BoosterMainActivity
+import com.orbit.game.MainActivity as OrbitMainActivity
 
 /** One mini app shown as a card on the home screen. */
 data class LumioModule(
@@ -26,6 +27,15 @@ data class LumioModule(
 object Modules {
 
     val all: List<LumioModule> = listOf(
+        LumioModule(
+            id = "orbit",
+            title = R.string.lumio_mod_orbit_title,
+            subtitle = R.string.lumio_mod_orbit_subtitle,
+            icon = R.drawable.lumio_ic_orbit,
+            gradientStart = 0xFFF97316.toInt(),
+            gradientEnd = 0xFF06B6D4.toInt(),
+            open = { ctx -> Intent(ctx, OrbitMainActivity::class.java) },
+        ),
         LumioModule(
             id = "ilac",
             title = R.string.lumio_mod_ilac_title,

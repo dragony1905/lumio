@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Profil fotoğrafı: yalnızca uygulama önbelleğindeki dönüştürülmüş fotoğraf klasörü -->
+<paths>
+    <cache-path name="photo" path="photo/" />
+    <!-- 3.4: paylaşılan skor kartı -->
+    <cache-path name="share" path="share/" />
+</paths>

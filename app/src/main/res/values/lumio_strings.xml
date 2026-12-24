@@ -87,4 +87,6 @@
     <string name="lumio_account_err_google_config">Google sign-in is not set up in this version yet. You can sign in with your username and password.</string>
     <string name="lumio_account_err_google_failed">Google sign-in did not work. Please try again.</string>
     <string name="lumio_account_err_google_none">No Google account was found on this device.</string>
+    <string name="lumio_mod_orbit_title">ORBİT</string>
+    <string name="lumio_mod_orbit_subtitle">Ring puzzle game</string>
 </resources>

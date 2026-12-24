@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- İnternet: çevrim içi hesap, sıralama ve arkadaşlar için; oyun internetsiz de çalışır -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Oyundaki titreşim geri bildirimi -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Orbit"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|keyboard|uiMode|smallestScreenSize"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Profil fotoğrafı ve skor kartı paylaşımı (oyun uygulama önbelleğindeki dosyayı içerik adresiyle verir) -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.photos"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/orbit_photo_paths" />
+        </provider>
+    </application>
+</manifest>

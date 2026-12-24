@@ -82,4 +82,6 @@
     <string name="lumio_account_err_google_config">Google ile giriş bu sürümde henüz ayarlanmadı. Kullanıcı adı ve şifreyle giriş yapabilirsin.</string>
     <string name="lumio_account_err_google_failed">Google ile giriş yapılamadı. Lütfen tekrar dene.</string>
     <string name="lumio_account_err_google_none">Bu cihazda Google hesabı bulunamadı.</string>
+    <string name="lumio_mod_orbit_title">ORBİT</string>
+    <string name="lumio_mod_orbit_subtitle">Halka bulmaca oyunu</string>
 </resources>
