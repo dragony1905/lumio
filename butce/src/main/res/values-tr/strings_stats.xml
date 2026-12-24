@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="butce_st_empty_emoji">📊</string>
+    <string name="butce_st_empty_title">Henüz grafik yok</string>
+    <string name="butce_st_empty_sub_expense">%s döneminde henüz harcama yok. Birkaç tane ekle, grafiklerin burada belirsin.</string>
+    <string name="butce_st_empty_sub_income">%s döneminde henüz gelir kaydı yok.</string>
+    <string name="butce_st_empty_add">Kayıt ekle</string>
+    <string name="butce_st_donut_title">Kategoriye göre</string>
+    <string name="butce_st_donut_title_expense">Paran nereye gitti</string>
+    <string name="butce_st_donut_title_income">Paran nereden geldi</string>
+    <string name="butce_st_donut_sub_expense">harcandı</string>
+    <string name="butce_st_donut_sub_income">kazanıldı</string>
+    <string name="butce_st_donut_cd">Kategoriye göre: %s</string>
+    <string name="butce_st_others">Diğerleri</string>
+    <string name="butce_st_bar_title">Son 6 dönem</string>
+    <string name="butce_st_bar_cd">Son 6 dönem: %s</string>
+    <string name="butce_st_bar_avg">%1$d dönem ortalaması · %2$s</string>
+    <string name="butce_st_insights_title">Göze çarpanlar</string>
+    <string name="butce_st_ins_daily">Günlük ortalama</string>
+    <plurals name="butce_st_ins_days">
+        <item quantity="one">%d gün üzerinden</item>
+        <item quantity="other">%d gün üzerinden</item>
+    </plurals>
+    <string name="butce_st_ins_top">En büyük kategori</string>
+    <string name="butce_st_ins_change">Önceki döneme göre</string>
+    <string name="butce_st_ins_prev">Önceki dönem %s</string>
+    <string name="butce_st_ins_no_prev">Önceki dönemde kayıt yok</string>
+    <string name="butce_st_ins_biggest_expense">En büyük harcama</string>
+    <string name="butce_st_ins_biggest_income">En büyük gelir</string>
+    <string name="butce_st_ins_dash">—</string>
+    <string name="butce_st_pair">%1$s · %2$s</string>
+</resources>

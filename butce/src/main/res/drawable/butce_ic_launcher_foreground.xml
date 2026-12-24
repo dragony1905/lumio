@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Budget ring (70%) with an up arrow. Kept well inside the 66dp safe zone (21..87). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- soft shadow under the ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,38.5a18,18 0 1 1 0,36a18,18 0 1 1 0,-36z"
+        android:strokeWidth="8"
+        android:strokeColor="#2E064E3B" />
+    <!-- track -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,36a18,18 0 1 1 0,36a18,18 0 1 1 0,-36z"
+        android:strokeWidth="7"
+        android:strokeColor="#59FFFFFF" />
+    <!-- progress arc: from 12 o'clock clockwise -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,36A18,18 0 1 1 36.88,59.56"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <!-- knob at the end of the arc -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36.88,54.16a5.4,5.4 0 1 1 0,10.8a5.4,5.4 0 1 1 0,-10.8z" />
+    <path
+        android:fillColor="#FF0F766E"
+        android:pathData="M36.88,57.36a2.2,2.2 0 1 1 0,4.4a2.2,2.2 0 1 1 0,-4.4z" />
+    <!-- up arrow -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,62V47M48.4,52.4L54,46.8L59.6,52.4"
+        android:strokeWidth="3.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

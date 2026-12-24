@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- List screen: blobs behind, a scrolling column (header, search, tabs, cards),
+     a floating glass + button and an "undo" pill. Cards are built in MainActivity. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/notlar_main_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.dragony.notlar.ui.NotlarBlobsView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/notlar_main_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/notlar_main_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Notlar.Text.LargeTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:accessibilityHeading="true"
+                        android:text="@string/notlar_title" />
+
+                    <TextView
+                        android:id="@+id/notlar_main_subtitle"
+                        style="@style/Notlar.Text.Muted"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/notlar_main_settings"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:clickable="true"
+                    android:contentDescription="@string/notlar_set_title"
+                    android:focusable="true"
+                    android:padding="11dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/notlar_ic_settings"
+                    app:tint="?attr/notlar_textPrimary" />
+            </LinearLayout>
+
+            <!-- Search -->
+            <LinearLayout
+                android:id="@+id/notlar_main_search_box"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="18dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="14dp"
+                android:paddingEnd="6dp">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/notlar_ic_search"
+                    app:tint="?attr/notlar_textMuted" />
+
+                <EditText
+                    android:id="@+id/notlar_main_search"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:fontFamily="@font/inter_regular"
+                    android:hint="@string/notlar_search_hint"
+                    android:imeOptions="actionSearch"
+                    android:importantForAutofill="no"
+                    android:includeFontPadding="false"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:textColor="?attr/notlar_textPrimary"
+                    android:textColorHint="?attr/notlar_textMuted"
+                    android:textSize="16sp" />
+
+                <ImageView
+                    android:id="@+id/notlar_main_search_clear"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:clickable="true"
+                    android:contentDescription="@string/notlar_search_clear"
+                    android:focusable="true"
+                    android:padding="9dp"
+                    android:src="@drawable/notlar_ic_close"
+                    android:visibility="gone"
+                    app:tint="?attr/notlar_textMuted" />
+            </LinearLayout>
+
+            <com.dragony.notlar.ui.NotlarSegmentedControl
+                android:id="@+id/notlar_main_tabs"
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginTop="12dp" />
+
+            <LinearLayout
+                android:id="@+id/notlar_main_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:animateLayoutChanges="false"
+                android:orientation="vertical" />
+
+            <!-- Empty state -->
+            <LinearLayout
+                android:id="@+id/notlar_main_empty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="64dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <FrameLayout
+                    android:id="@+id/notlar_main_empty_tile"
+                    android:layout_width="76dp"
+                    android:layout_height="76dp"
+                    android:importantForAccessibility="no">
+
+                    <ImageView
+                        android:id="@+id/notlar_main_empty_icon"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/notlar_ic_note" />
+                </FrameLayout>
+
+                <TextView
+                    android:id="@+id/notlar_main_empty_title"
+                    style="@style/Notlar.Text.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:id="@+id/notlar_main_empty_text"
+                    style="@style/Notlar.Text.Muted"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="24dp"
+                    android:gravity="center"
+                    android:lineSpacingExtra="3dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Undo pill after a delete -->
+    <LinearLayout
+        android:id="@+id/notlar_main_undo"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingEnd="6dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/notlar_main_undo_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_medium"
+            android:includeFontPadding="false"
+            android:textColor="?attr/notlar_textPrimary"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/notlar_main_undo_button"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginStart="12dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="@font/inter_semibold"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="@string/notlar_undo"
+            android:textColor="?attr/notlar_accent"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <!-- Floating glass + button -->
+    <FrameLayout
+        android:id="@+id/notlar_main_fab"
+        android:layout_width="62dp"
+        android:layout_height="62dp"
+        android:layout_gravity="bottom|end"
+        android:clickable="true"
+        android:contentDescription="@string/notlar_new"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:src="@drawable/notlar_ic_plus_line"
+            app:tint="#FFFFFFFF" />
+    </FrameLayout>
+</FrameLayout>

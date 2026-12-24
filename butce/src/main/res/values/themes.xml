@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ===================== App theme =====================
+         Default palette = violet glass. At runtime ThemeManager.apply() adds one
+         ThemeOverlay.Butce.Accent.* and, for the plain modes, ThemeOverlay.Butce.Surface.*.
+         Switchable colors are theme attributes (res/values/attrs.xml): use ?attr/... in XML. -->
+    <style name="Theme.Butce" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/butce_md_primary</item>
+        <item name="colorOnPrimary">@color/butce_md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/butce_md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/butce_md_on_primary_container</item>
+        <item name="colorSecondary">@color/butce_md_secondary</item>
+        <item name="colorOnSecondary">@color/butce_md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/butce_md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/butce_md_on_secondary_container</item>
+        <item name="colorTertiary">@color/butce_md_tertiary</item>
+        <item name="colorOnTertiary">@color/butce_md_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/butce_md_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/butce_md_on_tertiary_container</item>
+        <item name="colorError">@color/butce_md_error</item>
+        <item name="colorOnError">@color/butce_md_on_error</item>
+        <item name="colorErrorContainer">@color/butce_md_error_container</item>
+        <item name="colorOnErrorContainer">@color/butce_md_on_error_container</item>
+        <item name="android:colorBackground">@color/butce_md_background</item>
+        <item name="colorOnBackground">@color/butce_md_on_background</item>
+        <item name="colorSurface">@color/butce_md_surface</item>
+        <item name="colorOnSurface">@color/butce_md_on_surface</item>
+        <item name="colorSurfaceVariant">@color/butce_md_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/butce_md_on_surface_variant</item>
+        <item name="colorOutline">@color/butce_md_outline</item>
+        <item name="colorOutlineVariant">@color/butce_md_outline_variant</item>
+        <item name="colorSurfaceInverse">@color/butce_md_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/butce_md_inverse_on_surface</item>
+        <item name="colorPrimaryInverse">@color/butce_md_inverse_primary</item>
+
+        <!-- Switchable app colors (see attrs.xml) -->
+        <item name="butce_glassFill">@color/butce_glass_fill</item>
+        <item name="butce_glassFillStrong">@color/butce_glass_fill_strong</item>
+        <item name="butce_glassStroke">@color/butce_glass_stroke</item>
+        <item name="butce_glassSheen">@color/butce_glass_sheen</item>
+        <item name="butce_glassTint">@color/butce_glass_tint</item>
+        <item name="butce_glassDialog">@color/butce_glass_dialog</item>
+        <item name="butce_glassPressed">@color/butce_glass_pressed</item>
+        <item name="butce_glassField">@color/butce_glass_fill</item>
+        <item name="butce_blob1">@color/butce_blob_1</item>
+        <item name="butce_blob2">@color/butce_blob_2</item>
+        <item name="butce_blob3">@color/butce_blob_3</item>
+        <item name="butce_blob4">@color/butce_blob_4</item>
+        <item name="butce_bgTop">@color/butce_bg_top</item>
+        <item name="butce_bgMid">@color/butce_bg_mid</item>
+        <item name="butce_bgBottom">@color/butce_bg_bottom</item>
+        <item name="butce_showGlassBlobs">true</item>
+        <item name="butce_textMuted">@color/butce_text_muted</item>
+        <item name="butce_brandColor">@color/butce_brand</item>
+        <item name="butce_brandColor2">@color/butce_brand_2</item>
+        <item name="butce_brandColorLight">@color/butce_brand_light</item>
+        <item name="butce_onBrand">@color/butce_on_brand</item>
+        <item name="butce_statusPaid">@color/butce_status_paid</item>
+        <item name="butce_statusDue">@color/butce_status_due</item>
+        <item name="butce_statusOverdue">@color/butce_status_overdue</item>
+        <item name="butce_statusUpcoming">@color/butce_status_upcoming</item>
+        <item name="butce_chartTrack">@color/butce_chart_track</item>
+        <item name="butce_chartBarInactive">@color/butce_chart_bar_inactive</item>
+        <item name="butce_chartAccent">@color/butce_accent</item>
+
+        <!-- Inter everywhere: plain TextViews via the theme, Material components via text appearances -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.Butce.DisplayLarge</item>
+        <item name="textAppearanceDisplayMedium">@style/TextAppearance.Butce.DisplayMedium</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.Butce.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Butce.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Butce.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Butce.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Butce.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Butce.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Butce.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Butce.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Butce.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Butce.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Butce.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Butce.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Butce.LabelSmall</item>
+
+        <!-- Liquid Glass: gradient window, fully transparent system bars (edge-to-edge) -->
+        <item name="android:windowBackground">@drawable/butce_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/butce_light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/butce_light_bars</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+
+        <item name="materialCardViewStyle">@style/Butce.Card</item>
+        <item name="shapeAppearanceCornerLarge">@style/Butce.Shape.Large</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Butce.Shape.ExtraLarge</item>
+        <item name="materialAlertDialogTheme">@style/Butce.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/Butce.BottomSheet</item>
+        <item name="toolbarStyle">@style/Butce.Toolbar</item>
+    </style>
+
+    <!-- ===================== Accent overlays ===================== -->
+    <style name="ThemeOverlay.Butce.Accent.Violet" parent="">
+        <item name="colorPrimary">@color/butce_acc_violet_primary</item>
+        <item name="colorOnPrimary">@color/butce_acc_violet_on_primary</item>
+        <item name="colorPrimaryContainer">@color/butce_acc_violet_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/butce_acc_violet_on_primary_container</item>
+        <item name="colorSecondary">@color/butce_acc_violet_secondary</item>
+        <item name="colorSecondaryContainer">@color/butce_acc_violet_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/butce_acc_violet_on_primary_container</item>
+        <item name="butce_brandColor">@color/butce_acc_violet_brand</item>
+        <item name="butce_brandColor2">@color/butce_acc_violet_brand_2</item>
+        <item name="butce_brandColorLight">@color/butce_acc_violet_brand_light</item>
+        <item name="butce_onBrand">@color/butce_acc_violet_on_brand</item>
+        <item name="butce_glassTint">@color/butce_acc_violet_glass_tint</item>
+        <item name="butce_chartBarInactive">@color/butce_acc_violet_bar_inactive</item>
+        <item name="butce_blob1">@color/butce_acc_violet_blob_1</item>
+        <item name="butce_blob2">@color/butce_acc_violet_blob_2</item>
+        <item name="butce_blob3">@color/butce_acc_violet_blob_3</item>
+        <item name="butce_blob4">@color/butce_acc_violet_blob_4</item>
+        <item name="butce_bgTop">@color/butce_acc_violet_bg_top</item>
+        <item name="butce_bgMid">@color/butce_acc_violet_bg_mid</item>
+        <item name="butce_bgBottom">@color/butce_acc_violet_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Butce.Accent.Ocean" parent="">
+        <item name="colorPrimary">@color/butce_acc_ocean_primary</item>
+        <item name="colorOnPrimary">@color/butce_acc_ocean_on_primary</item>
+        <item name="colorPrimaryContainer">@color/butce_acc_ocean_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/butce_acc_ocean_on_primary_container</item>
+        <item name="colorSecondary">@color/butce_acc_ocean_secondary</item>
+        <item name="colorSecondaryContainer">@color/butce_acc_ocean_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/butce_acc_ocean_on_primary_container</item>
+        <item name="butce_brandColor">@color/butce_acc_ocean_brand</item>
+        <item name="butce_brandColor2">@color/butce_acc_ocean_brand_2</item>
+        <item name="butce_brandColorLight">@color/butce_acc_ocean_brand_light</item>
+        <item name="butce_onBrand">@color/butce_acc_ocean_on_brand</item>
+        <item name="butce_glassTint">@color/butce_acc_ocean_glass_tint</item>
+        <item name="butce_chartBarInactive">@color/butce_acc_ocean_bar_inactive</item>
+        <item name="butce_blob1">@color/butce_acc_ocean_blob_1</item>
+        <item name="butce_blob2">@color/butce_acc_ocean_blob_2</item>
+        <item name="butce_blob3">@color/butce_acc_ocean_blob_3</item>
+        <item name="butce_blob4">@color/butce_acc_ocean_blob_4</item>
+        <item name="butce_bgTop">@color/butce_acc_ocean_bg_top</item>
+        <item name="butce_bgMid">@color/butce_acc_ocean_bg_mid</item>
+        <item name="butce_bgBottom">@color/butce_acc_ocean_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Butce.Accent.Mint" parent="">
+        <item name="colorPrimary">@color/butce_acc_mint_primary</item>
+        <item name="colorOnPrimary">@color/butce_acc_mint_on_primary</item>
+        <item name="colorPrimaryContainer">@color/butce_acc_mint_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/butce_acc_mint_on_primary_container</item>
+        <item name="colorSecondary">@color/butce_acc_mint_secondary</item>
+        <item name="colorSecondaryContainer">@color/butce_acc_mint_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/butce_acc_mint_on_primary_container</item>
+        <item name="butce_brandColor">@color/butce_acc_mint_brand</item>
+        <item name="butce_brandColor2">@color/butce_acc_mint_brand_2</item>
+        <item name="butce_brandColorLight">@color/butce_acc_mint_brand_light</item>
+        <item name="butce_onBrand">@color/butce_acc_mint_on_brand</item>
+        <item name="butce_glassTint">@color/butce_acc_mint_glass_tint</item>
+        <item name="butce_chartBarInactive">@color/butce_acc_mint_bar_inactive</item>
+        <item name="butce_blob1">@color/butce_acc_mint_blob_1</item>
+        <item name="butce_blob2">@color/butce_acc_mint_blob_2</item>
+        <item name="butce_blob3">@color/butce_acc_mint_blob_3</item>
+        <item name="butce_blob4">@color/butce_acc_mint_blob_4</item>
+        <item name="butce_bgTop">@color/butce_acc_mint_bg_top</item>
+        <item name="butce_bgMid">@color/butce_acc_mint_bg_mid</item>
+        <item name="butce_bgBottom">@color/butce_acc_mint_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Butce.Accent.Sunset" parent="">
+        <item name="colorPrimary">@color/butce_acc_sunset_primary</item>
+        <item name="colorOnPrimary">@color/butce_acc_sunset_on_primary</item>
+        <item name="colorPrimaryContainer">@color/butce_acc_sunset_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/butce_acc_sunset_on_primary_container</item>
+        <item name="colorSecondary">@color/butce_acc_sunset_secondary</item>
+        <item name="colorSecondaryContainer">@color/butce_acc_sunset_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/butce_acc_sunset_on_primary_container</item>
+        <item name="butce_brandColor">@color/butce_acc_sunset_brand</item>
+        <item name="butce_brandColor2">@color/butce_acc_sunset_brand_2</item>
+        <item name="butce_brandColorLight">@color/butce_acc_sunset_brand_light</item>
+        <item name="butce_onBrand">@color/butce_acc_sunset_on_brand</item>
+        <item name="butce_glassTint">@color/butce_acc_sunset_glass_tint</item>
+        <item name="butce_chartBarInactive">@color/butce_acc_sunset_bar_inactive</item>
+        <item name="butce_chartAccent">@color/butce_acc_sunset_chart_accent</item>
+        <item name="butce_blob1">@color/butce_acc_sunset_blob_1</item>
+        <item name="butce_blob2">@color/butce_acc_sunset_blob_2</item>
+        <item name="butce_blob3">@color/butce_acc_sunset_blob_3</item>
+        <item name="butce_blob4">@color/butce_acc_sunset_blob_4</item>
+        <item name="butce_bgTop">@color/butce_acc_sunset_bg_top</item>
+        <item name="butce_bgMid">@color/butce_acc_sunset_bg_mid</item>
+        <item name="butce_bgBottom">@color/butce_acc_sunset_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Butce.Accent.Rose" parent="">
+        <item name="colorPrimary">@color/butce_acc_rose_primary</item>
+        <item name="colorOnPrimary">@color/butce_acc_rose_on_primary</item>
+        <item name="colorPrimaryContainer">@color/butce_acc_rose_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/butce_acc_rose_on_primary_container</item>
+        <item name="colorSecondary">@color/butce_acc_rose_secondary</item>
+        <item name="colorSecondaryContainer">@color/butce_acc_rose_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/butce_acc_rose_on_primary_container</item>
+        <item name="butce_brandColor">@color/butce_acc_rose_brand</item>
+        <item name="butce_brandColor2">@color/butce_acc_rose_brand_2</item>
+        <item name="butce_brandColorLight">@color/butce_acc_rose_brand_light</item>
+        <item name="butce_onBrand">@color/butce_acc_rose_on_brand</item>
+        <item name="butce_glassTint">@color/butce_acc_rose_glass_tint</item>
+        <item name="butce_chartBarInactive">@color/butce_acc_rose_bar_inactive</item>
+        <item name="butce_blob1">@color/butce_acc_rose_blob_1</item>
+        <item name="butce_blob2">@color/butce_acc_rose_blob_2</item>
+        <item name="butce_blob3">@color/butce_acc_rose_blob_3</item>
+        <item name="butce_blob4">@color/butce_acc_rose_blob_4</item>
+        <item name="butce_bgTop">@color/butce_acc_rose_bg_top</item>
+        <item name="butce_bgMid">@color/butce_acc_rose_bg_mid</item>
+        <item name="butce_bgBottom">@color/butce_acc_rose_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Butce.Accent.Graphite" parent="">
+        <item name="colorPrimary">@color/butce_acc_graphite_primary</item>
+        <item name="colorOnPrimary">@color/butce_acc_graphite_on_primary</item>
+        <item name="colorPrimaryContainer">@color/butce_acc_graphite_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/butce_acc_graphite_on_primary_container</item>
+        <item name="colorSecondary">@color/butce_acc_graphite_secondary</item>
+        <item name="colorSecondaryContainer">@color/butce_acc_graphite_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/butce_acc_graphite_on_primary_container</item>
+        <item name="butce_brandColor">@color/butce_acc_graphite_brand</item>
+        <item name="butce_brandColor2">@color/butce_acc_graphite_brand_2</item>
+        <item name="butce_brandColorLight">@color/butce_acc_graphite_brand_light</item>
+        <item name="butce_onBrand">@color/butce_acc_graphite_on_brand</item>
+        <item name="butce_glassTint">@color/butce_acc_graphite_glass_tint</item>
+        <item name="butce_chartBarInactive">@color/butce_acc_graphite_bar_inactive</item>
+        <item name="butce_blob1">@color/butce_acc_graphite_blob_1</item>
+        <item name="butce_blob2">@color/butce_acc_graphite_blob_2</item>
+        <item name="butce_blob3">@color/butce_acc_graphite_blob_3</item>
+        <item name="butce_blob4">@color/butce_acc_graphite_blob_4</item>
+        <item name="butce_bgTop">@color/butce_acc_graphite_bg_top</item>
+        <item name="butce_bgMid">@color/butce_acc_graphite_bg_mid</item>
+        <item name="butce_bgBottom">@color/butce_acc_graphite_bg_bottom</item>
+    </style>
+
+    <!-- ===================== Surface overlays (plain modes) ===================== -->
+    <!-- Pure black: OLED black window, solid near-black cards with a hairline edge, no blobs -->
+    <style name="ThemeOverlay.Butce.Surface.Black" parent="">
+        <item name="android:windowBackground">@color/butce_sb_window</item>
+        <item name="android:colorBackground">@color/butce_sb_window</item>
+        <item name="colorOnBackground">@color/butce_sb_on_surface</item>
+        <item name="colorSurface">@color/butce_sb_surface</item>
+        <item name="colorOnSurface">@color/butce_sb_on_surface</item>
+        <item name="colorSurfaceVariant">@color/butce_sb_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/butce_sb_on_surface_variant</item>
+        <item name="colorOutline">@color/butce_sb_outline</item>
+        <item name="colorOutlineVariant">@color/butce_sb_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/butce_sb_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/butce_sb_container_low</item>
+        <item name="colorSurfaceContainer">@color/butce_sb_container</item>
+        <item name="colorSurfaceContainerHigh">@color/butce_sb_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/butce_sb_container_highest</item>
+        <item name="colorSurfaceInverse">@color/butce_sb_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/butce_sb_inverse_on_surface</item>
+        <item name="butce_glassFill">@color/butce_sb_card</item>
+        <item name="butce_glassFillStrong">@color/butce_sb_card_strong</item>
+        <item name="butce_glassStroke">@color/butce_sb_stroke</item>
+        <item name="butce_glassSheen">@color/butce_no_blob</item>
+        <item name="butce_glassDialog">@color/butce_sb_dialog</item>
+        <item name="butce_glassPressed">@color/butce_sb_pressed</item>
+        <item name="butce_glassField">@color/butce_sb_field</item>
+        <item name="butce_textMuted">@color/butce_sb_text_muted</item>
+        <item name="butce_chartTrack">@color/butce_sb_chart_track</item>
+        <item name="butce_blob1">@color/butce_no_blob</item>
+        <item name="butce_blob2">@color/butce_no_blob</item>
+        <item name="butce_blob3">@color/butce_no_blob</item>
+        <item name="butce_blob4">@color/butce_no_blob</item>
+        <item name="butce_bgTop">@color/butce_sb_window</item>
+        <item name="butce_bgMid">@color/butce_sb_window</item>
+        <item name="butce_bgBottom">@color/butce_sb_window</item>
+        <item name="butce_showGlassBlobs">false</item>
+    </style>
+
+    <!-- Pure white: white window, solid light-gray cards with a hairline edge, no blobs -->
+    <style name="ThemeOverlay.Butce.Surface.White" parent="">
+        <item name="android:windowBackground">@color/butce_sw_window</item>
+        <item name="android:colorBackground">@color/butce_sw_window</item>
+        <item name="colorOnBackground">@color/butce_sw_on_surface</item>
+        <item name="colorSurface">@color/butce_sw_surface</item>
+        <item name="colorOnSurface">@color/butce_sw_on_surface</item>
+        <item name="colorSurfaceVariant">@color/butce_sw_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/butce_sw_on_surface_variant</item>
+        <item name="colorOutline">@color/butce_sw_outline</item>
+        <item name="colorOutlineVariant">@color/butce_sw_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/butce_sw_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/butce_sw_container_low</item>
+        <item name="colorSurfaceContainer">@color/butce_sw_container</item>
+        <item name="colorSurfaceContainerHigh">@color/butce_sw_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/butce_sw_container_highest</item>
+        <item name="colorSurfaceInverse">@color/butce_sw_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/butce_sw_inverse_on_surface</item>
+        <item name="butce_glassFill">@color/butce_sw_card</item>
+        <item name="butce_glassFillStrong">@color/butce_sw_card_strong</item>
+        <item name="butce_glassStroke">@color/butce_sw_stroke</item>
+        <item name="butce_glassSheen">@color/butce_no_blob</item>
+        <item name="butce_glassDialog">@color/butce_sw_dialog</item>
+        <item name="butce_glassPressed">@color/butce_sw_pressed</item>
+        <item name="butce_glassField">@color/butce_sw_field</item>
+        <item name="butce_textMuted">@color/butce_sw_text_muted</item>
+        <item name="butce_chartTrack">@color/butce_sw_chart_track</item>
+        <item name="butce_blob1">@color/butce_no_blob</item>
+        <item name="butce_blob2">@color/butce_no_blob</item>
+        <item name="butce_blob3">@color/butce_no_blob</item>
+        <item name="butce_blob4">@color/butce_no_blob</item>
+        <item name="butce_bgTop">@color/butce_sw_window</item>
+        <item name="butce_bgMid">@color/butce_sw_window</item>
+        <item name="butce_bgBottom">@color/butce_sw_window</item>
+        <item name="butce_showGlassBlobs">false</item>
+    </style>
+
+    <!-- ===================== Text appearances (Inter) ===================== -->
+    <style name="TextAppearance.Butce.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Butce.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Butce.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Butce.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Butce.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Butce.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Butce.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Butce.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Butce.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Butce.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Butce.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Butce.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Butce.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Butce.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Butce.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <!-- ===================== Shapes ===================== -->
+    <style name="Butce.Shape.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="Butce.Shape.ExtraLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <style name="Butce.Shape.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Butce.Shape.Field" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <!-- ===================== Dialogs & sheets ===================== -->
+    <style name="Butce.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="alertDialogStyle">@style/Butce.Dialog.Surface</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Butce.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Butce.DialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Butce.DialogButton</item>
+    </style>
+
+    <style name="Butce.DialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">15sp</item>
+        <item name="rippleColor">?attr/butce_glassPressed</item>
+    </style>
+
+    <style name="Butce.Dialog.Surface" parent="MaterialAlertDialog.Material3">
+        <item name="backgroundTint">?attr/butce_glassDialog</item>
+        <item name="shapeAppearance">@style/Butce.Shape.ExtraLarge</item>
+    </style>
+
+    <style name="Butce.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Butce.BottomSheet.Modal</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Butce.BottomSheet.Modal" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">?attr/butce_glassDialog</item>
+        <item name="shapeAppearance">@style/Butce.Shape.ExtraLarge</item>
+    </style>
+
+    <!-- ===================== Cards (frosted glass / solid on the plain modes) ===================== -->
+    <style name="Butce.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/butce_glassFill</item>
+        <item name="cardCornerRadius">@dimen/butce_card_radius</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">?attr/butce_glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">?attr/butce_glassPressed</item>
+    </style>
+
+    <style name="Butce.Card.Strong">
+        <item name="cardBackgroundColor">?attr/butce_glassFillStrong</item>
+    </style>
+
+    <!-- ===================== Text fields ===================== -->
+    <style name="Butce.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">?attr/butce_glassField</item>
+        <item name="boxStrokeColor">@color/butce_input_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/butce_field_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/butce_field_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/butce_field_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/butce_field_radius</item>
+        <item name="hintTextColor">?attr/colorPrimary</item>
+        <item name="startIconTint">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="Butce.TextInput.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxBackgroundColor">?attr/butce_glassField</item>
+        <item name="boxStrokeColor">@color/butce_input_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/butce_field_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/butce_field_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/butce_field_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/butce_field_radius</item>
+        <item name="hintTextColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- ===================== Chips ===================== -->
+    <style name="Butce.Chip.Choice" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/butce_chip_glass_bg</item>
+        <item name="chipStrokeColor">@color/butce_chip_glass_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="shapeAppearance">@style/Butce.Shape.Pill</item>
+        <item name="android:textAppearance">@style/TextAppearance.Butce.LabelLarge</item>
+        <item name="android:textColor">@color/butce_chip_glass_text</item>
+        <item name="checkedIconTint">?attr/colorPrimary</item>
+        <item name="rippleColor">?attr/butce_glassPressed</item>
+    </style>
+
+    <!-- ===================== Buttons =====================
+         Inter SemiBold, sentence case, no letter spacing, pill corners, subtle ripple. -->
+    <style name="Butce.GlassButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">?attr/butce_glassFillStrong</item>
+        <item name="strokeColor">?attr/butce_glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+        <item name="rippleColor">?attr/butce_glassPressed</item>
+        <item name="shapeAppearance">@style/Butce.Shape.Pill</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Butce.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/butce_primary_button_bg</item>
+        <item name="android:textColor">?attr/butce_onBrand</item>
+        <item name="iconTint">?attr/butce_onBrand</item>
+        <item name="rippleColor">@color/butce_ripple_on_brand</item>
+        <item name="cornerRadius">27dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <!-- Quiet text button (e.g. "Cancel" under a primary button) -->
+    <style name="Butce.TextButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="rippleColor">?attr/butce_glassPressed</item>
+        <item name="shapeAppearance">@style/Butce.Shape.Pill</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- Small tinted pill, e.g. the "Pay" button in list rows -->
+    <style name="Butce.PillButton.Small" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">?attr/butce_glassTint</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+        <item name="shapeAppearance">@style/Butce.Shape.Pill</item>
+        <item name="android:minHeight">34dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="rippleColor">?attr/butce_glassPressed</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- Segment of a MaterialButtonToggleGroup (glass segmented control) -->
+    <style name="Butce.ToggleButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/butce_toggle_glass_bg</item>
+        <item name="strokeColor">?attr/butce_glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/butce_toggle_glass_text</item>
+        <item name="rippleColor">?attr/butce_glassPressed</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- ===================== Toolbar ===================== -->
+    <style name="Butce.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="titleTextAppearance">@style/Butce.ToolbarTitle</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="contentInsetStart">@dimen/butce_screen_padding</item>
+    </style>
+
+    <style name="Butce.ToolbarTitle" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <!-- ===================== Bottom navigation ===================== -->
+    <style name="Butce.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/butce_glassTint</item>
+    </style>
+
+    <style name="Butce.NavLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- ===================== Text ===================== -->
+    <style name="Butce.SectionTitle" parent="">
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textColor">?attr/butce_textMuted</item>
+        <item name="android:layout_marginTop">26dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:layout_marginStart">6dp</item>
+    </style>
+
+    <style name="Butce.Title" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.Butce.HeadlineSmall</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Butce.CardTitle" parent="">
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Butce.Subtitle" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/butce_textMuted</item>
+    </style>
+
+    <style name="Butce.Body" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Butce.BigNumber" parent="">
+        <item name="android:textSize">@dimen/butce_text_big_number</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:letterSpacing">-0.03</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+    </style>
+</resources>

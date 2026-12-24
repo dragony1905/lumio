@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "Lumio"
-include ':app', ':core', ':ilac', ':deprem', ':fatura', ':buzzly', ':booster', ':orbit', ':sutakibi', ':alisveris'
+include ':app', ':core', ':ilac', ':deprem', ':fatura', ':buzzly', ':booster', ':orbit', ':sutakibi', ':alisveris', ':odakzamanlayici', ':notlar', ':butce'

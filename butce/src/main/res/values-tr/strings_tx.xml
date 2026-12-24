@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="butce_tx_filter_all">Tümü</string>
+    <string name="butce_tx_search_hint">Not, kategori ya da tutar ara</string>
+    <string name="butce_tx_search_clear">Aramayı temizle</string>
+    <plurals name="butce_tx_summary">
+        <item quantity="one">%1$d kayıt · Gider %2$s · Gelir %3$s</item>
+        <item quantity="other">%1$d kayıt · Gider %2$s · Gelir %3$s</item>
+    </plurals>
+    <string name="butce_tx_empty_title">Bu dönemde kayıt yok</string>
+    <string name="butce_tx_empty_text">Eklediğin her kahve, fatura ve maaş burada görünür.</string>
+    <string name="butce_tx_nomatch_title">Eşleşen kayıt yok</string>
+    <string name="butce_tx_nomatch_text">Başka bir kelime ya da filtre dene.</string>
+    <string name="butce_tx_delete_title">Bu kayıt silinsin mi?</string>
+    <string name="butce_tx_delete_message">%1$s · %2$s silinecek.</string>
+    <string name="butce_tx_deleted">Silindi</string>
+
+    <string name="butce_ed_title_new_expense">Yeni harcama</string>
+    <string name="butce_ed_title_new_income">Yeni gelir</string>
+    <string name="butce_ed_title_edit">Kaydı düzenle</string>
+    <string name="butce_ed_amount">Ne kadar harcadın?</string>
+    <string name="butce_ed_amount_income">Ne kadar geldi?</string>
+    <string name="butce_ed_err_amount">Sıfırdan büyük bir tutar yaz</string>
+    <string name="butce_ed_category">Kategori</string>
+    <string name="butce_ed_date">Tarih</string>
+    <string name="butce_ed_note">Not (isteğe bağlı)</string>
+    <string name="butce_ed_repeat">Her ay tekrarla</string>
+    <string name="butce_ed_repeat_sub">Her ayın %d. günü otomatik eklenir</string>
+</resources>

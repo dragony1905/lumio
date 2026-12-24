@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="butce_bu_total_label">Aylık bütçe</string>
+    <string name="butce_bu_total_none">Henüz bütçe yok</string>
+    <string name="butce_bu_total_none_text">Bir harcama limiti belirle, yaklaşınca sana haber vereyim.</string>
+    <string name="butce_bu_total_left">Harcanan %1$s · Kalan %2$s</string>
+    <string name="butce_bu_total_over">Harcanan %1$s · %2$s aşıldı</string>
+    <string name="butce_bu_total_daily">Önümüzdeki %2$d gün için günde %1$s</string>
+    <string name="butce_bu_ring_used">kullanıldı</string>
+    <string name="butce_bu_ring_cd">Bütçenin %s kadarı kullanıldı</string>
+    <string name="butce_bu_edit">Düzenle</string>
+    <string name="butce_bu_set">Bütçe belirle</string>
+    <string name="butce_bu_total_dialog_title">Aylık bütçe</string>
+    <string name="butce_bu_total_dialog_sub">Bir dönemde en fazla ne kadar harcamak istiyorsun?</string>
+    <string name="butce_bu_remove_budget">Bütçeyi kaldır</string>
+    <string name="butce_bu_period_calendar">Dönem takvim ayıdır · Ayarlardan değiştirebilirsin</string>
+    <string name="butce_bu_period_day">Dönem her ayın %d. günü başlar · Ayarlardan değiştirebilirsin</string>
+
+    <string name="butce_bu_section_limits">Kategori limitleri</string>
+    <string name="butce_bu_section_others">Diğer kategoriler</string>
+    <string name="butce_bu_add_limit">Limit ekle</string>
+    <string name="butce_bu_spent_this_period">Bu dönem %s harcandı</string>
+    <string name="butce_bu_limit_dialog_sub">Bu kategori için dönem başına limit</string>
+    <string name="butce_bu_remove_limit">Limiti kaldır</string>
+
+    <string name="butce_bu_section_recurring">Her ay tekrarlayanlar</string>
+    <string name="butce_bu_recurring_empty">Maaş, kira ya da abonelik kaydederken “Her ay tekrarla”yı açarsan burada görünür.</string>
+    <string name="butce_bu_recurring_day">Her ayın %d. günü</string>
+    <string name="butce_bu_recurring_dialog_sub">Her ay otomatik eklenir</string>
+    <string name="butce_bu_recurring_stop">Tekrarı durdur</string>
+    <string name="butce_bu_recurring_stop_title">Tekrar durdurulsun mu?</string>
+    <string name="butce_bu_recurring_stop_text">Bir daha eklenmez. Daha önce eklenen kayıtlar kalır.</string>
+    <string name="butce_bu_day_of_month">Ayın günü</string>
+    <string name="butce_bu_day_minus">Önceki gün</string>
+    <string name="butce_bu_day_plus">Sonraki gün</string>
+</resources>

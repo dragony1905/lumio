@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="butce_app_name">Bütçe Takibi</string>
+
+    <string name="butce_tab_overview">Özet</string>
+    <string name="butce_tab_transactions">Hareketler</string>
+    <string name="butce_tab_stats">Grafikler</string>
+    <string name="butce_tab_budget">Bütçe</string>
+    <string name="butce_action_settings">Ayarlar</string>
+    <string name="butce_action_add">Ekle</string>
+    <string name="butce_action_prev_period">Önceki dönem</string>
+    <string name="butce_action_next_period">Sonraki dönem</string>
+    <string name="butce_action_undo">Geri al</string>
+
+    <string name="butce_type_expense">Gider</string>
+    <string name="butce_type_income">Gelir</string>
+    <string name="butce_balance">Bakiye</string>
+    <string name="butce_recurring_tag">Her ay</string>
+
+    <string name="butce_cat_grocery">Market</string>
+    <string name="butce_cat_food">Yemek</string>
+    <string name="butce_cat_transport">Ulaşım</string>
+    <string name="butce_cat_home">Ev ve kira</string>
+    <string name="butce_cat_bills">Faturalar</string>
+    <string name="butce_cat_health">Sağlık</string>
+    <string name="butce_cat_shopping">Alışveriş</string>
+    <string name="butce_cat_clothing">Giyim</string>
+    <string name="butce_cat_fun">Eğlence</string>
+    <string name="butce_cat_education">Eğitim</string>
+    <string name="butce_cat_travel">Seyahat</string>
+    <string name="butce_cat_sport">Spor</string>
+    <string name="butce_cat_gift">Hediye</string>
+    <string name="butce_cat_pets">Evcil hayvan</string>
+    <string name="butce_cat_kids">Çocuk</string>
+    <string name="butce_cat_debt">Kart ve kredi</string>
+    <string name="butce_cat_other">Diğer</string>
+    <string name="butce_cat_salary">Maaş</string>
+    <string name="butce_cat_side_income">Ek gelir</string>
+    <string name="butce_cat_bonus">Prim</string>
+    <string name="butce_cat_investment">Yatırım</string>
+    <string name="butce_cat_gift_in">Gelen hediye</string>
+    <string name="butce_cat_refund">İade</string>
+
+    <string name="butce_rel_today">Bugün</string>
+    <string name="butce_rel_tomorrow">Yarın</string>
+    <string name="butce_rel_yesterday">Dün</string>
+
+    <string name="butce_ch_budget">Bütçe uyarıları</string>
+    <string name="butce_ch_budget_desc">Bütçene yaklaşınca ya da aşınca haber verir</string>
+    <string name="butce_notif_test_title">🎯 Bütçe uyarıları çalışıyor</string>
+    <string name="butce_notif_test_text">Bir limite yaklaşınca böyle bir bildirim gelecek.</string>
+    <string name="butce_alert_total_name">Aylık bütçe</string>
+    <string name="butce_alert_near_title">%1$s · %%%2$d kullanıldı</string>
+    <string name="butce_alert_near_text">Önümüzdeki %2$d gün için %1$s kaldı.</string>
+    <string name="butce_alert_over_title">%s aşıldı</string>
+    <string name="butce_alert_over_text">%2$s bütçenin %1$s kadarını harcadın, limiti %3$s aştın.</string>
+</resources>

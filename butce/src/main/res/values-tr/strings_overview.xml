@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Özet sekmesi (Türkçe). Anahtarlar ov_ ile başlar -->
+<resources>
+    <string name="butce_ov_spent">Harcanan</string>
+    <string name="butce_ov_budget_left">Bütçe %1$s · Kalan %2$s</string>
+    <string name="butce_ov_budget_of">Bütçe %s</string>
+    <string name="butce_ov_over_by">%s aşıldı</string>
+    <string name="butce_ov_daily_allowance">Günlük %s harcayabilirsin</string>
+    <string name="butce_ov_daily_none">Bütçen bu dönem için doldu</string>
+    <string name="butce_ov_daily_avg">Günlük ortalama %s</string>
+    <plurals name="butce_ov_days_left">
+        <item quantity="one">%d gün kaldı</item>
+        <item quantity="other">%d gün kaldı</item>
+    </plurals>
+    <string name="butce_ov_ring_used">kullanıldı</string>
+    <string name="butce_ov_ring_cd">Bütçenin %s kadarı kullanıldı</string>
+    <string name="butce_ov_set_budget">Bütçe belirle</string>
+
+    <string name="butce_ov_warn_over">Bütçeni %s aştın. Birkaç gün biraz yavaşlamaya ne dersin?</string>
+    <string name="butce_ov_warn_near">Bütçenin %%%1$d kadarını kullandın. Biraz yavaşlamanın tam zamanı.</string>
+
+    <string name="butce_ov_section_limits">Kategori limitleri</string>
+    <string name="butce_ov_section_top">En çok harcanan</string>
+    <string name="butce_ov_section_recent">Son hareketler</string>
+    <string name="butce_ov_see_all">Tümü</string>
+    <string name="butce_ov_all_activity">Tüm hareketler</string>
+    <string name="butce_ov_limit_amount">%1$s / %2$s</string>
+    <string name="butce_ov_limit_cd">%1$s: %3$s limitin %2$s kadarı harcandı</string>
+    <string name="butce_ov_row_cd">%1$s, %2$s, %3$s</string>
+    <string name="butce_ov_period_empty">Bu dönemde kayıt yok</string>
+
+    <string name="butce_ov_empty_title">Bütçeni takip etmeye başla</string>
+    <string name="butce_ov_empty_text">Harcamalarını ve gelirlerini ekle, paranın nereye gittiğini tek bakışta gör.</string>
+    <string name="butce_ov_empty_action">İlk harcamanı ekle</string>
+</resources>

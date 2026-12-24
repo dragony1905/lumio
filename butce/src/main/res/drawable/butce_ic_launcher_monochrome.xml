@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed icon (Android 13+): budget ring with a thin track and an up arrow, single colour -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- thin remaining track (with gaps at both ends) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36.04,52.74A18,18 0 0 1 47.26,37.31"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <!-- progress arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,36A18,18 0 1 1 36.88,59.56"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <!-- up arrow -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,62V47M48.4,52.4L54,46.8L59.6,52.4"
+        android:strokeWidth="3.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

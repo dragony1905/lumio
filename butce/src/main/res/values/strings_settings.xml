@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings screen (iOS style) and glass widgets. -->
+<resources>
+    <string name="butce_s_title">Settings</string>
+    <string name="butce_s_section_appearance">Appearance</string>
+    <string name="butce_s_section_general">General</string>
+    <string name="butce_s_accent">Color</string>
+    <string name="butce_s_theme_note">Pure black looks sharp and saves battery on OLED screens. Pure white keeps everything clean and bright.</string>
+    <string name="butce_s_lang_system">System</string>
+    <string name="butce_s_language_note">“System” uses your phone\'s language. Amounts are shown with the chosen currency symbol; nothing is converted.</string>
+    <string name="butce_s_test_sub">Check that budget alerts reach you</string>
+    <string name="butce_s_download_sub">The newest APK, straight from GitHub</string>
+    <string name="butce_s_switch_on">On</string>
+    <string name="butce_s_switch_off">Off</string>
+    <string name="butce_s_section_budget">Budget</string>
+    <string name="butce_s_period_start">Period starts on</string>
+    <string name="butce_s_period_start_sub">Pick your payday so each period runs from one salary to the next</string>
+    <string name="butce_s_period_calendar">1st of the month (calendar month)</string>
+    <string name="butce_s_period_day">Day %d of each month</string>
+    <string name="butce_s_period_calendar_short">1st</string>
+    <string name="butce_s_period_day_short">Day %d</string>
+    <string name="butce_s_warn_at">Warn me at</string>
+    <string name="butce_s_warn_at_sub">Share of a limit used before the first alert</string>
+    <string name="butce_s_budget_note">You get one alert when you reach this share of a limit and one when you go over it, once per period.</string>
+    <string name="butce_s_export_csv">Export as CSV</string>
+    <string name="butce_s_export_csv_sub">Open your entries in Excel or Sheets</string>
+</resources>

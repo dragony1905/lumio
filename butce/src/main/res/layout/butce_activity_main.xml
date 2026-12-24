@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.dragony.butcetakibi.ui.GlassBackgroundView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Padded by the status bar inset in code -->
+        <FrameLayout
+            android:id="@+id/top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbar"
+                style="@style/Butce.Toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                app:title="@string/butce_tab_overview" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- Floating glass "+" button (bottom margin is set from the insets in code) -->
+    <com.dragony.butcetakibi.ui.GlassFab
+        android:id="@+id/fab_add"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="@dimen/butce_screen_padding"
+        android:layout_marginBottom="102dp"
+        android:contentDescription="@string/butce_action_add" />
+
+    <!-- Floating glass pill navigation -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/nav_card"
+        style="@style/Butce.Card.Strong"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/butce_nav_height"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="@dimen/butce_nav_margin"
+        android:layout_marginEnd="@dimen/butce_nav_margin"
+        android:layout_marginBottom="@dimen/butce_nav_margin"
+        app:cardCornerRadius="@dimen/butce_nav_radius">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/butce_glass_sheen">
+
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:id="@+id/bottom_nav"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                app:elevation="0dp"
+                app:itemActiveIndicatorStyle="@style/Butce.NavIndicator"
+                app:itemIconTint="@color/butce_nav_item"
+                app:itemRippleColor="?attr/butce_glassPressed"
+                app:itemTextAppearanceActive="@style/Butce.NavLabel"
+                app:itemTextAppearanceInactive="@style/Butce.NavLabel"
+                app:itemTextColor="@color/butce_nav_item"
+                app:labelVisibilityMode="labeled"
+                app:menu="@menu/butce_bottom_nav" />
+        </FrameLayout>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

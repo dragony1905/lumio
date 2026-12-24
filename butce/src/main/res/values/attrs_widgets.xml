@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Styleables for the settings widgets (agent S). Attribute names are prefixed to avoid clashes. -->
+<resources>
+    <declare-styleable name="ButceGlassSwitch">
+        <!-- Initial state -->
+        <attr name="butce_gs_checked" format="boolean" />
+        <!-- Track color when on (default: ?attr/butce_brandColor) -->
+        <attr name="butce_gs_onColor" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="ButceGlassSegmentedControl">
+        <!-- A string-array with the segment labels -->
+        <attr name="butce_seg_entries" format="reference" />
+        <attr name="butce_seg_selectedIndex" format="integer" />
+    </declare-styleable>
+</resources>

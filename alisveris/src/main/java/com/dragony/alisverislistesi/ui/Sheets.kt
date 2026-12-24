@@ -103,28 +103,24 @@ object Sheets {
         onDone: (String) -> Boolean,
     ) {
         open(activity, title) { dialog, body ->
-            val field = EditText(activity, null, 0, R.style.Alis_Field).apply {
-                this.hint = hint
-                setText(initial)
-                setSelection(text.length)
-                importantForAutofill = View.IMPORTANT_FOR_AUTOFILL_NO
-                if (multiLine) {
-                    inputType = android.text.InputType.TYPE_CLASS_TEXT or
-                        android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE or
-                        android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
-                    minLines = 5
-                    maxLines = 10
-                    gravity = android.view.Gravity.TOP or android.view.Gravity.START
-                } else {
-                    inputType = android.text.InputType.TYPE_CLASS_TEXT or
-                        android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
-                    maxLines = 1
-                    filters = arrayOf<android.text.InputFilter>(android.text.InputFilter.LengthFilter(40))
-                }
+            // XML'den şişirilir: kod ile stil verilince EditText odak alamıyor ve yazı yazılamıyordu
+            val field = LayoutInflater.from(activity).inflate(R.layout.alis_sheet_field, body, false) as EditText
+            field.hint = hint
+            if (multiLine) {
+                field.inputType = android.text.InputType.TYPE_CLASS_TEXT or
+                    android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE or
+                    android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+                field.isSingleLine = false
+                field.minLines = 5
+                field.maxLines = 10
+                field.gravity = android.view.Gravity.TOP or android.view.Gravity.START
+            } else {
+                field.filters = arrayOf<android.text.InputFilter>(android.text.InputFilter.LengthFilter(40))
+                field.imeOptions = android.view.inputmethod.EditorInfo.IME_ACTION_DONE
             }
-            val lp = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
-            lp.topMargin = dp(activity, 16)
-            body.addView(field, lp)
+            field.setText(initial)
+            field.setSelection(field.text.length)
+            body.addView(field)
             extra?.invoke(body)
             val btn = MaterialButton(activity, null, com.google.android.material.R.attr.materialButtonStyle).apply {
                 text = button

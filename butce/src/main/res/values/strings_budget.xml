@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Budget tab and the amount sheet (English, default). Keys start with bu_ -->
+<resources>
+    <string name="butce_bu_total_label">Monthly budget</string>
+    <string name="butce_bu_total_none">No budget yet</string>
+    <string name="butce_bu_total_none_text">Set a spending limit and I\'ll tell you when you get close.</string>
+    <string name="butce_bu_total_left">Spent %1$s · Left %2$s</string>
+    <string name="butce_bu_total_over">Spent %1$s · %2$s over</string>
+    <string name="butce_bu_total_daily">%1$s a day for the next %2$d days</string>
+    <string name="butce_bu_ring_used">used</string>
+    <string name="butce_bu_ring_cd">%s of the budget used</string>
+    <string name="butce_bu_edit">Edit</string>
+    <string name="butce_bu_set">Set a budget</string>
+    <string name="butce_bu_total_dialog_title">Monthly budget</string>
+    <string name="butce_bu_total_dialog_sub">How much do you want to spend at most in one period?</string>
+    <string name="butce_bu_remove_budget">Remove the budget</string>
+    <string name="butce_bu_period_calendar">Periods follow the calendar month · Change in Settings</string>
+    <string name="butce_bu_period_day">Periods start on day %d of each month · Change in Settings</string>
+
+    <string name="butce_bu_section_limits">Category limits</string>
+    <string name="butce_bu_section_others">Other categories</string>
+    <string name="butce_bu_add_limit">Add limit</string>
+    <string name="butce_bu_spent_this_period">%s spent this period</string>
+    <string name="butce_bu_limit_dialog_sub">Limit for this category per period</string>
+    <string name="butce_bu_remove_limit">Remove the limit</string>
+
+    <string name="butce_bu_section_recurring">Every month</string>
+    <string name="butce_bu_recurring_empty">Turn on “Repeat every month” when you save salary, rent or a subscription and it shows up here.</string>
+    <string name="butce_bu_recurring_day">On day %d of each month</string>
+    <string name="butce_bu_recurring_dialog_sub">Added automatically every month</string>
+    <string name="butce_bu_recurring_stop">Stop repeating</string>
+    <string name="butce_bu_recurring_stop_title">Stop repeating this?</string>
+    <string name="butce_bu_recurring_stop_text">It won\'t be added again. Entries already added stay.</string>
+    <string name="butce_bu_day_of_month">Day of month</string>
+    <string name="butce_bu_day_minus">Earlier day</string>
+    <string name="butce_bu_day_plus">Later day</string>
+</resources>

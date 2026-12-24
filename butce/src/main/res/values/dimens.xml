@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="butce_space_xs">4dp</dimen>
+    <dimen name="butce_space_s">8dp</dimen>
+    <dimen name="butce_space_m">12dp</dimen>
+    <dimen name="butce_space_l">16dp</dimen>
+    <dimen name="butce_space_xl">20dp</dimen>
+    <dimen name="butce_space_xxl">28dp</dimen>
+
+    <dimen name="butce_screen_padding">20dp</dimen>
+    <dimen name="butce_card_radius">28dp</dimen>
+    <dimen name="butce_card_padding">20dp</dimen>
+    <dimen name="butce_card_gap">14dp</dimen>
+    <dimen name="butce_field_radius">18dp</dimen>
+    <dimen name="butce_badge_size">46dp</dimen>
+    <dimen name="butce_ring_size">116dp</dimen>
+
+    <!-- Floating glass bottom navigation -->
+    <dimen name="butce_nav_height">72dp</dimen>
+    <dimen name="butce_nav_margin">16dp</dimen>
+    <dimen name="butce_nav_radius">36dp</dimen>
+    <dimen name="butce_fab_gap">14dp</dimen>
+    <!-- Bottom padding for scrolling content so the last item clears the nav pill and the FAB
+         (system navigation bar inset is added on top of this by padForBottomNav()). -->
+    <dimen name="butce_nav_clearance">168dp</dimen>
+
+    <dimen name="butce_text_big_number">40sp</dimen>
+</resources>

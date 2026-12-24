@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Charts tab (English, default). Keys start with st_ -->
+<resources>
+    <string name="butce_st_empty_emoji">📊</string>
+    <string name="butce_st_empty_title">Nothing to chart yet</string>
+    <string name="butce_st_empty_sub_expense">No expenses in %s yet. Add a few and your charts appear here.</string>
+    <string name="butce_st_empty_sub_income">No income recorded in %s yet.</string>
+    <string name="butce_st_empty_add">Add a record</string>
+    <string name="butce_st_donut_title">By category</string>
+    <string name="butce_st_donut_title_expense">Where your money went</string>
+    <string name="butce_st_donut_title_income">Where your money came from</string>
+    <string name="butce_st_donut_sub_expense">spent</string>
+    <string name="butce_st_donut_sub_income">earned</string>
+    <string name="butce_st_donut_cd">By category: %s</string>
+    <string name="butce_st_others">Others</string>
+    <string name="butce_st_bar_title">Last 6 periods</string>
+    <string name="butce_st_bar_cd">Last 6 periods: %s</string>
+    <string name="butce_st_bar_avg">%1$d-period average · %2$s</string>
+    <string name="butce_st_insights_title">Insights</string>
+    <string name="butce_st_ins_daily">Daily average</string>
+    <plurals name="butce_st_ins_days">
+        <item quantity="one">over %d day</item>
+        <item quantity="other">over %d days</item>
+    </plurals>
+    <string name="butce_st_ins_top">Top category</string>
+    <string name="butce_st_ins_change">Vs. last period</string>
+    <string name="butce_st_ins_prev">Last period %s</string>
+    <string name="butce_st_ins_no_prev">No data for last period</string>
+    <string name="butce_st_ins_biggest_expense">Biggest expense</string>
+    <string name="butce_st_ins_biggest_income">Biggest income</string>
+    <string name="butce_st_ins_dash">—</string>
+    <string name="butce_st_pair">%1$s · %2$s</string>
+</resources>

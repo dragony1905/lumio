@@ -108,4 +108,10 @@
     <string name="lumio_mod_su_subtitle">Drink enough water every day</string>
     <string name="lumio_mod_alisveris_title">Shopping List</string>
     <string name="lumio_mod_alisveris_subtitle">Lists for the market and more</string>
+    <string name="lumio_mod_butce_title">Budget</string>
+    <string name="lumio_mod_butce_subtitle">Income, spending and monthly limits</string>
+    <string name="lumio_mod_odak_title">Focus Timer</string>
+    <string name="lumio_mod_odak_subtitle">Pomodoro sessions and focus stats</string>
+    <string name="lumio_mod_notlar_title">Notes</string>
+    <string name="lumio_mod_notlar_subtitle">Notes, lists and reminder tasks</string>
 </resources>

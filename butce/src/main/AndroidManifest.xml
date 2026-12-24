@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tek izin: bütçe uyarısı bildirimleri. İnternet, konum, rehber, SMS, alarm, açılışta başlatma yok. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application>
+
+        <activity
+            android:theme="@style/Theme.Butce"
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop">
+        </activity>
+
+        <activity
+            android:theme="@style/Theme.Butce"
+            android:name=".ui.EditTransactionActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:theme="@style/Theme.Butce"
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+    </application>
+</manifest>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Overview tab (English, default). Keys start with ov_ -->
+<resources>
+    <string name="butce_ov_spent">Spent</string>
+    <string name="butce_ov_budget_left">Budget %1$s · %2$s left</string>
+    <string name="butce_ov_budget_of">Budget %s</string>
+    <string name="butce_ov_over_by">%s over</string>
+    <string name="butce_ov_daily_allowance">You can spend %s a day</string>
+    <string name="butce_ov_daily_none">Your budget is used up</string>
+    <string name="butce_ov_daily_avg">Daily average %s</string>
+    <plurals name="butce_ov_days_left">
+        <item quantity="one">%d day left</item>
+        <item quantity="other">%d days left</item>
+    </plurals>
+    <string name="butce_ov_ring_used">used</string>
+    <string name="butce_ov_ring_cd">%s of your budget used</string>
+    <string name="butce_ov_set_budget">Set a budget</string>
+
+    <string name="butce_ov_warn_over">You\'re %s over your budget. Maybe take it easy for a few days.</string>
+    <string name="butce_ov_warn_near">You\'ve used %1$d%% of your budget. Time to slow down a little.</string>
+
+    <string name="butce_ov_section_limits">Category limits</string>
+    <string name="butce_ov_section_top">Top spending</string>
+    <string name="butce_ov_section_recent">Recent activity</string>
+    <string name="butce_ov_see_all">See all</string>
+    <string name="butce_ov_all_activity">All activity</string>
+    <string name="butce_ov_limit_amount">%1$s / %2$s</string>
+    <string name="butce_ov_limit_cd">%1$s: %2$s spent of %3$s</string>
+    <string name="butce_ov_row_cd">%1$s, %2$s, %3$s</string>
+    <string name="butce_ov_period_empty">No entries in this period</string>
+
+    <string name="butce_ov_empty_title">Start tracking your budget</string>
+    <string name="butce_ov_empty_text">Add what you spend and earn, and see at a glance where your money goes.</string>
+    <string name="butce_ov_empty_action">Add your first expense</string>
+</resources>

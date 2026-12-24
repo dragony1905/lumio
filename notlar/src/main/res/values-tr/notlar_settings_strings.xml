@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar ekranı (SettingsActivity) -->
+<resources>
+    <string name="notlar_set_title">Ayarlar</string>
+
+    <string name="notlar_set_section_appearance">Görünüm</string>
+    <string name="notlar_set_theme_system">Sistem</string>
+    <string name="notlar_set_theme_light">Açık</string>
+    <string name="notlar_set_theme_dark">Koyu</string>
+    <string name="notlar_set_theme_black">Düz siyah</string>
+    <string name="notlar_set_theme_white">Düz beyaz</string>
+    <string name="notlar_set_accent">Renk</string>
+    <string name="notlar_set_accent_ocean">Okyanus</string>
+    <string name="notlar_set_accent_teal">Turkuaz</string>
+    <string name="notlar_set_accent_lavender">Lavanta</string>
+    <string name="notlar_set_accent_rose">Gül</string>
+    <string name="notlar_set_accent_sunset">Gün batımı</string>
+
+    <string name="notlar_set_section_notifications">Bildirimler</string>
+    <string name="notlar_set_notifications">Bildirim ayarları</string>
+    <string name="notlar_set_notifications_sub">Ses, titreşim ve kilit ekranı</string>
+
+    <string name="notlar_set_section_language">Dil</string>
+    <string name="notlar_set_lang_system">Sistem</string>
+
+    <string name="notlar_set_section_data">Veriler</string>
+    <string name="notlar_set_reset">Her şeyi sil</string>
+    <string name="notlar_set_data_local">Tüm veriler sadece bu telefonda kalır.</string>
+    <string name="notlar_set_reset_title">Her şey silinsin mi?</string>
+    <string name="notlar_set_reset_message">Tüm notlar, listeler ve görevler silinecek. Bu işlem geri alınamaz.</string>
+    <string name="notlar_set_cancel">Vazgeç</string>
+    <string name="notlar_set_delete">Sil</string>
+    <string name="notlar_set_reset_done">Her şey silindi</string>
+
+    <string name="notlar_set_section_about">Hakkında</string>
+    <string name="notlar_set_version">Sürüm</string>
+    <string name="notlar_set_source">GitHub\'da kaynak kod</string>
+    <string name="notlar_set_source_sub">Ücretsiz ve açık kaynak</string>
+    <string name="notlar_set_open_failed">Bu ekran açılamadı</string>
+    <string name="notlar_set_section_tasks">Görevler</string>
+    <string name="notlar_set_show_done">Tamamlanan görevleri göster</string>
+    <string name="notlar_set_show_done_sub">Biten görevler listenin altında kalır</string>
+    <string name="notlar_set_exact">Alarmlar ve hatırlatmalar</string>
+    <string name="notlar_set_exact_sub">Hatırlatmaların tam dakikasında gelmesini sağlar</string>
+    <string name="notlar_set_backup">Yedekle</string>
+    <string name="notlar_set_backup_sub">Her şeyi bir dosyaya kaydet</string>
+    <string name="notlar_set_backup_done">Yedek kaydedildi</string>
+    <string name="notlar_set_backup_failed">Yedek kaydedilemedi</string>
+    <string name="notlar_set_restore">Geri yükle</string>
+    <string name="notlar_set_restore_sub">Bir yedek dosyasından geri getir</string>
+    <string name="notlar_set_restore_failed">Bu dosya bir Notlar yedeği değil</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activity tab (tx_) and the add / edit screen (ed_). English, default. -->
+<resources>
+    <string name="butce_tx_filter_all">All</string>
+    <string name="butce_tx_search_hint">Search notes, categories, amounts</string>
+    <string name="butce_tx_search_clear">Clear search</string>
+    <plurals name="butce_tx_summary">
+        <item quantity="one">%1$d entry · Spent %2$s · Earned %3$s</item>
+        <item quantity="other">%1$d entries · Spent %2$s · Earned %3$s</item>
+    </plurals>
+    <string name="butce_tx_empty_title">Nothing in this period</string>
+    <string name="butce_tx_empty_text">Every coffee, bill and payday you add shows up here.</string>
+    <string name="butce_tx_nomatch_title">No matches</string>
+    <string name="butce_tx_nomatch_text">Try another word or filter.</string>
+    <string name="butce_tx_delete_title">Delete this entry?</string>
+    <string name="butce_tx_delete_message">%1$s · %2$s will be removed.</string>
+    <string name="butce_tx_deleted">Deleted</string>
+
+    <string name="butce_ed_title_new_expense">New expense</string>
+    <string name="butce_ed_title_new_income">New income</string>
+    <string name="butce_ed_title_edit">Edit entry</string>
+    <string name="butce_ed_amount">How much did you spend?</string>
+    <string name="butce_ed_amount_income">How much came in?</string>
+    <string name="butce_ed_err_amount">Enter an amount above zero</string>
+    <string name="butce_ed_category">Category</string>
+    <string name="butce_ed_date">Date</string>
+    <string name="butce_ed_note">Note (optional)</string>
+    <string name="butce_ed_repeat">Repeat every month</string>
+    <string name="butce_ed_repeat_sub">Added automatically on day %d of each month</string>
+</resources>

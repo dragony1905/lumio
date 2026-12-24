@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activity tab. The glass background is drawn by MainActivity behind the fragment container. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- ‹ December 2026 › -->
+    <com.dragony.butcetakibi.ui.PeriodSwitcherView
+        android:id="@+id/tx_period"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/butce_screen_padding"
+        android:layout_marginTop="4dp" />
+
+    <!-- All / Expense / Income -->
+    <com.dragony.butcetakibi.ui.GlassSegmentedControl
+        android:id="@+id/tx_segment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/butce_screen_padding"
+        android:layout_marginTop="10dp" />
+
+    <!-- Glass search pill -->
+    <LinearLayout
+        android:id="@+id/tx_search_box"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginHorizontal="@dimen/butce_screen_padding"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/butce_bg_glass_pill"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="6dp">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/butce_ic_tx_search"
+            app:tint="?attr/butce_textMuted" />
+
+        <EditText
+            android:id="@+id/tx_search"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:autofillHints=""
+            android:background="@null"
+            android:hint="@string/butce_tx_search_hint"
+            android:imeOptions="actionSearch|flagNoExtractUi"
+            android:inputType="text"
+            android:maxLines="1"
+            android:paddingVertical="0dp"
+            android:singleLine="true"
+            android:textColor="?attr/colorOnSurface"
+            android:textColorHint="?attr/butce_textMuted"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/tx_search_clear"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/butce_tx_search_clear"
+            android:padding="9dp"
+            android:src="@drawable/butce_ic_tx_clear"
+            android:visibility="gone"
+            app:tint="?attr/butce_textMuted" />
+    </LinearLayout>
+
+    <!-- "12 transactions · Spent ₺X · Earned ₺Y" -->
+    <TextView
+        android:id="@+id/tx_summary"
+        style="@style/butce_b_Muted"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="26dp"
+        android:layout_marginTop="10dp"
+        android:ellipsize="end"
+        android:fontFeatureSettings="tnum"
+        android:maxLines="1" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/tx_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingTop="2dp"
+            android:paddingBottom="@dimen/butce_nav_clearance" />
+
+        <LinearLayout
+            android:id="@+id/tx_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="120dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="40dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tx_empty_emoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:importantForAccessibility="no"
+                android:text="🧾"
+                android:textSize="56sp" />
+
+            <TextView
+                android:id="@+id/tx_empty_title"
+                style="@style/Butce.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="@string/butce_tx_empty_title" />
+
+            <TextView
+                android:id="@+id/tx_empty_text"
+                style="@style/butce_b_Muted"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="@string/butce_tx_empty_text"
+                android:textSize="15sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/tx_empty_add"
+                style="@style/Butce.PrimaryButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:paddingHorizontal="28dp"
+                android:text="@string/butce_action_add"
+                app:icon="@drawable/butce_ic_add" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

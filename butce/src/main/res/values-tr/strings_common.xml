@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="butce_b_back">Geri</string>
+    <string name="butce_b_cancel">Vazgeç</string>
+    <string name="butce_b_delete">Sil</string>
+    <string name="butce_b_save">Kaydet</string>
+    <string name="butce_b_saved">Kaydedildi</string>
+    <string name="butce_b_no_app">Bunu açacak bir uygulama bulunamadı</string>
+    <string name="butce_b_settings_title">Ayarlar</string>
+    <string name="butce_b_set_language">Dil</string>
+    <string name="butce_b_lang_system">Telefonun dili</string>
+    <string name="butce_b_lang_tr">Türkçe</string>
+    <string name="butce_b_lang_en">English</string>
+    <string name="butce_b_set_currency">Para birimi</string>
+    <string name="butce_b_set_reminders">Hatırlatmalar</string>
+    <string name="butce_b_set_notifications">Bildirimler</string>
+    <string name="butce_b_set_notifications_sub">Bir limite yaklaşınca ya da aşınca haber ver</string>
+    <string name="butce_b_set_time">Hatırlatma saati</string>
+    <string name="butce_b_set_time_sub">Faturaların her gün bu saatte kontrol edilir</string>
+    <string name="butce_b_set_overdue">Gecikince her gün hatırlat</string>
+    <string name="butce_b_set_overdue_sub">Ödendi olarak işaretleyene kadar hatırlatmaya devam eder</string>
+    <string name="butce_b_set_test">Deneme bildirimi gönder</string>
+    <string name="butce_b_test_sent">Deneme bildirimi gönderildi</string>
+    <string name="butce_b_notif_off_title">Bildirimler kapalı</string>
+    <string name="butce_b_notif_off_text">Bu uygulamanın bildirimleri kapalı, bu yüzden hatırlatmalar sana ulaşamaz. Telefonunun ayarlarından açabilirsin.</string>
+    <string name="butce_b_open_settings">Ayarları aç</string>
+    <string name="butce_b_set_backup">Yedekleme</string>
+    <string name="butce_b_set_backup_sub">Bütün kayıtlarını, limitlerini ve her ay tekrarlayanları bir dosyaya kaydet ya da dosyadan geri yükle. Telefon değiştirirken işine yarar.</string>
+    <string name="butce_b_export">Yedek al</string>
+    <string name="butce_b_import">Yedekten geri yükle</string>
+    <string name="butce_b_export_done">Yedek kaydedildi</string>
+    <string name="butce_b_export_failed">Yedek kaydedilemedi</string>
+    <string name="butce_b_import_title">Bu yedek geri yüklensin mi?</string>
+    <string name="butce_b_import_message">Şu anki kayıtların, limitlerin ve tekrarlayanların dosyadakilerle değiştirilecek.</string>
+    <string name="butce_b_import_confirm">Geri yükle</string>
+    <string name="butce_b_import_done">Yedek geri yüklendi</string>
+    <string name="butce_b_import_failed">Bu dosya geçerli bir yedek değil</string>
+    <string name="butce_b_set_battery">Pil ipucu</string>
+    <string name="butce_b_battery_text">Xiaomi, Huawei ve bazı başka telefonlarda pil tasarrufu hatırlatmaların gelmesini engelleyebilir. Telefonunun ayarlarından bu uygulamanın pil kullanımını \"Kısıtlama yok\" yap ve otomatik başlatmaya izin ver.</string>
+    <string name="butce_b_battery_open">Uygulama ayarlarını aç</string>
+    <string name="butce_b_set_about">Hakkında</string>
+    <string name="butce_b_version">Sürüm %s</string>
+    <string name="butce_b_privacy">Verilerin telefonunda kalır. Uygulamanın internet izni ve banka bağlantısı yok.</string>
+    <string name="butce_b_download">En son sürümü indir</string>
+    <string name="butce_b_github">GitHub\'da kaynak kodu</string>
+</resources>

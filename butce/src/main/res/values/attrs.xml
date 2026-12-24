@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Theme attributes for the switchable themes (accent x surface). Set in Theme.Butce and in the
+     ThemeOverlay.Butce.* overlays that ThemeManager applies at runtime. Use ?attr/... in XML and
+     attrColor(R.attr....) / MaterialColors.getColor(...) in Kotlin. -->
+<resources>
+    <!-- Glass surfaces -->
+    <attr name="butce_glassFill" format="color" />
+    <attr name="butce_glassFillStrong" format="color" />
+    <attr name="butce_glassStroke" format="color" />
+    <attr name="butce_glassSheen" format="color" />
+    <attr name="butce_glassTint" format="color" />
+    <attr name="butce_glassDialog" format="color" />
+    <attr name="butce_glassPressed" format="color" />
+    <!-- Fill of text fields and unchecked chips -->
+    <attr name="butce_glassField" format="color" />
+
+    <!-- Drifting background blobs and window gradient -->
+    <attr name="butce_blob1" format="color" />
+    <attr name="butce_blob2" format="color" />
+    <attr name="butce_blob3" format="color" />
+    <attr name="butce_blob4" format="color" />
+    <attr name="butce_bgTop" format="color" />
+    <attr name="butce_bgMid" format="color" />
+    <attr name="butce_bgBottom" format="color" />
+    <!-- false on the plain black / plain white surfaces: no blobs, no blur -->
+    <attr name="butce_showGlassBlobs" format="boolean" />
+
+    <!-- Text & brand -->
+    <attr name="butce_textMuted" format="color" />
+    <attr name="butce_brandColor" format="color" />
+    <attr name="butce_brandColor2" format="color" />
+    <attr name="butce_brandColorLight" format="color" />
+    <attr name="butce_onBrand" format="color" />
+
+    <!-- Status -->
+    <attr name="butce_statusPaid" format="color" />
+    <attr name="butce_statusDue" format="color" />
+    <attr name="butce_statusOverdue" format="color" />
+    <attr name="butce_statusUpcoming" format="color" />
+
+    <!-- Charts -->
+    <attr name="butce_chartTrack" format="color" />
+    <attr name="butce_chartBarInactive" format="color" />
+    <!-- Second chart color (subscriptions in the bills / subscriptions split) -->
+    <attr name="butce_chartAccent" format="color" />
+</resources>

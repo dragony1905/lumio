@@ -103,4 +103,10 @@
     <string name="lumio_mod_su_subtitle">Her gün yeterince su iç</string>
     <string name="lumio_mod_alisveris_title">Alışveriş Listesi</string>
     <string name="lumio_mod_alisveris_subtitle">Market ve pazar listelerin</string>
+    <string name="lumio_mod_butce_title">Bütçe Takibi</string>
+    <string name="lumio_mod_butce_subtitle">Gelir, gider ve aylık limitler</string>
+    <string name="lumio_mod_odak_title">Odak Zamanlayıcı</string>
+    <string name="lumio_mod_odak_subtitle">Pomodoro ve odak istatistikleri</string>
+    <string name="lumio_mod_notlar_title">Notlar</string>
+    <string name="lumio_mod_notlar_subtitle">Not, liste ve hatırlatmalı görevler</string>
 </resources>

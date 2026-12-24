@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar ekranı (iOS tarzı) ve cam bileşenler. -->
+<resources>
+    <string name="butce_s_title">Ayarlar</string>
+    <string name="butce_s_section_appearance">Görünüm</string>
+    <string name="butce_s_section_general">Genel</string>
+    <string name="butce_s_accent">Renk</string>
+    <string name="butce_s_theme_note">Düz siyah, OLED ekranlarda hem şık görünür hem de pil ömrünü uzatır. Düz beyaz her şeyi sade ve aydınlık gösterir.</string>
+    <string name="butce_s_lang_system">Sistem</string>
+    <string name="butce_s_language_note">“Sistem” seçiliyse telefonunun dili kullanılır. Tutarlar seçtiğin para biriminin simgesiyle gösterilir, kur çevrilmez.</string>
+    <string name="butce_s_test_sub">Bütçe uyarılarının sana ulaştığından emin ol</string>
+    <string name="butce_s_download_sub">En yeni APK, doğrudan GitHub\'dan</string>
+    <string name="butce_s_switch_on">Açık</string>
+    <string name="butce_s_switch_off">Kapalı</string>
+    <string name="butce_s_section_budget">Bütçe</string>
+    <string name="butce_s_period_start">Dönem başlangıcı</string>
+    <string name="butce_s_period_start_sub">Maaş gününü seç, her dönem bir maaştan diğerine kadar sürsün</string>
+    <string name="butce_s_period_calendar">Ayın 1\'i (takvim ayı)</string>
+    <string name="butce_s_period_day">Her ayın %d. günü</string>
+    <string name="butce_s_period_calendar_short">1\'i</string>
+    <string name="butce_s_period_day_short">%d. gün</string>
+    <string name="butce_s_warn_at">Uyarı eşiği</string>
+    <string name="butce_s_warn_at_sub">İlk uyarı için limitin ne kadarı dolsun</string>
+    <string name="butce_s_budget_note">Bir limitin bu kadarına ulaşınca bir kez, limiti aşınca bir kez daha haber veririm. Her dönem yeniden başlar.</string>
+    <string name="butce_s_export_csv">CSV olarak dışa aktar</string>
+    <string name="butce_s_export_csv_sub">Kayıtlarını Excel ya da Sheets\'te aç</string>
+</resources>

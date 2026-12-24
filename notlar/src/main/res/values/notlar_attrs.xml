@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notlar theme attributes. Set by Theme.Notlar and changed by the ThemeOverlay.Notlar.* overlays. -->
+<resources>
+    <attr name="notlar_glassFill" format="color|reference" />
+    <attr name="notlar_glassStroke" format="color|reference" />
+    <attr name="notlar_glassSheen" format="color|reference" />
+    <attr name="notlar_glassPressed" format="color|reference" />
+    <attr name="notlar_trackFill" format="color|reference" />
+    <attr name="notlar_thumbFill" format="color|reference" />
+    <attr name="notlar_textPrimary" format="color|reference" />
+    <attr name="notlar_textMuted" format="color|reference" />
+    <attr name="notlar_accent" format="color|reference" />
+    <attr name="notlar_accent2" format="color|reference" />
+    <attr name="notlar_blob1" format="color|reference" />
+    <attr name="notlar_blob2" format="color|reference" />
+    <attr name="notlar_blob3" format="color|reference" />
+    <attr name="notlar_blob4" format="color|reference" />
+    <attr name="notlar_showBlobs" format="boolean" />
+</resources>

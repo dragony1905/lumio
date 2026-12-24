@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Core texts shared by every screen (English, default). Screen texts live in strings_<screen>.xml -->
+<resources>
+    <string name="butce_app_name">Budget Tracker</string>
+
+    <!-- Navigation & common actions -->
+    <string name="butce_tab_overview">Overview</string>
+    <string name="butce_tab_transactions">Activity</string>
+    <string name="butce_tab_stats">Charts</string>
+    <string name="butce_tab_budget">Budget</string>
+    <string name="butce_action_settings">Settings</string>
+    <string name="butce_action_add">Add</string>
+    <string name="butce_action_prev_period">Previous period</string>
+    <string name="butce_action_next_period">Next period</string>
+    <string name="butce_action_undo">Undo</string>
+
+    <string name="butce_type_expense">Expense</string>
+    <string name="butce_type_income">Income</string>
+    <string name="butce_balance">Balance</string>
+    <string name="butce_recurring_tag">Monthly</string>
+
+    <!-- Expense categories -->
+    <string name="butce_cat_grocery">Groceries</string>
+    <string name="butce_cat_food">Eating out</string>
+    <string name="butce_cat_transport">Transport</string>
+    <string name="butce_cat_home">Home &amp; rent</string>
+    <string name="butce_cat_bills">Bills</string>
+    <string name="butce_cat_health">Health</string>
+    <string name="butce_cat_shopping">Shopping</string>
+    <string name="butce_cat_clothing">Clothing</string>
+    <string name="butce_cat_fun">Entertainment</string>
+    <string name="butce_cat_education">Education</string>
+    <string name="butce_cat_travel">Travel</string>
+    <string name="butce_cat_sport">Sports</string>
+    <string name="butce_cat_gift">Gifts</string>
+    <string name="butce_cat_pets">Pets</string>
+    <string name="butce_cat_kids">Kids</string>
+    <string name="butce_cat_debt">Card &amp; loan</string>
+    <string name="butce_cat_other">Other</string>
+    <!-- Income categories -->
+    <string name="butce_cat_salary">Salary</string>
+    <string name="butce_cat_side_income">Side income</string>
+    <string name="butce_cat_bonus">Bonus</string>
+    <string name="butce_cat_investment">Investment</string>
+    <string name="butce_cat_gift_in">Gift received</string>
+    <string name="butce_cat_refund">Refund</string>
+
+    <string name="butce_rel_today">Today</string>
+    <string name="butce_rel_tomorrow">Tomorrow</string>
+    <string name="butce_rel_yesterday">Yesterday</string>
+
+    <!-- Notifications -->
+    <string name="butce_ch_budget">Budget alerts</string>
+    <string name="butce_ch_budget_desc">Tells you when you are close to or over your budget</string>
+    <string name="butce_notif_test_title">🎯 Budget alerts work</string>
+    <string name="butce_notif_test_text">You\'ll get a note like this when you get close to a limit.</string>
+    <string name="butce_alert_total_name">Monthly budget</string>
+    <string name="butce_alert_near_title">%1$s · %2$d%% used</string>
+    <string name="butce_alert_near_text">%1$s left for the next %2$d days.</string>
+    <string name="butce_alert_over_title">%s exceeded</string>
+    <string name="butce_alert_over_text">You spent %1$s of %2$s, %3$s over the limit.</string>
+</resources>

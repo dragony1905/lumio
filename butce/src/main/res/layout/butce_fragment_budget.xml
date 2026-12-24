@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bu_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:paddingBottom="@dimen/butce_nav_clearance"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:id="@+id/bu_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/butce_screen_padding"
+        android:paddingTop="6dp"
+        android:paddingEnd="@dimen/butce_screen_padding">
+
+        <!-- Total budget -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/bu_card_total"
+            style="@style/Butce.Card.Strong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/butce_glass_sheen">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="22dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/bu_period"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/butce_bg_glass_pill"
+                                android:paddingStart="12dp"
+                                android:paddingTop="4dp"
+                                android:paddingEnd="12dp"
+                                android:paddingBottom="4dp"
+                                android:textColor="?attr/colorPrimary"
+                                android:textSize="13sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="14dp"
+                                android:text="@string/butce_bu_total_label"
+                                android:textColor="?attr/butce_textMuted"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bu_total"
+                                style="@style/Butce.BigNumber"
+                                android:layout_width="match_parent"
+                                android:layout_height="46dp"
+                                android:layout_marginTop="4dp"
+                                android:autoSizeMaxTextSize="38sp"
+                                android:autoSizeMinTextSize="18sp"
+                                android:autoSizeStepGranularity="1sp"
+                                android:autoSizeTextType="uniform"
+                                android:gravity="center_vertical" />
+
+                            <TextView
+                                android:id="@+id/bu_total_sub"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                android:fontFeatureSettings="tnum"
+                                android:textColor="?attr/butce_textMuted"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <com.dragony.butcetakibi.ui.RingView
+                            android:id="@+id/bu_ring"
+                            android:layout_width="@dimen/butce_ring_size"
+                            android:layout_height="@dimen/butce_ring_size"
+                            android:layout_marginStart="12dp" />
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/bu_total_edit"
+                        style="@style/Butce.PillButton.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/butce_bu_edit" />
+                </LinearLayout>
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/bu_period_note"
+            style="@style/butce_b_Muted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="?attr/selectableItemBackground"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="4dp"
+            android:textSize="13sp" />
+
+        <!-- Category limits -->
+        <TextView
+            android:id="@+id/bu_title_limits"
+            style="@style/Butce.SectionTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/butce_bu_section_limits" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/bu_card_limits"
+            style="@style/Butce.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/bu_limits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingVertical="6dp" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/bu_title_others"
+            style="@style/Butce.SectionTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/butce_bu_section_others" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Butce.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/bu_others"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingVertical="4dp" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Monthly items -->
+        <TextView
+            style="@style/Butce.SectionTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/butce_bu_section_recurring" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Butce.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/bu_recurring"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingVertical="4dp" />
+
+                <TextView
+                    android:id="@+id/bu_recurring_empty"
+                    style="@style/butce_b_Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="12dp"
+                    android:gravity="center_vertical"
+                    android:padding="18dp"
+                    android:text="@string/butce_bu_recurring_empty"
+                    android:textSize="14sp"
+                    app:drawableStartCompat="@drawable/butce_b_ic_repeat"
+                    app:drawableTint="?attr/butce_brandColor" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
