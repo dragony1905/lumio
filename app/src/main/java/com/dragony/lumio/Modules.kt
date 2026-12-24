@@ -12,18 +12,31 @@ import com.cagri.titresim.MainActivity as BuzzlyMainActivity
 import com.dragony.sesyukseltici.MainActivity as BoosterMainActivity
 import com.orbit.game.MainActivity as OrbitMainActivity
 
+/**
+ * The home screen's bottom tabs, in this order. A module appears under the tab of its
+ * [LumioModule.category]; a new module only needs a category to show up in the right tab.
+ */
+enum class LumioCategory(@StringRes val title: Int, @DrawableRes val icon: Int) {
+    HEALTH(R.string.lumio_cat_health, R.drawable.lumio_ic_tab_health),
+    SAFETY(R.string.lumio_cat_safety, R.drawable.lumio_ic_tab_safety),
+    MONEY(R.string.lumio_cat_money, R.drawable.lumio_ic_tab_money),
+    TOOLS(R.string.lumio_cat_tools, R.drawable.lumio_ic_tab_tools),
+    FUN(R.string.lumio_cat_fun, R.drawable.lumio_ic_tab_fun),
+}
+
 /** One mini app shown as a card on the home screen. */
 data class LumioModule(
     val id: String,
     @StringRes val title: Int,
     @StringRes val subtitle: Int,
     @DrawableRes val icon: Int,
+    val category: LumioCategory,
     @ColorInt val gradientStart: Int,
     @ColorInt val gradientEnd: Int,
     val open: (Context) -> Intent,
 )
 
-/** Every module Lumio hosts. The home grid is built from [all], in this order. */
+/** Every module Lumio hosts. Each home tab lists its category's modules from [all], in this order. */
 object Modules {
 
     val all: List<LumioModule> = listOf(
@@ -32,6 +45,7 @@ object Modules {
             title = R.string.lumio_mod_orbit_title,
             subtitle = R.string.lumio_mod_orbit_subtitle,
             icon = R.drawable.lumio_ic_orbit,
+            category = LumioCategory.FUN,
             gradientStart = 0xFFF97316.toInt(),
             gradientEnd = 0xFF06B6D4.toInt(),
             open = { ctx -> Intent(ctx, OrbitMainActivity::class.java) },
@@ -41,6 +55,7 @@ object Modules {
             title = R.string.lumio_mod_ilac_title,
             subtitle = R.string.lumio_mod_ilac_subtitle,
             icon = R.drawable.lumio_ic_pill,
+            category = LumioCategory.HEALTH,
             gradientStart = 0xFF10B981.toInt(),
             gradientEnd = 0xFF0EA5E9.toInt(),
             open = { ctx -> Intent(ctx, IlacMainActivity::class.java) },
@@ -50,6 +65,7 @@ object Modules {
             title = R.string.lumio_mod_deprem_title,
             subtitle = R.string.lumio_mod_deprem_subtitle,
             icon = R.drawable.lumio_ic_bag,
+            category = LumioCategory.SAFETY,
             gradientStart = 0xFFF97316.toInt(),
             gradientEnd = 0xFFEF4444.toInt(),
             open = { ctx -> Intent(ctx, DepremMainActivity::class.java) },
@@ -59,6 +75,7 @@ object Modules {
             title = R.string.lumio_mod_fatura_title,
             subtitle = R.string.lumio_mod_fatura_subtitle,
             icon = R.drawable.lumio_ic_receipt,
+            category = LumioCategory.MONEY,
             gradientStart = 0xFF6366F1.toInt(),
             gradientEnd = 0xFFA855F7.toInt(),
             open = { ctx -> Intent(ctx, FaturaMainActivity::class.java) },
@@ -68,6 +85,7 @@ object Modules {
             title = R.string.lumio_mod_buzzly_title,
             subtitle = R.string.lumio_mod_buzzly_subtitle,
             icon = R.drawable.lumio_ic_vibrate,
+            category = LumioCategory.SAFETY,
             gradientStart = 0xFFF59E0B.toInt(),
             gradientEnd = 0xFFEC4899.toInt(),
             open = { ctx -> Intent(ctx, BuzzlyMainActivity::class.java) },
@@ -77,6 +95,7 @@ object Modules {
             title = R.string.lumio_mod_booster_title,
             subtitle = R.string.lumio_mod_booster_subtitle,
             icon = R.drawable.lumio_ic_volume,
+            category = LumioCategory.TOOLS,
             gradientStart = 0xFF06B6D4.toInt(),
             gradientEnd = 0xFF3B82F6.toInt(),
             open = { ctx -> Intent(ctx, BoosterMainActivity::class.java) },
@@ -91,10 +110,14 @@ object Modules {
         //     title = R.string.lumio_mod_orbit_title,
         //     subtitle = R.string.lumio_mod_orbit_subtitle,
         //     icon = R.drawable.lumio_ic_orbit,
+        //     category = LumioCategory.FUN, // the home tab it appears under
         //     gradientStart = 0xFF0EA5E9.toInt(),
         //     gradientEnd = 0xFFD946EF.toInt(),
         //     open = { ctx -> Intent(ctx, com.dragony.orbit.ui.GameActivity::class.java) },
         // ),
         // 4. call its init (if any) from LumioApp.onCreate inside initSafely { }.
     )
+
+    /** The modules of one home tab, in [all]'s order. */
+    fun inCategory(category: LumioCategory): List<LumioModule> = all.filter { it.category == category }
 }

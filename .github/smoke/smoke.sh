@@ -17,6 +17,12 @@ fatura:$P/com.dragony.faturatakibi.ui.MainActivity
 buzzly:$P/com.cagri.titresim.MainActivity
 booster:$P/com.dragony.sesyukseltici.MainActivity
 "
+for t in 0 1 2 3 4; do
+  adb shell am start -W -n $P/.ui.HomeActivity --ei lumio_tab $t >/dev/null 2>&1
+  sleep 6
+  adb exec-out screencap -p > $OUT/tab$t.png
+done
+adb shell am force-stop $P; sleep 2
 for s in $screens; do
   name=${s%%:*}; comp=${s#*:}
   echo "=== $name ($comp)" | tee -a $OUT/steps.txt

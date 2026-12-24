@@ -89,4 +89,19 @@
     <string name="lumio_account_err_google_none">No Google account was found on this device.</string>
     <string name="lumio_mod_orbit_title">ORBİT</string>
     <string name="lumio_mod_orbit_subtitle">Ring puzzle game</string>
+
+    <!-- Home tabs and search -->
+    <string name="lumio_cat_health">Health</string>
+    <string name="lumio_cat_safety">Safety</string>
+    <string name="lumio_cat_money">Money</string>
+    <string name="lumio_cat_tools">Tools</string>
+    <string name="lumio_cat_fun">Fun</string>
+    <string name="lumio_search_hint">Search apps</string>
+    <string name="lumio_cd_search_clear">Clear search</string>
+    <string name="lumio_recent">Recently opened</string>
+    <string name="lumio_search_results">Results</string>
+    <string name="lumio_search_empty_title">No apps found</string>
+    <string name="lumio_search_empty_text">Try another word</string>
+    <string name="lumio_empty_title">New apps coming soon</string>
+    <string name="lumio_empty_text">New apps for this section are on the way</string>
 </resources>

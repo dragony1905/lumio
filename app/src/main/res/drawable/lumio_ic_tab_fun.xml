@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fun tab: a game controller. Thin line icon; tint it from code or app:tint. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M6.7,5H17.3A4,4 0 0,1 21.28,8.6C21.4,9.5 22,14.4 22,16A3,3 0 0,1 19,19C18,19 17.5,18.5 17,18L15.59,16.59A2,2 0 0,0 14.17,16H9.83A2,2 0 0,0 8.41,16.59L7,18C6.5,18.5 6,19 5,19A3,3 0 0,1 2,16C2,14.4 2.6,9.5 2.72,8.6A4,4 0 0,1 6.7,5Z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M6,11H10M8,9V13"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M15,12H15.01M18,10H18.01"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

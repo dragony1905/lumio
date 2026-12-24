@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One module as a wide glass card on a home tab. The glass background, the icon tile gradient and
+     the arrow circle are set in code. The category caption shows only in search results. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lumio_wide_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="6dp"
+    android:layout_marginTop="6dp"
+    android:layout_marginEnd="6dp"
+    android:layout_marginBottom="6dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:minHeight="96dp"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingTop="16dp"
+    android:paddingEnd="14dp"
+    android:paddingBottom="16dp">
+
+    <FrameLayout
+        android:id="@+id/lumio_wide_icon_tile"
+        android:layout_width="58dp"
+        android:layout_height="58dp">
+
+        <ImageView
+            android:id="@+id/lumio_wide_icon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            app:tint="@color/lumio_white" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="10dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/lumio_wide_caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="3dp"
+            android:fontFamily="@font/inter_semibold"
+            android:letterSpacing="0.06"
+            android:maxLines="1"
+            android:textAllCaps="true"
+            android:textColor="?attr/lumio_accent"
+            android:textSize="11sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/lumio_wide_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="@font/inter_semibold"
+            android:maxLines="2"
+            android:textColor="?attr/lumio_textPrimary"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/lumio_wide_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/inter"
+            android:lineSpacingExtra="1dp"
+            android:maxLines="2"
+            android:textColor="?attr/lumio_textMuted"
+            android:textSize="13.5sp" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/lumio_wide_go"
+        android:layout_width="34dp"
+        android:layout_height="34dp">
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:src="@drawable/lumio_ic_chevron_right"
+            app:tint="?attr/lumio_textPrimary" />
+    </FrameLayout>
+</LinearLayout>

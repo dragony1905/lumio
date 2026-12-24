@@ -84,4 +84,19 @@
     <string name="lumio_account_err_google_none">Bu cihazda Google hesabı bulunamadı.</string>
     <string name="lumio_mod_orbit_title">ORBİT</string>
     <string name="lumio_mod_orbit_subtitle">Halka bulmaca oyunu</string>
+
+    <!-- Ana ekran sekmeleri ve arama -->
+    <string name="lumio_cat_health">Sağlık</string>
+    <string name="lumio_cat_safety">Güvenlik</string>
+    <string name="lumio_cat_money">Para</string>
+    <string name="lumio_cat_tools">Araçlar</string>
+    <string name="lumio_cat_fun">Eğlence</string>
+    <string name="lumio_search_hint">Uygulama ara</string>
+    <string name="lumio_cd_search_clear">Aramayı temizle</string>
+    <string name="lumio_recent">Son açılanlar</string>
+    <string name="lumio_search_results">Sonuçlar</string>
+    <string name="lumio_search_empty_title">Uygulama bulunamadı</string>
+    <string name="lumio_search_empty_text">Başka bir kelime dene</string>
+    <string name="lumio_empty_title">Yakında yeni uygulamalar</string>
+    <string name="lumio_empty_text">Bu bölüme yeni uygulamalar eklenecek</string>
 </resources>
