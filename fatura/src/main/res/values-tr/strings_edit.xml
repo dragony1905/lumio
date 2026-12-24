@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ortak -->
+    <string name="fatura_b_back">Geri</string>
+    <string name="fatura_b_cancel">Vazgeç</string>
+    <string name="fatura_b_delete">Sil</string>
+    <string name="fatura_b_save">Kaydet</string>
+    <string name="fatura_b_saved">Kaydedildi</string>
+    <string name="fatura_b_no_app">Bunu açacak bir uygulama bulunamadı</string>
+
+    <!-- Ödemeler sekmesi -->
+    <string name="fatura_b_tab_active">Aktif</string>
+    <string name="fatura_b_tab_history">Geçmiş</string>
+    <string name="fatura_b_filter_all">Tümü</string>
+    <string name="fatura_b_filter_bills">Faturalar</string>
+    <string name="fatura_b_filter_subs">Abonelikler</string>
+    <plurals name="fatura_b_bills_summary">
+        <item quantity="one">%1$d kayıt · ayda yaklaşık %2$s</item>
+        <item quantity="other">%1$d kayıt · ayda yaklaşık %2$s</item>
+    </plurals>
+    <string name="fatura_b_pay">Öde</string>
+    <string name="fatura_b_empty_bills_title">Henüz fatura yok</string>
+    <string name="fatura_b_empty_bills_text">Faturalarını ve aboneliklerini ekle, ödeme günü gelmeden sana hatırlatayım.</string>
+    <string name="fatura_b_empty_filter_title">Burada bir şey yok</string>
+    <string name="fatura_b_empty_filter_text">Bu listede henüz bir kayıt yok.</string>
+    <string name="fatura_b_empty_add">Fatura ekle</string>
+
+    <!-- Geçmiş -->
+    <string name="fatura_b_empty_history_title">Henüz ödeme yok</string>
+    <string name="fatura_b_empty_history_text">Bir faturayı ödendi olarak işaretlediğinde burada görünür.</string>
+    <string name="fatura_b_history_hint">Geri almak için ödemeye basılı tut ya da yana kaydır.</string>
+    <string name="fatura_b_auto_tag">otomatik</string>
+    <string name="fatura_b_undo_title">Bu ödeme geri alınsın mı?</string>
+    <string name="fatura_b_undo_message">%1$s · %2$s, %3$s tarihinde ödendi. Geri alırsan ödeme silinir ve fatura yeniden ödenmemiş görünür.</string>
+    <string name="fatura_b_undo">Geri al</string>
+    <string name="fatura_b_delete_record">Sadece kaydı sil</string>
+    <string name="fatura_b_undone">Ödeme geri alındı</string>
+    <string name="fatura_b_record_deleted">Kayıt silindi</string>
+
+    <!-- Ödeme penceresi -->
+    <string name="fatura_b_pay_due">Son ödeme %1$s · %2$s</string>
+    <string name="fatura_b_pay_amount">Ödenen tutar</string>
+    <string name="fatura_b_pay_date">Ödeme tarihi</string>
+    <string name="fatura_b_pay_autopay_note">Bu fatura otomatik ödemeli. Ödeme günü geldiğinde kendiliğinden ödendi sayılır.</string>
+    <string name="fatura_b_pay_confirm">Ödendi olarak işaretle</string>
+    <string name="fatura_b_pay_saved_next">Ödeme kaydedildi. Sıradaki ödeme: %s</string>
+    <string name="fatura_b_pay_saved_archived">Ödeme kaydedildi ve arşive kaldırıldı.</string>
+    <string name="fatura_b_pay_failed">Ödeme kaydedilemedi.</string>
+    <string name="fatura_b_bill_missing">Bu fatura artık yok.</string>
+
+    <!-- Fatura düzenleme -->
+    <string name="fatura_b_edit_new_title">Yeni fatura</string>
+    <string name="fatura_b_edit_title">Faturayı düzenle</string>
+    <string name="fatura_b_field_name">Adı</string>
+    <string name="fatura_b_field_name_placeholder">örn. Elektrik, Netflix</string>
+    <string name="fatura_b_field_amount">Tutar</string>
+    <string name="fatura_b_section_category">Kategori</string>
+    <string name="fatura_b_section_period">Ne sıklıkla?</string>
+    <string name="fatura_b_field_due">Sıradaki ödeme günü</string>
+    <string name="fatura_b_section_remind">Ne zaman hatırlatayım?</string>
+    <string name="fatura_b_remind_same_day">Ödeme günü</string>
+    <plurals name="fatura_b_remind_days">
+        <item quantity="one">%d gün önce</item>
+        <item quantity="other">%d gün önce</item>
+    </plurals>
+    <string name="fatura_b_autopay_title">Otomatik ödeme</string>
+    <string name="fatura_b_autopay_hint">Bankan ya da kartın bu ödemeyi kendisi yapıyorsa aç. Ödeme günü ödendi sayılır, sana sadece haber veririm.</string>
+    <string name="fatura_b_field_note">Not (isteğe bağlı)</string>
+    <string name="fatura_b_err_name">Bir ad yaz</string>
+    <string name="fatura_b_err_amount">Geçerli bir tutar yaz</string>
+    <string name="fatura_b_delete_title">%s silinsin mi?</string>
+    <string name="fatura_b_delete_message">Geçmiş ödemeler silinmez, geçmişte görünmeye devam eder.</string>
+    <string name="fatura_b_deleted">Silindi</string>
+
+    <!-- Ayarlar -->
+    <string name="fatura_b_settings_title">Ayarlar</string>
+    <string name="fatura_b_set_language">Dil</string>
+    <string name="fatura_b_lang_system">Telefonun dili</string>
+    <string name="fatura_b_lang_tr">Türkçe</string>
+    <string name="fatura_b_lang_en">English</string>
+    <string name="fatura_b_set_currency">Para birimi</string>
+    <string name="fatura_b_set_reminders">Hatırlatmalar</string>
+    <string name="fatura_b_set_notifications">Bildirimler</string>
+    <string name="fatura_b_set_notifications_sub">Ödeme günü yaklaşınca hatırlat</string>
+    <string name="fatura_b_set_time">Hatırlatma saati</string>
+    <string name="fatura_b_set_time_sub">Faturaların her gün bu saatte kontrol edilir</string>
+    <string name="fatura_b_set_overdue">Gecikince her gün hatırlat</string>
+    <string name="fatura_b_set_overdue_sub">Ödendi olarak işaretleyene kadar hatırlatmaya devam eder</string>
+    <string name="fatura_b_set_test">Deneme bildirimi gönder</string>
+    <string name="fatura_b_test_sent">Deneme bildirimi gönderildi</string>
+    <string name="fatura_b_notif_off_title">Bildirimler kapalı</string>
+    <string name="fatura_b_notif_off_text">Bu uygulamanın bildirimleri kapalı, bu yüzden hatırlatmalar sana ulaşamaz. Telefonunun ayarlarından açabilirsin.</string>
+    <string name="fatura_b_open_settings">Ayarları aç</string>
+    <string name="fatura_b_set_backup">Yedekleme</string>
+    <string name="fatura_b_set_backup_sub">Bütün faturalarını ve ödemelerini bir dosyaya kaydet ya da dosyadan geri yükle. Telefon değiştirirken işine yarar.</string>
+    <string name="fatura_b_export">Yedek al</string>
+    <string name="fatura_b_import">Yedekten geri yükle</string>
+    <string name="fatura_b_export_done">Yedek kaydedildi</string>
+    <string name="fatura_b_export_failed">Yedek kaydedilemedi</string>
+    <string name="fatura_b_import_title">Bu yedek geri yüklensin mi?</string>
+    <string name="fatura_b_import_message">Şu anki faturaların ve ödeme geçmişin, dosyadakilerle değiştirilecek.</string>
+    <string name="fatura_b_import_confirm">Geri yükle</string>
+    <string name="fatura_b_import_done">Yedek geri yüklendi</string>
+    <string name="fatura_b_import_failed">Bu dosya geçerli bir yedek değil</string>
+    <string name="fatura_b_set_battery">Pil ipucu</string>
+    <string name="fatura_b_battery_text">Xiaomi, Huawei ve bazı başka telefonlarda pil tasarrufu hatırlatmaların gelmesini engelleyebilir. Telefonunun ayarlarından bu uygulamanın pil kullanımını \"Kısıtlama yok\" yap ve otomatik başlatmaya izin ver.</string>
+    <string name="fatura_b_battery_open">Uygulama ayarlarını aç</string>
+    <string name="fatura_b_set_about">Hakkında</string>
+    <string name="fatura_b_version">Sürüm %s</string>
+    <string name="fatura_b_privacy">Verilerin telefonunda kalır. Uygulamanın internet izni yok.</string>
+    <string name="fatura_b_download">En son sürümü indir</string>
+    <string name="fatura_b_github">GitHub\'da kaynak kodu</string>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main screens: navigation, summary, statistics (English, default) -->
+<resources>
+    <string name="fatura_tab_summary">Summary</string>
+    <string name="fatura_tab_bills">Bills</string>
+    <string name="fatura_tab_stats">Stats</string>
+    <string name="fatura_action_settings">Settings</string>
+    <string name="fatura_action_add">Add</string>
+    <string name="fatura_action_pay">Pay</string>
+
+    <!-- Summary -->
+    <string name="fatura_summary_total_label">Total this month</string>
+    <string name="fatura_summary_paid_left">Paid %1$s · Left %2$s</string>
+    <plurals name="fatura_summary_overdue">
+        <item quantity="one">%1$d overdue payment · %2$s</item>
+        <item quantity="other">%1$d overdue payments · %2$s</item>
+    </plurals>
+    <string name="fatura_summary_all_paid">Everything is paid this month</string>
+    <string name="fatura_summary_nothing_due">Nothing to pay this month</string>
+    <string name="fatura_ring_paid">paid</string>
+    <string name="fatura_ring_cd">%1$s of this month\'s payments are paid</string>
+    <string name="fatura_subs_title">Monthly subscriptions</string>
+    <plurals name="fatura_subs_count">
+        <item quantity="one">%d active subscription</item>
+        <item quantity="other">%d active subscriptions</item>
+    </plurals>
+    <string name="fatura_subs_none">No subscriptions yet</string>
+    <string name="fatura_subs_yearly">%s a year</string>
+    <string name="fatura_section_overdue">Overdue</string>
+    <string name="fatura_section_upcoming">Upcoming · next 30 days</string>
+    <string name="fatura_upcoming_empty">Nothing due in the next 30 days. Enjoy the calm.</string>
+    <string name="fatura_due_autopay">Autopay</string>
+    <string name="fatura_due_row_cd">%1$s, %2$s, %3$s, %4$s</string>
+
+    <!-- Empty state -->
+    <string name="fatura_empty_title">No bills yet</string>
+    <string name="fatura_empty_text">Add your electricity, rent, Netflix and the rest. We\'ll remind you before every due date.</string>
+    <string name="fatura_empty_action">Add your first bill</string>
+
+    <!-- Stats -->
+    <string name="fatura_stats_spend_title">Spending</string>
+    <string name="fatura_stats_spend_sub">Last 6 months</string>
+    <string name="fatura_stats_spend_total">%s paid in the last 6 months</string>
+    <string name="fatura_stats_spend_empty">No payments recorded yet. Mark a bill as paid and it shows up here.</string>
+    <string name="fatura_stats_cat_title">By category</string>
+    <string name="fatura_stats_cat_sub">Average monthly cost of recurring payments</string>
+    <string name="fatura_stats_cat_empty">Add recurring bills or subscriptions to see the breakdown.</string>
+    <string name="fatura_stats_per_month">per month</string>
+    <string name="fatura_stats_amount_month">%s / mo</string>
+    <string name="fatura_stats_fixed_title">Fixed costs</string>
+    <string name="fatura_stats_avg_monthly">Average monthly fixed costs</string>
+    <string name="fatura_stats_yearly">Yearly</string>
+    <string name="fatura_stats_bills">Bills</string>
+    <string name="fatura_stats_subs">Subscriptions</string>
+    <string name="fatura_stats_empty_title">No stats yet</string>
+    <string name="fatura_stats_empty_text">Once you add bills and mark payments, your charts will appear here.</string>
+    <string name="fatura_chart_bar_cd">Spending for the last 6 months: %s</string>
+    <string name="fatura_chart_donut_cd">Monthly cost by category: %s</string>
+</resources>

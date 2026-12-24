@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_summary"
+        android:icon="@drawable/fatura_ic_nav_summary"
+        android:title="@string/fatura_tab_summary" />
+    <item
+        android:id="@+id/nav_bills"
+        android:icon="@drawable/fatura_ic_nav_bills"
+        android:title="@string/fatura_tab_bills" />
+    <item
+        android:id="@+id/nav_stats"
+        android:icon="@drawable/fatura_ic_nav_stats"
+        android:title="@string/fatura_tab_stats" />
+</menu>

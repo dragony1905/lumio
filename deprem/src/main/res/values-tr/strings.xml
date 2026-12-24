@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deprem_app_name">Deprem Çantam</string>
+    <string name="deprem_tab_kit">Çantam</string>
+    <string name="deprem_tab_sos">Acil</string>
+    <string name="deprem_tab_sos_title">Acil durum</string>
+    <string name="deprem_tab_guide">Rehber</string>
+    <string name="deprem_settings">Ayarlar</string>
+    <string name="deprem_add_item">Eşya ekle</string>
+    <string name="deprem_edit_item">Eşyayı düzenle</string>
+    <string name="deprem_save">Kaydet</string>
+    <string name="deprem_cancel">Vazgeç</string>
+    <string name="deprem_delete">Sil</string>
+    <string name="deprem_percent_n">%%%1$d</string>
+    <string name="deprem_ready_full">Çantan hazır</string>
+    <string name="deprem_ready_good">Neredeyse hazır</string>
+    <string name="deprem_ready_some">Hazırlanıyor</string>
+    <string name="deprem_ready_none">Çantanı hazırlayalım</string>
+    <string name="deprem_ready_count">%2$d eşyadan %1$d tanesi çantada</string>
+    <string name="deprem_expired_count">%1$d eşyanın süresi geçti</string>
+    <string name="deprem_soon_count">%1$d eşyanın tarihi yaklaşıyor</string>
+    <string name="deprem_filter_all">Tümü</string>
+    <string name="deprem_filter_missing">Eksik</string>
+    <string name="deprem_filter_expiry">Tarih</string>
+    <string name="deprem_qty_n">%1$d adet</string>
+    <string name="deprem_expiry_on">SKT: %1$s</string>
+    <string name="deprem_expiry_add_hint">Tarih ekle</string>
+    <string name="deprem_badge_expired">Süresi geçti</string>
+    <string name="deprem_badge_today">Bugün</string>
+    <string name="deprem_badge_days">%1$d gün</string>
+    <string name="deprem_cd_packed">Çantada</string>
+    <string name="deprem_cd_not_packed">Çantada değil</string>
+    <string name="deprem_cat_water">Su ve gıda</string>
+    <string name="deprem_cat_first_aid">İlk yardım ve sağlık</string>
+    <string name="deprem_cat_light">Işık ve iletişim</string>
+    <string name="deprem_cat_clothing">Giyim ve barınma</string>
+    <string name="deprem_cat_documents">Belgeler ve para</string>
+    <string name="deprem_cat_hygiene">Hijyen</string>
+    <string name="deprem_cat_tools">Aletler</string>
+    <string name="deprem_item_water">İçme suyu (kişi başı günde 2 litre)</string>
+    <string name="deprem_item_canned">Konserve yiyecek</string>
+    <string name="deprem_item_bars">Bisküvi ve enerji barı</string>
+    <string name="deprem_item_first_aid">İlk yardım çantası</string>
+    <string name="deprem_item_meds">Kişisel ilaçlar ve reçete kopyası</string>
+    <string name="deprem_item_mask">Toz maskesi</string>
+    <string name="deprem_item_torch">El feneri</string>
+    <string name="deprem_item_batteries">Yedek pil</string>
+    <string name="deprem_item_powerbank">Şarjlı powerbank ve kablo</string>
+    <string name="deprem_item_radio">Pilli radyo</string>
+    <string name="deprem_item_whistle">Düdük</string>
+    <string name="deprem_item_blanket">Battaniye ya da termal örtü</string>
+    <string name="deprem_item_clothes">Yedek kıyafet ve iç çamaşırı</string>
+    <string name="deprem_item_raincoat">Yağmurluk</string>
+    <string name="deprem_item_gloves">İş eldiveni</string>
+    <string name="deprem_item_documents">Kimlik, tapu ve sigorta fotokopileri</string>
+    <string name="deprem_item_cash">Nakit para (bozuk ve kâğıt)</string>
+    <string name="deprem_item_contact_list">Yazılı acil iletişim listesi</string>
+    <string name="deprem_item_wipes">Islak mendil</string>
+    <string name="deprem_item_sanitizer">El dezenfektanı</string>
+    <string name="deprem_item_toilet_paper">Tuvalet kâğıdı</string>
+    <string name="deprem_item_toothbrush">Diş fırçası ve macun</string>
+    <string name="deprem_item_bags">Çöp poşeti</string>
+    <string name="deprem_item_knife">Çakı ya da çok amaçlı alet</string>
+    <string name="deprem_item_lighter">Kibrit ya da çakmak</string>
+    <string name="deprem_item_rope">İp</string>
+    <string name="deprem_item_tape">Koli bandı</string>
+    <string name="deprem_field_name">Eşyanın adı</string>
+    <string name="deprem_field_category">Kategori</string>
+    <string name="deprem_field_details">Ayrıntılar</string>
+    <string name="deprem_field_qty">Adet</string>
+    <string name="deprem_qty_minus">Azalt</string>
+    <string name="deprem_qty_plus">Artır</string>
+    <string name="deprem_field_packed">Çantada</string>
+    <string name="deprem_field_has_expiry">Son kullanma tarihi var</string>
+    <string name="deprem_field_expiry">Son kullanma tarihi</string>
+    <string name="deprem_pick_date">Tarih seç</string>
+    <string name="deprem_edit_hint">Su, konserve, pil ve ilaçların tarihini girersen süresi dolmadan seni uyarırım.</string>
+    <string name="deprem_name_required">Eşyaya bir ad ver</string>
+    <string name="deprem_delete_item_q">%1$s silinsin mi?</string>
+    <string name="deprem_sos_button">Konumumu gönder</string>
+    <string name="deprem_sos_sub">Yakınlarına SMS ile</string>
+    <string name="deprem_loc_hint">Butona basınca konumunu bulup mesajı hazırlarım, gönderme tuşuna sen basarsın.</string>
+    <string name="deprem_loc_hint_permission">İlk basışta konum izni istenir. Konum sadece butona bastığında alınır.</string>
+    <string name="deprem_loc_last">Son bilinen konum: %1$s · ±%2$d m</string>
+    <string name="deprem_loc_searching">Konum aranıyor…</string>
+    <string name="deprem_loc_denied">Konum izni verilmedi. Mesajı konumsuz gönderebilirsin.</string>
+    <string name="deprem_loc_not_found">Konum bulunamadı. Açık bir alana çıkmak GPS\'e yardımcı olur.</string>
+    <string name="deprem_loc_off_title">Konum kapalı</string>
+    <string name="deprem_loc_off_text">Telefonun konum servisi kapalı. Açarsan yakınların seni haritada görebilir.</string>
+    <string name="deprem_loc_problem_title">Konum alınamadı</string>
+    <string name="deprem_open_settings">Ayarları aç</string>
+    <string name="deprem_send_without_location">Konumsuz gönder</string>
+    <string name="deprem_btn_safe">Ben iyiyim</string>
+    <string name="deprem_btn_share">Paylaş</string>
+    <string name="deprem_safe_title">\"Ben iyiyim\" mesajı</string>
+    <string name="deprem_via_sms">SMS ile yakınlarıma</string>
+    <string name="deprem_via_share">WhatsApp ya da başka uygulama</string>
+    <string name="deprem_share_title">Mesajı gönder</string>
+    <string name="deprem_tool_torch">Fener</string>
+    <string name="deprem_tool_whistle">Düdük</string>
+    <string name="deprem_state_on">açık</string>
+    <string name="deprem_no_dialer">Bu cihazda arama uygulaması yok</string>
+    <string name="deprem_torch_unavailable">Fener açılamadı. Bu cihazda flaş olmayabilir.</string>
+    <string name="deprem_whistle_on">Düdük çalıyor. Durdurmak için tekrar bas.</string>
+    <string name="deprem_whistle_failed">Ses çalınamadı</string>
+    <string name="deprem_contacts_title">Yakınlarım</string>
+    <string name="deprem_contacts_empty">Acil durumda mesaj gidecek kişileri ekle.</string>
+    <string name="deprem_btn_pick_contact">Rehberden</string>
+    <string name="deprem_btn_add_contact">Kişi ekle</string>
+    <string name="deprem_field_contact_name">Ad</string>
+    <string name="deprem_field_phone">Telefon numarası</string>
+    <string name="deprem_phone_invalid">Geçerli bir numara yaz</string>
+    <string name="deprem_pick_failed">Kişi okunamadı, elle ekleyebilirsin</string>
+    <string name="deprem_remove_contact_q">%1$s listeden çıkarılsın mı?</string>
+    <string name="deprem_no_contacts_title">Henüz kimseyi eklemedin</string>
+    <string name="deprem_no_contacts_text">SMS için önce yakınlarını ekle ya da mesajı WhatsApp gibi bir uygulamayla paylaş.</string>
+    <string name="deprem_sos_privacy">Uygulama kendisi SMS göndermez ve arama yapmaz: mesaj uygulaman hazır metinle açılır, gönder tuşuna sen basarsın. Konum sadece butona bastığında okunur ve hiçbir yere yüklenmez.</string>
+    <string name="deprem_msg_sos">🆘 ACİL DURUM! Yardıma ihtiyacım olabilir.</string>
+    <string name="deprem_msg_safe">✅ Ben iyiyim, güvendeyim.</string>
+    <string name="deprem_msg_location">Konumum: %1$s</string>
+    <string name="deprem_msg_accuracy">(±%1$d m, saat %2$s)</string>
+    <string name="deprem_msg_no_location">(Konumumu alamadım)</string>
+    <string name="deprem_msg_note">Not: %1$s</string>
+    <string name="deprem_guide_numbers_title">Acil numaralar</string>
+    <string name="deprem_call_112">112\'yi ara</string>
+    <string name="deprem_guide_before_title">Deprem öncesi</string>
+    <string name="deprem_guide_during_title">Deprem anında: Çök, Kapan, Tutun</string>
+    <string name="deprem_guide_after_title">Deprem sonrası</string>
+    <string name="deprem_guide_kit_title">Çanta ipuçları</string>
+    <string name="deprem_guide_phone_title">Telefonunu idareli kullan</string>
+    <string name="deprem_guide_source">Bilgiler AFAD\'ın genel önerilerine dayanır ve resmi uyarıların yerini tutmaz. Acil durumda 112\'yi ara.</string>
+    <string name="deprem_channel_expiry">Son kullanma uyarıları</string>
+    <string name="deprem_channel_expiry_desc">Çantadaki eşyaların tarihi yaklaşınca uyarır</string>
+    <string name="deprem_notif_title_expired">%1$d eşyanın süresi geçti</string>
+    <string name="deprem_notif_title_soon">%1$d eşyanın tarihi yaklaşıyor</string>
+    <string name="deprem_notif_title_both">%1$d eşyanın süresi geçti, %2$d tanesi yaklaşıyor</string>
+    <string name="deprem_notif_all_ok_title">Çantan güncel</string>
+    <string name="deprem_notif_all_ok_text">Tarihi geçen ya da yaklaşan eşya yok.</string>
+    <string name="deprem_notif_off">Bildirimler kapalı. Ayarlardan açabilirsin.</string>
+    <string name="deprem_set_appearance">Görünüm</string>
+    <string name="deprem_set_appearance_hint">Düz beyaz ve düz siyahta hareketli renkler kapanır. Düz siyah, OLED ekranlarda pil tasarrufu sağlar.</string>
+    <string name="deprem_set_color_theme">Renk</string>
+    <string name="deprem_theme_system">Sistem</string>
+    <string name="deprem_theme_light">Açık</string>
+    <string name="deprem_theme_dark">Koyu</string>
+    <string name="deprem_theme_white">Düz beyaz</string>
+    <string name="deprem_theme_black">Düz siyah</string>
+    <string name="deprem_color_sunset">Turuncu</string>
+    <string name="deprem_color_rose">Kırmızı</string>
+    <string name="deprem_color_ocean">Mavi</string>
+    <string name="deprem_color_teal">Yeşil</string>
+    <string name="deprem_color_lavender">Mor</string>
+    <string name="deprem_set_language">Dil</string>
+    <string name="deprem_lang_system">Sistem</string>
+    <string name="deprem_set_reminders">Son kullanma hatırlatması</string>
+    <string name="deprem_set_daily_check">Günlük kontrol</string>
+    <string name="deprem_set_daily_check_sub">Her sabah tarihlere bakar</string>
+    <string name="deprem_set_remind_days">Kaç gün önce uyarılsın</string>
+    <string name="deprem_days_n">%1$d gün</string>
+    <string name="deprem_set_notif">Bildirim izni</string>
+    <string name="deprem_status_on">Açık</string>
+    <string name="deprem_status_off">Kapalı, açmak için dokun</string>
+    <string name="deprem_set_test">Şimdi kontrol et</string>
+    <string name="deprem_set_message">Acil mesaj</string>
+    <string name="deprem_set_my_name">Adın (mesajın sonuna eklenir)</string>
+    <string name="deprem_set_note">Kişisel not</string>
+    <string name="deprem_set_note_helper">Ör. kan grubu, alerji, kronik hastalık. Sadece mesaja eklenir.</string>
+    <string name="deprem_set_kit">Çanta</string>
+    <string name="deprem_set_restore">Önerilen eşyaları geri ekle</string>
+    <string name="deprem_set_restore_sub">Sildiğin hazır eşyalar listeye döner</string>
+    <string name="deprem_restore_none">Eksik önerilen eşya yok</string>
+    <string name="deprem_restore_done">%1$d eşya geri eklendi</string>
+    <string name="deprem_set_about">Hakkında</string>
+    <string name="deprem_set_app_permissions">Uygulama izinleri</string>
+    <string name="deprem_about_text">Deprem Çantam %1$s · Reklam yok, hesap yok, internet izni yok. Verilerin sadece bu telefonda durur.</string>
+    <string-array name="guide_numbers">
+        <item>112: Ambulans, itfaiye, polis, jandarma ve AFAD için tek acil numara</item>
+        <item>Hat yoğunsa kısa SMS daha kolay ulaşır</item>
+        <item>Bu uygulamadaki Acil sekmesinden konumunu tek tuşla hazırlayabilirsin</item>
+    </string-array>
+    <string-array name="guide_before">
+        <item>Dolapları, rafları ve ağır eşyaları duvara sabitle</item>
+        <item>Evde güvenli noktaları (sağlam masa altı, iç duvar dibi) belirle</item>
+        <item>Ailece buluşma yeri ve şehir dışından bir iletişim kişisi kararlaştırın</item>
+        <item>Deprem çantanı kapının yakınında tut, yılda iki kez kontrol et</item>
+        <item>Elektrik, su ve doğalgaz vanalarının yerini öğren</item>
+    </string-array>
+    <string-array name="guide_during">
+        <item>ÇÖK: Sarsıntı başlayınca olduğun yerde dizlerinin üzerine çök</item>
+        <item>KAPAN: Başını ve enseni kollarınla koru, sağlam bir masanın altına gir</item>
+        <item>TUTUN: Sarsıntı bitene kadar masanın ayağına tutun</item>
+        <item>Merdivene, asansöre ve balkona koşma; pencerelerden uzak dur</item>
+        <item>Dışarıdaysan binalardan, direklerden ve ağaçlardan uzaklaş</item>
+        <item>Araçtaysan güvenli bir yerde dur, köprü ve tünelden uzak dur</item>
+    </string-array>
+    <string-array name="guide_after">
+        <item>Önce kendini, sonra çevreni kontrol et</item>
+        <item>Gaz kokusu varsa çakmak ve elektrik düğmesi kullanma, vanayı kapat</item>
+        <item>Hasarlı binaya girme, artçı sarsıntılara hazırlıklı ol</item>
+        <item>Enkaz altındaysan hareketsiz kal, ağzını kapat, düdük çal ya da boruya vur</item>
+        <item>Resmi açıklamaları radyodan takip et, söylentilere itibar etme</item>
+    </string-array>
+    <string-array name="guide_kit">
+        <item>Su ve yiyecek en az 3 gün yetecek kadar olsun</item>
+        <item>Su ve konservelerin tarihini uygulamaya gir, dolmadan uyarayım</item>
+        <item>Bebek, yaşlı ya da evcil hayvan için ihtiyaçları ekle</item>
+        <item>Çantayı herkesin bildiği, kolay ulaşılan bir yerde tut</item>
+    </string-array>
+    <string-array name="guide_phone">
+        <item>Hatları meşgul etmemek için arama yerine kısa mesaj kullan</item>
+        <item>Ekran parlaklığını düşür, gereksiz uygulamaları kapat</item>
+        <item>\"Ben iyiyim\" butonuyla yakınlarına tek seferde haber ver</item>
+        <item>Powerbank\'ını dolu tut</item>
+    </string-array>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ana ekran -->
+    <string name="lumio_greeting_morning">Günaydın</string>
+    <string name="lumio_greeting_day">İyi günler</string>
+    <string name="lumio_greeting_evening">İyi akşamlar</string>
+    <string name="lumio_greeting_night">İyi geceler</string>
+    <string name="lumio_home_section">Uygulamaların</string>
+    <string name="lumio_open_failed">Bu uygulama açılamadı</string>
+    <string name="lumio_cd_settings">Ayarlar</string>
+    <string name="lumio_cd_back">Geri</string>
+
+    <!-- Modüller -->
+    <string name="lumio_mod_ilac_title">İlaç Hatırlatıcı</string>
+    <string name="lumio_mod_ilac_subtitle">Dozlarını kaçırma</string>
+    <string name="lumio_mod_deprem_title">Deprem Çantam</string>
+    <string name="lumio_mod_deprem_subtitle">Acil durum çantan ve SOS</string>
+    <string name="lumio_mod_fatura_title">Fatura Takibi</string>
+    <string name="lumio_mod_fatura_subtitle">Fatura ve abonelikler</string>
+
+    <!-- Ayarlar -->
+    <string name="lumio_settings_title">Ayarlar</string>
+    <string name="lumio_section_appearance">Görünüm</string>
+    <string name="lumio_section_color">Renk</string>
+    <string name="lumio_section_language">Dil</string>
+    <string name="lumio_section_about">Hakkında</string>
+    <string name="lumio_mode_system">Sistem</string>
+    <string name="lumio_mode_light">Açık</string>
+    <string name="lumio_mode_dark">Koyu</string>
+    <string name="lumio_mode_black">Düz siyah</string>
+    <string name="lumio_mode_white">Düz beyaz</string>
+    <string name="lumio_accent_ocean">Okyanus</string>
+    <string name="lumio_accent_teal">Turkuaz</string>
+    <string name="lumio_accent_lavender">Lavanta</string>
+    <string name="lumio_accent_rose">Gül</string>
+    <string name="lumio_accent_sunset">Gün batımı</string>
+    <string name="lumio_lang_system">Sistem</string>
+    <string name="lumio_note_shared">Tema ve dil tüm uygulamalarda ortak</string>
+    <string name="lumio_about_version">Sürüm</string>
+    <string name="lumio_about_source">Kaynak kod</string>
+    <string name="lumio_selected">%1$s, seçili</string>
+</resources>

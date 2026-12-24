@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Theme attributes for the switchable themes (accent x surface). Set in Theme.Fatura and in the
+     ThemeOverlay.Fatura.* overlays that ThemeManager applies at runtime. Use ?attr/... in XML and
+     attrColor(R.attr....) / MaterialColors.getColor(...) in Kotlin. -->
+<resources>
+    <!-- Glass surfaces -->
+    <attr name="fatura_glassFill" format="color" />
+    <attr name="fatura_glassFillStrong" format="color" />
+    <attr name="fatura_glassStroke" format="color" />
+    <attr name="fatura_glassSheen" format="color" />
+    <attr name="fatura_glassTint" format="color" />
+    <attr name="fatura_glassDialog" format="color" />
+    <attr name="fatura_glassPressed" format="color" />
+    <!-- Fill of text fields and unchecked chips -->
+    <attr name="fatura_glassField" format="color" />
+
+    <!-- Drifting background blobs and window gradient -->
+    <attr name="fatura_blob1" format="color" />
+    <attr name="fatura_blob2" format="color" />
+    <attr name="fatura_blob3" format="color" />
+    <attr name="fatura_blob4" format="color" />
+    <attr name="fatura_bgTop" format="color" />
+    <attr name="fatura_bgMid" format="color" />
+    <attr name="fatura_bgBottom" format="color" />
+    <!-- false on the plain black / plain white surfaces: no blobs, no blur -->
+    <attr name="fatura_showGlassBlobs" format="boolean" />
+
+    <!-- Text & brand -->
+    <attr name="fatura_textMuted" format="color" />
+    <attr name="fatura_brandColor" format="color" />
+    <attr name="fatura_brandColor2" format="color" />
+    <attr name="fatura_brandColorLight" format="color" />
+    <attr name="fatura_onBrand" format="color" />
+
+    <!-- Status -->
+    <attr name="fatura_statusPaid" format="color" />
+    <attr name="fatura_statusDue" format="color" />
+    <attr name="fatura_statusOverdue" format="color" />
+    <attr name="fatura_statusUpcoming" format="color" />
+
+    <!-- Charts -->
+    <attr name="fatura_chartTrack" format="color" />
+    <attr name="fatura_chartBarInactive" format="color" />
+    <!-- Second chart color (subscriptions in the bills / subscriptions split) -->
+    <attr name="fatura_chartAccent" format="color" />
+</resources>

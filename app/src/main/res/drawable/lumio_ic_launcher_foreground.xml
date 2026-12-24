@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher foreground: a glass orb with an "L" drawn in light. Kept inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer glow -->
+    <path android:pathData="M54,22a32,32 0 1,0 0.01,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="54"
+                android:gradientRadius="32"
+                android:type="radial">
+                <item android:color="#0067E8F9" android:offset="0.72" />
+                <item android:color="#3367E8F9" android:offset="0.86" />
+                <item android:color="#0067E8F9" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Glass orb body -->
+    <path android:pathData="M54,28a26,26 0 1,0 0.01,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="44"
+                android:centerY="40"
+                android:gradientRadius="36"
+                android:type="radial">
+                <item android:color="#66FFFFFF" android:offset="0" />
+                <item android:color="#29FFFFFF" android:offset="0.55" />
+                <item android:color="#14FFFFFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Orb rim -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,28a26,26 0 1,0 0.01,0z"
+        android:strokeWidth="1.4"
+        android:strokeColor="#80FFFFFF" />
+    <!-- Specular highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33.33,46.48A22,22 0 0,1 46.48,33.33"
+        android:strokeWidth="2.2"
+        android:strokeColor="#B3FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Soft halo behind the letter -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M47,40V65H63"
+        android:strokeWidth="9"
+        android:strokeColor="#3367E8F9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- The "L" of light -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M47,40V65H63"
+        android:strokeWidth="4.6"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Spark -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M64,38.5l1.2,2.8l2.8,1.2l-2.8,1.2l-1.2,2.8l-1.2,-2.8l-2.8,-1.2l2.8,-1.2z" />
+</vector>

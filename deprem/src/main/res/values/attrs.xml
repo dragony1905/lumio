@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="deprem_glassTintColor" format="color" />
+    <attr name="deprem_blobColor1" format="color" />
+    <attr name="deprem_blobColor2" format="color" />
+    <attr name="deprem_blobColor3" format="color" />
+    <attr name="deprem_blobColor4" format="color" />
+    <attr name="deprem_glassFill" format="color" />
+    <attr name="deprem_glassFillStrong" format="color" />
+    <attr name="deprem_glassStroke" format="color" />
+</resources>

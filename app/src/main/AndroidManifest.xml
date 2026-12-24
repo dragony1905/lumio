@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lumio shell. No permissions here: each module's manifest brings only what it needs. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:name=".LumioApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/lumio_ic_launcher"
+        android:label="@string/lumio_app_name"
+        android:localeConfig="@xml/lumio_locales_config"
+        android:roundIcon="@mipmap/lumio_ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Lumio"
+        tools:targetApi="34">
+
+        <activity
+            android:name=".ui.HomeActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+
+        <!-- In-app language on Android 12 and lower: AppCompat stores the choice itself -->
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+    </application>
+</manifest>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lumio_app_name" translatable="false">Lumio</string>
+
+    <!-- Home -->
+    <string name="lumio_greeting_morning">Good morning</string>
+    <string name="lumio_greeting_day">Good afternoon</string>
+    <string name="lumio_greeting_evening">Good evening</string>
+    <string name="lumio_greeting_night">Good night</string>
+    <string name="lumio_home_section">Your apps</string>
+    <string name="lumio_open_failed">Couldn\'t open this app</string>
+    <string name="lumio_cd_settings">Settings</string>
+    <string name="lumio_cd_back">Back</string>
+
+    <!-- Modules -->
+    <string name="lumio_mod_ilac_title">Medicine Reminder</string>
+    <string name="lumio_mod_ilac_subtitle">Never miss a dose</string>
+    <string name="lumio_mod_deprem_title">Emergency Kit</string>
+    <string name="lumio_mod_deprem_subtitle">Your go-bag and SOS tools</string>
+    <string name="lumio_mod_fatura_title">Bill Tracker</string>
+    <string name="lumio_mod_fatura_subtitle">Bills and subscriptions</string>
+
+    <!-- Settings -->
+    <string name="lumio_settings_title">Settings</string>
+    <string name="lumio_section_appearance">Appearance</string>
+    <string name="lumio_section_color">Color</string>
+    <string name="lumio_section_language">Language</string>
+    <string name="lumio_section_about">About</string>
+    <string name="lumio_mode_system">System</string>
+    <string name="lumio_mode_light">Light</string>
+    <string name="lumio_mode_dark">Dark</string>
+    <string name="lumio_mode_black">Pure black</string>
+    <string name="lumio_mode_white">Pure white</string>
+    <string name="lumio_accent_ocean">Ocean</string>
+    <string name="lumio_accent_teal">Teal</string>
+    <string name="lumio_accent_lavender">Lavender</string>
+    <string name="lumio_accent_rose">Rose</string>
+    <string name="lumio_accent_sunset">Sunset</string>
+    <string name="lumio_lang_system">System</string>
+    <string name="lumio_lang_tr" translatable="false">Türkçe</string>
+    <string name="lumio_lang_en" translatable="false">English</string>
+    <string name="lumio_note_shared">Theme and language apply to every app</string>
+    <string name="lumio_about_version">Version</string>
+    <string name="lumio_about_source">Source code</string>
+    <string name="lumio_about_link" translatable="false">github.com/dragony1905/lumio</string>
+    <string name="lumio_selected">%1$s, selected</string>
+</resources>

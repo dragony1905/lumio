@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_kit" android:icon="@drawable/deprem_ic_bag" android:title="@string/deprem_tab_kit" />
+    <item android:id="@+id/nav_sos" android:icon="@drawable/deprem_ic_sos" android:title="@string/deprem_tab_sos" />
+    <item android:id="@+id/nav_guide" android:icon="@drawable/deprem_ic_book" android:title="@string/deprem_tab_guide" />
+</menu>

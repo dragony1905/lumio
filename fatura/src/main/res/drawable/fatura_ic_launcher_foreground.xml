@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Receipt with an amber "paid" coin. Keep inside the 66dp safe zone (21..87). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- soft shadow -->
+    <path
+        android:fillColor="#2E1E1B4B"
+        android:pathData="M40,32h24a4,4 0 0 1 4,4v42l-4,-3l-4,3l-4,-3l-4,3l-4,-3l-4,3l-4,-3l-4,3V36a4,4 0 0 1 4,-4z" />
+    <!-- receipt body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40,29h24a4,4 0 0 1 4,4v42l-4,-3l-4,3l-4,-3l-4,3l-4,-3l-4,3l-4,-3l-4,3V33a4,4 0 0 1 4,-4z" />
+    <!-- lines -->
+    <path
+        android:fillColor="#FF7C3AED"
+        android:pathData="M44,38h16a2,2 0 0 1 0,4h-16a2,2 0 0 1 0,-4z" />
+    <path
+        android:fillColor="#668B5CF6"
+        android:pathData="M44,47h16a2,2 0 0 1 0,4h-16a2,2 0 0 1 0,-4z" />
+    <path
+        android:fillColor="#668B5CF6"
+        android:pathData="M44,56h8a2,2 0 0 1 0,4h-8a2,2 0 0 1 0,-4z" />
+    <!-- coin ring separates it from the receipt -->
+    <path
+        android:fillColor="#FF5B3FE0"
+        android:pathData="M70,55a15,15 0 1 1 0,30a15,15 0 1 1 0,-30z" />
+    <!-- amber coin -->
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M70,58a12,12 0 1 1 0,24a12,12 0 1 1 0,-24z" />
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M70,58a12,12 0 0 1 11.6,9a14,14 0 0 0 -21.4,-3.9a12,12 0 0 1 9.8,-5.1z" />
+    <!-- check -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M64.6,70.4l3.7,3.7l7.1,-7.4"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

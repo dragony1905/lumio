@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deprem_app_name">Quake Kit</string>
+    <string name="deprem_tab_kit">My kit</string>
+    <string name="deprem_tab_sos">SOS</string>
+    <string name="deprem_tab_sos_title">Emergency</string>
+    <string name="deprem_tab_guide">Guide</string>
+    <string name="deprem_settings">Settings</string>
+    <string name="deprem_add_item">Add item</string>
+    <string name="deprem_edit_item">Edit item</string>
+    <string name="deprem_save">Save</string>
+    <string name="deprem_cancel">Cancel</string>
+    <string name="deprem_delete">Delete</string>
+    <string name="deprem_percent_n">%1$d%%</string>
+    <string name="deprem_ready_full">Your kit is ready</string>
+    <string name="deprem_ready_good">Almost ready</string>
+    <string name="deprem_ready_some">Getting there</string>
+    <string name="deprem_ready_none">Let\'s pack your kit</string>
+    <string name="deprem_ready_count">%1$d of %2$d items packed</string>
+    <string name="deprem_expired_count">%1$d item(s) expired</string>
+    <string name="deprem_soon_count">%1$d item(s) expiring soon</string>
+    <string name="deprem_filter_all">All</string>
+    <string name="deprem_filter_missing">Missing</string>
+    <string name="deprem_filter_expiry">Expiry</string>
+    <string name="deprem_qty_n">Qty %1$d</string>
+    <string name="deprem_expiry_on">Exp: %1$s</string>
+    <string name="deprem_expiry_add_hint">Add date</string>
+    <string name="deprem_badge_expired">Expired</string>
+    <string name="deprem_badge_today">Today</string>
+    <string name="deprem_badge_days">%1$d days</string>
+    <string name="deprem_cd_packed">Packed</string>
+    <string name="deprem_cd_not_packed">Not packed</string>
+    <string name="deprem_cat_water">Water and food</string>
+    <string name="deprem_cat_first_aid">First aid and health</string>
+    <string name="deprem_cat_light">Light and communication</string>
+    <string name="deprem_cat_clothing">Clothing and shelter</string>
+    <string name="deprem_cat_documents">Documents and money</string>
+    <string name="deprem_cat_hygiene">Hygiene</string>
+    <string name="deprem_cat_tools">Tools</string>
+    <string name="deprem_item_water">Drinking water (2 litres per person per day)</string>
+    <string name="deprem_item_canned">Canned food</string>
+    <string name="deprem_item_bars">Biscuits and energy bars</string>
+    <string name="deprem_item_first_aid">First aid kit</string>
+    <string name="deprem_item_meds">Personal medicines and prescription copy</string>
+    <string name="deprem_item_mask">Dust mask</string>
+    <string name="deprem_item_torch">Flashlight</string>
+    <string name="deprem_item_batteries">Spare batteries</string>
+    <string name="deprem_item_powerbank">Charged power bank and cable</string>
+    <string name="deprem_item_radio">Battery radio</string>
+    <string name="deprem_item_whistle">Whistle</string>
+    <string name="deprem_item_blanket">Blanket or thermal sheet</string>
+    <string name="deprem_item_clothes">Spare clothes and underwear</string>
+    <string name="deprem_item_raincoat">Raincoat</string>
+    <string name="deprem_item_gloves">Work gloves</string>
+    <string name="deprem_item_documents">Copies of ID, deeds and insurance</string>
+    <string name="deprem_item_cash">Cash (coins and notes)</string>
+    <string name="deprem_item_contact_list">Written emergency contact list</string>
+    <string name="deprem_item_wipes">Wet wipes</string>
+    <string name="deprem_item_sanitizer">Hand sanitizer</string>
+    <string name="deprem_item_toilet_paper">Toilet paper</string>
+    <string name="deprem_item_toothbrush">Toothbrush and toothpaste</string>
+    <string name="deprem_item_bags">Rubbish bags</string>
+    <string name="deprem_item_knife">Pocket knife or multi-tool</string>
+    <string name="deprem_item_lighter">Matches or lighter</string>
+    <string name="deprem_item_rope">Rope</string>
+    <string name="deprem_item_tape">Duct tape</string>
+    <string name="deprem_field_name">Item name</string>
+    <string name="deprem_field_category">Category</string>
+    <string name="deprem_field_details">Details</string>
+    <string name="deprem_field_qty">Quantity</string>
+    <string name="deprem_qty_minus">Decrease</string>
+    <string name="deprem_qty_plus">Increase</string>
+    <string name="deprem_field_packed">In the bag</string>
+    <string name="deprem_field_has_expiry">Has an expiry date</string>
+    <string name="deprem_field_expiry">Expiry date</string>
+    <string name="deprem_pick_date">Pick a date</string>
+    <string name="deprem_edit_hint">Add dates for water, food, batteries and medicines and I\'ll remind you before they expire.</string>
+    <string name="deprem_name_required">Give the item a name</string>
+    <string name="deprem_delete_item_q">Delete %1$s?</string>
+    <string name="deprem_sos_button">Send my location</string>
+    <string name="deprem_sos_sub">By SMS to your people</string>
+    <string name="deprem_loc_hint">Press the button: I find your location and prepare the message, you press send.</string>
+    <string name="deprem_loc_hint_permission">Location permission is asked on first press. Location is only read when you press.</string>
+    <string name="deprem_loc_last">Last known location: %1$s · ±%2$d m</string>
+    <string name="deprem_loc_searching">Finding your location…</string>
+    <string name="deprem_loc_denied">Location permission was not given. You can send the message without a location.</string>
+    <string name="deprem_loc_not_found">Location could not be found. Moving to an open area helps GPS.</string>
+    <string name="deprem_loc_off_title">Location is off</string>
+    <string name="deprem_loc_off_text">Your phone\'s location service is off. Turn it on so your people can see you on a map.</string>
+    <string name="deprem_loc_problem_title">No location</string>
+    <string name="deprem_open_settings">Open settings</string>
+    <string name="deprem_send_without_location">Send without location</string>
+    <string name="deprem_btn_safe">I\'m safe</string>
+    <string name="deprem_btn_share">Share</string>
+    <string name="deprem_safe_title">\"I\'m safe\" message</string>
+    <string name="deprem_via_sms">SMS to my people</string>
+    <string name="deprem_via_share">WhatsApp or another app</string>
+    <string name="deprem_share_title">Send the message</string>
+    <string name="deprem_tool_call" translatable="false">112</string>
+    <string name="deprem_tool_torch">Torch</string>
+    <string name="deprem_tool_whistle">Whistle</string>
+    <string name="deprem_state_on">on</string>
+    <string name="deprem_no_dialer">No phone app on this device</string>
+    <string name="deprem_torch_unavailable">Couldn\'t turn on the torch. This device may not have a flash.</string>
+    <string name="deprem_whistle_on">Whistle is playing. Press again to stop.</string>
+    <string name="deprem_whistle_failed">Couldn\'t play the sound</string>
+    <string name="deprem_contacts_title">My people</string>
+    <string name="deprem_contacts_empty">Add the people who should get your emergency message.</string>
+    <string name="deprem_btn_pick_contact">From contacts</string>
+    <string name="deprem_btn_add_contact">Add person</string>
+    <string name="deprem_field_contact_name">Name</string>
+    <string name="deprem_field_phone">Phone number</string>
+    <string name="deprem_phone_invalid">Enter a valid number</string>
+    <string name="deprem_pick_failed">Couldn\'t read the contact, add it by hand</string>
+    <string name="deprem_remove_contact_q">Remove %1$s from the list?</string>
+    <string name="deprem_no_contacts_title">No people added yet</string>
+    <string name="deprem_no_contacts_text">Add your people for SMS first, or share the message with an app like WhatsApp.</string>
+    <string name="deprem_sos_privacy">The app never sends SMS or makes calls by itself: your messaging app opens with the text ready and you press send. Location is read only when you press the button and is never uploaded.</string>
+    <string name="deprem_msg_sos">🆘 EMERGENCY! I may need help.</string>
+    <string name="deprem_msg_safe">✅ I\'m OK, I\'m safe.</string>
+    <string name="deprem_msg_location">My location: %1$s</string>
+    <string name="deprem_msg_accuracy">(±%1$d m, at %2$s)</string>
+    <string name="deprem_msg_no_location">(Couldn\'t get my location)</string>
+    <string name="deprem_msg_note">Note: %1$s</string>
+    <string name="deprem_guide_numbers_title">Emergency numbers</string>
+    <string name="deprem_call_112">Call 112</string>
+    <string name="deprem_guide_before_title">Before an earthquake</string>
+    <string name="deprem_guide_during_title">During: Drop, Cover, Hold on</string>
+    <string name="deprem_guide_after_title">After an earthquake</string>
+    <string name="deprem_guide_kit_title">Kit tips</string>
+    <string name="deprem_guide_phone_title">Use your phone wisely</string>
+    <string name="deprem_guide_source">Based on general guidance from AFAD (Türkiye\'s disaster agency). It does not replace official warnings. In an emergency call 112.</string>
+    <string name="deprem_channel_expiry">Expiry reminders</string>
+    <string name="deprem_channel_expiry_desc">Reminds you when kit items are about to expire</string>
+    <string name="deprem_notif_title_expired">%1$d item(s) expired</string>
+    <string name="deprem_notif_title_soon">%1$d item(s) expiring soon</string>
+    <string name="deprem_notif_title_both">%1$d expired, %2$d expiring soon</string>
+    <string name="deprem_notif_all_ok_title">Your kit is up to date</string>
+    <string name="deprem_notif_all_ok_text">Nothing has expired or is about to.</string>
+    <string name="deprem_notif_off">Notifications are off. You can turn them on in settings.</string>
+    <string name="deprem_set_appearance">Appearance</string>
+    <string name="deprem_set_appearance_hint">Plain white and plain black turn off the moving colours. Plain black saves battery on OLED screens.</string>
+    <string name="deprem_set_color_theme">Colour</string>
+    <string name="deprem_theme_system">System</string>
+    <string name="deprem_theme_light">Light</string>
+    <string name="deprem_theme_dark">Dark</string>
+    <string name="deprem_theme_white">Plain white</string>
+    <string name="deprem_theme_black">Plain black</string>
+    <string name="deprem_color_sunset">Orange</string>
+    <string name="deprem_color_rose">Red</string>
+    <string name="deprem_color_ocean">Blue</string>
+    <string name="deprem_color_teal">Green</string>
+    <string name="deprem_color_lavender">Purple</string>
+    <string name="deprem_set_language">Language</string>
+    <string name="deprem_lang_system">System</string>
+    <string name="deprem_set_reminders">Expiry reminders</string>
+    <string name="deprem_set_daily_check">Daily check</string>
+    <string name="deprem_set_daily_check_sub">Checks dates every morning</string>
+    <string name="deprem_set_remind_days">Remind me before</string>
+    <string name="deprem_days_n">%1$d days</string>
+    <string name="deprem_set_notif">Notification permission</string>
+    <string name="deprem_status_on">On</string>
+    <string name="deprem_status_off">Off, tap to turn on</string>
+    <string name="deprem_set_test">Check now</string>
+    <string name="deprem_set_message">Emergency message</string>
+    <string name="deprem_set_my_name">Your name (added to the message)</string>
+    <string name="deprem_set_note">Personal note</string>
+    <string name="deprem_set_note_helper">E.g. blood type, allergies. Only added to the message.</string>
+    <string name="deprem_set_kit">Kit</string>
+    <string name="deprem_set_restore">Restore recommended items</string>
+    <string name="deprem_set_restore_sub">Brings back recommended items you deleted</string>
+    <string name="deprem_restore_none">No recommended items missing</string>
+    <string name="deprem_restore_done">%1$d item(s) restored</string>
+    <string name="deprem_set_about">About</string>
+    <string name="deprem_set_app_permissions">App permissions</string>
+    <string name="deprem_about_text">Quake Kit %1$s · No ads, no account, no internet permission. Your data stays on this phone.</string>
+    <string-array name="guide_numbers">
+        <item>112: single emergency number for ambulance, fire, police and AFAD in Türkiye and the EU</item>
+        <item>If lines are busy, a short SMS gets through more easily</item>
+        <item>Use the SOS tab to prepare your location in one tap</item>
+    </string-array>
+    <string-array name="guide_before">
+        <item>Fix cupboards, shelves and heavy objects to the wall</item>
+        <item>Pick safe spots at home (under a sturdy table, by an inner wall)</item>
+        <item>Agree on a family meeting point and an out-of-town contact</item>
+        <item>Keep your kit near the door and check it twice a year</item>
+        <item>Learn where the power, water and gas shut-offs are</item>
+    </string-array>
+    <string-array name="guide_during">
+        <item>DROP: When shaking starts, get down on your hands and knees</item>
+        <item>COVER: Protect your head and neck, get under a sturdy table</item>
+        <item>HOLD ON: Hold the table leg until the shaking stops</item>
+        <item>Don\'t run to stairs, lifts or balconies; stay away from windows</item>
+        <item>Outside, move away from buildings, poles and trees</item>
+        <item>In a car, stop somewhere safe, away from bridges and tunnels</item>
+    </string-array>
+    <string-array name="guide_after">
+        <item>Check yourself first, then the people around you</item>
+        <item>If you smell gas, don\'t use lighters or switches, close the valve</item>
+        <item>Don\'t enter damaged buildings, expect aftershocks</item>
+        <item>If trapped, stay still, cover your mouth, blow a whistle or tap a pipe</item>
+        <item>Follow official updates on the radio, ignore rumours</item>
+    </string-array>
+    <string-array name="guide_kit">
+        <item>Pack water and food for at least 3 days</item>
+        <item>Enter dates for water and cans so I can remind you</item>
+        <item>Add what babies, elderly people or pets need</item>
+        <item>Keep the kit somewhere everyone knows and can reach</item>
+    </string-array>
+    <string-array name="guide_phone">
+        <item>Text instead of calling so lines stay free</item>
+        <item>Lower brightness and close apps you don\'t need</item>
+        <item>Use \"I\'m safe\" to tell your people in one go</item>
+        <item>Keep your power bank charged</item>
+    </string-array>
+</resources>

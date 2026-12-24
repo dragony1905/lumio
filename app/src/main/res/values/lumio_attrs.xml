@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lumio shell theme attributes. Set by Theme.Lumio and changed by the ThemeOverlay.Lumio.* overlays. -->
+<resources>
+    <attr name="lumio_glassFill" format="color|reference" />
+    <attr name="lumio_glassStroke" format="color|reference" />
+    <attr name="lumio_glassSheen" format="color|reference" />
+    <attr name="lumio_glassPressed" format="color|reference" />
+    <attr name="lumio_trackFill" format="color|reference" />
+    <attr name="lumio_thumbFill" format="color|reference" />
+    <attr name="lumio_textPrimary" format="color|reference" />
+    <attr name="lumio_textMuted" format="color|reference" />
+    <attr name="lumio_accent" format="color|reference" />
+    <attr name="lumio_accent2" format="color|reference" />
+    <attr name="lumio_blob1" format="color|reference" />
+    <attr name="lumio_blob2" format="color|reference" />
+    <attr name="lumio_blob3" format="color|reference" />
+    <attr name="lumio_blob4" format="color|reference" />
+    <attr name="lumio_showBlobs" format="boolean" />
+</resources>

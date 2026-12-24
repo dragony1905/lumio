@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings screen (iOS style) and glass widgets. -->
+<resources>
+    <string name="fatura_s_title">Settings</string>
+    <string name="fatura_s_section_appearance">Appearance</string>
+    <string name="fatura_s_section_general">General</string>
+    <string name="fatura_s_accent">Color</string>
+    <string name="fatura_s_theme_note">Pure black looks sharp and saves battery on OLED screens. Pure white keeps everything clean and bright.</string>
+    <string name="fatura_s_lang_system">System</string>
+    <string name="fatura_s_language_note">“System” uses your phone\'s language. Amounts are shown with the chosen currency symbol; nothing is converted.</string>
+    <string name="fatura_s_test_sub">Check that reminders reach you</string>
+    <string name="fatura_s_download_sub">The newest APK, straight from GitHub</string>
+    <string name="fatura_s_switch_on">On</string>
+    <string name="fatura_s_switch_off">Off</string>
+</resources>

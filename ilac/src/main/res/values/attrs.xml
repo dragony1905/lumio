@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="ilac_glassTintColor" format="color" />
+    <attr name="ilac_blobColor1" format="color" />
+    <attr name="ilac_blobColor2" format="color" />
+    <attr name="ilac_blobColor3" format="color" />
+    <attr name="ilac_blobColor4" format="color" />
+    <attr name="ilac_glassFillColor" format="color" />
+    <attr name="ilac_glassFillStrongColor" format="color" />
+    <attr name="ilac_glassStrokeColor" format="color" />
+    <attr name="ilac_glassSheenColor" format="color" />
+    <attr name="ilac_glassDialogColor" format="color" />
+    <attr name="ilac_liquidEnabled" format="boolean" />
+</resources>

@@ -1,0 +1,25 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:angle="315"
+                android:startColor="#FFB91C1C"
+                android:centerColor="#FFEF4444"
+                android:endColor="#FFF97316" />
+        </shape>
+    </item>
+    <!-- camın üst kenarındaki parlama -->
+    <item android:bottom="40dp">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="270"
+                android:startColor="#66FFFFFF"
+                android:endColor="#00FFFFFF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <stroke android:width="2dp" android:color="#80FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

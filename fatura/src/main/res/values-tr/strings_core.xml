@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fatura_app_name">Fatura Takibi</string>
+
+    <string name="fatura_period_weekly">Haftalık</string>
+    <string name="fatura_period_monthly">Aylık</string>
+    <string name="fatura_period_quarterly">3 ayda bir</string>
+    <string name="fatura_period_yearly">Yıllık</string>
+    <string name="fatura_period_once">Tek seferlik</string>
+
+    <string name="fatura_cat_electricity">Elektrik</string>
+    <string name="fatura_cat_water">Su</string>
+    <string name="fatura_cat_gas">Doğalgaz</string>
+    <string name="fatura_cat_internet">İnternet</string>
+    <string name="fatura_cat_phone">Telefon</string>
+    <string name="fatura_cat_rent">Kira</string>
+    <string name="fatura_cat_dues">Aidat</string>
+    <string name="fatura_cat_credit_card">Kredi kartı</string>
+    <string name="fatura_cat_loan">Kredi</string>
+    <string name="fatura_cat_insurance">Sigorta</string>
+    <string name="fatura_cat_education">Eğitim</string>
+    <string name="fatura_cat_streaming">Dizi ve film</string>
+    <string name="fatura_cat_music">Müzik</string>
+    <string name="fatura_cat_gaming">Oyun</string>
+    <string name="fatura_cat_cloud">Bulut depolama</string>
+    <string name="fatura_cat_software">Uygulama ve yazılım</string>
+    <string name="fatura_cat_gym">Spor salonu</string>
+    <string name="fatura_cat_news">Haber ve dergi</string>
+    <string name="fatura_cat_other">Diğer</string>
+
+    <string name="fatura_rel_today">Bugün</string>
+    <string name="fatura_rel_tomorrow">Yarın</string>
+    <string name="fatura_rel_yesterday">Dün</string>
+    <plurals name="fatura_rel_days_left">
+        <item quantity="one">%d gün kaldı</item>
+        <item quantity="other">%d gün kaldı</item>
+    </plurals>
+    <plurals name="fatura_rel_days_overdue">
+        <item quantity="one">%d gün gecikti</item>
+        <item quantity="other">%d gün gecikti</item>
+    </plurals>
+
+    <string name="fatura_ch_due">Ödeme hatırlatmaları</string>
+    <string name="fatura_ch_due_desc">Fatura ya da abonelik ödeme günü yaklaşınca hatırlatır</string>
+    <string name="fatura_ch_auto">Otomatik ödemeler</string>
+    <string name="fatura_ch_auto_desc">Otomatik ödemeli bir fatura ödendi sayılınca haber verir</string>
+
+    <string name="fatura_notif_due_today">%1$s · son ödeme günü bugün</string>
+    <plurals name="fatura_notif_due_in">
+        <item quantity="one">%1$s · son ödeme yarın</item>
+        <item quantity="other">%1$s · son ödemeye %2$d gün kaldı</item>
+    </plurals>
+    <plurals name="fatura_notif_overdue">
+        <item quantity="one">%1$s · %2$d gün gecikti</item>
+        <item quantity="other">%1$s · %2$d gün gecikti</item>
+    </plurals>
+    <plurals name="fatura_notif_autopaid_title">
+        <item quantity="one">%d otomatik ödeme ödendi sayıldı</item>
+        <item quantity="other">%d otomatik ödeme ödendi sayıldı</item>
+    </plurals>
+    <string name="fatura_notif_autopaid_text">%s. Emin olmak istersen banka uygulamana bakabilirsin.</string>
+    <string name="fatura_action_mark_paid">Ödendi</string>
+</resources>

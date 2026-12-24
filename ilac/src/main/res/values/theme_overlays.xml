@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ThemeOverlay.Ilac.Teal" parent="">
+        <item name="colorPrimary">@color/ilac_th_teal_primary</item>
+        <item name="colorPrimaryContainer">@color/ilac_th_teal_container</item>
+        <item name="ilac_glassTintColor">@color/ilac_th_teal_tint</item>
+        <item name="ilac_blobColor1">@color/ilac_th_teal_blob1</item>
+        <item name="ilac_blobColor2">@color/ilac_th_teal_blob2</item>
+        <item name="ilac_blobColor3">@color/ilac_th_teal_blob3</item>
+        <item name="ilac_blobColor4">@color/ilac_th_teal_blob4</item>
+    </style>
+    <style name="ThemeOverlay.Ilac.Ocean" parent="">
+        <item name="colorPrimary">@color/ilac_th_ocean_primary</item>
+        <item name="colorPrimaryContainer">@color/ilac_th_ocean_container</item>
+        <item name="ilac_glassTintColor">@color/ilac_th_ocean_tint</item>
+        <item name="ilac_blobColor1">@color/ilac_th_ocean_blob1</item>
+        <item name="ilac_blobColor2">@color/ilac_th_ocean_blob2</item>
+        <item name="ilac_blobColor3">@color/ilac_th_ocean_blob3</item>
+        <item name="ilac_blobColor4">@color/ilac_th_ocean_blob4</item>
+    </style>
+    <style name="ThemeOverlay.Ilac.Lavender" parent="">
+        <item name="colorPrimary">@color/ilac_th_lavender_primary</item>
+        <item name="colorPrimaryContainer">@color/ilac_th_lavender_container</item>
+        <item name="ilac_glassTintColor">@color/ilac_th_lavender_tint</item>
+        <item name="ilac_blobColor1">@color/ilac_th_lavender_blob1</item>
+        <item name="ilac_blobColor2">@color/ilac_th_lavender_blob2</item>
+        <item name="ilac_blobColor3">@color/ilac_th_lavender_blob3</item>
+        <item name="ilac_blobColor4">@color/ilac_th_lavender_blob4</item>
+    </style>
+    <style name="ThemeOverlay.Ilac.Rose" parent="">
+        <item name="colorPrimary">@color/ilac_th_rose_primary</item>
+        <item name="colorPrimaryContainer">@color/ilac_th_rose_container</item>
+        <item name="ilac_glassTintColor">@color/ilac_th_rose_tint</item>
+        <item name="ilac_blobColor1">@color/ilac_th_rose_blob1</item>
+        <item name="ilac_blobColor2">@color/ilac_th_rose_blob2</item>
+        <item name="ilac_blobColor3">@color/ilac_th_rose_blob3</item>
+        <item name="ilac_blobColor4">@color/ilac_th_rose_blob4</item>
+    </style>
+    <style name="ThemeOverlay.Ilac.Sunset" parent="">
+        <item name="colorPrimary">@color/ilac_th_sunset_primary</item>
+        <item name="colorPrimaryContainer">@color/ilac_th_sunset_container</item>
+        <item name="ilac_glassTintColor">@color/ilac_th_sunset_tint</item>
+        <item name="ilac_blobColor1">@color/ilac_th_sunset_blob1</item>
+        <item name="ilac_blobColor2">@color/ilac_th_sunset_blob2</item>
+        <item name="ilac_blobColor3">@color/ilac_th_sunset_blob3</item>
+        <item name="ilac_blobColor4">@color/ilac_th_sunset_blob4</item>
+    </style>
+</resources>

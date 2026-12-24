@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Deprem" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/deprem_md_primary</item>
+        <item name="colorOnPrimary">@color/deprem_md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/deprem_md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/deprem_md_on_primary_container</item>
+        <item name="colorSecondary">@color/deprem_md_secondary</item>
+        <item name="colorOnSecondary">@color/deprem_md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/deprem_md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/deprem_md_on_secondary_container</item>
+        <item name="colorTertiary">@color/deprem_md_tertiary</item>
+        <item name="android:colorBackground">@color/deprem_md_background</item>
+        <item name="colorSurface">@color/deprem_md_surface</item>
+        <item name="colorOnSurface">@color/deprem_md_on_surface</item>
+        <item name="colorSurfaceVariant">@color/deprem_md_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/deprem_md_on_surface_variant</item>
+        <item name="colorOutline">@color/deprem_md_outline</item>
+
+        <!-- Cam görünümü: arka plan degrade, sistem çubukları saydam -->
+        <item name="android:windowBackground">@drawable/deprem_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/deprem_light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/deprem_light_bars</item>
+
+        <!-- Modern yazı tipi: Inter (uygulamaya gömülü) -->
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.Deprem.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Deprem.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Deprem.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Deprem.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Deprem.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Deprem.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Deprem.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Deprem.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Deprem.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Deprem.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Deprem.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Deprem.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Deprem.LabelSmall</item>
+
+        <item name="deprem_glassTintColor">@color/deprem_glass_tint</item>
+        <item name="deprem_glassFill">@color/deprem_glass_fill</item>
+        <item name="deprem_glassFillStrong">@color/deprem_glass_fill_strong</item>
+        <item name="deprem_glassStroke">@color/deprem_glass_stroke</item>
+        <item name="deprem_blobColor1">@color/deprem_blob_1</item>
+        <item name="deprem_blobColor2">@color/deprem_blob_2</item>
+        <item name="deprem_blobColor3">@color/deprem_blob_3</item>
+        <item name="deprem_blobColor4">@color/deprem_blob_4</item>
+
+        <item name="materialCardViewStyle">@style/Deprem.Card</item>
+        <item name="shapeAppearanceCornerLarge">@style/Deprem.Shape.Large</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Deprem.Shape.ExtraLarge</item>
+        <item name="materialAlertDialogTheme">@style/Deprem.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Material3.BottomSheetDialog</item>
+    </style>
+
+    <style name="Deprem.Shape.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="Deprem.Shape.ExtraLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">32dp</item>
+    </style>
+
+    <style name="Deprem.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="backgroundTint">@color/deprem_glass_dialog</item>
+    </style>
+
+    <!-- Buzlu cam kart -->
+    <style name="Deprem.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/deprem_glassFill</item>
+        <item name="cardCornerRadius">28dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">?attr/deprem_glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Deprem.Card.Strong">
+        <item name="cardBackgroundColor">?attr/deprem_glassFillStrong</item>
+    </style>
+
+    <style name="Deprem.Chip.Filter" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/deprem_chip_glass_bg</item>
+        <item name="chipStrokeColor">?attr/deprem_glassStroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">50dp</item>
+        <item name="chipMinHeight">40dp</item>
+    </style>
+
+    <style name="Deprem.Chip.Input" parent="Widget.Material3.Chip.Input">
+        <item name="chipBackgroundColor">?attr/deprem_glassFill</item>
+        <item name="chipStrokeColor">?attr/deprem_glassStroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">50dp</item>
+        <item name="chipMinHeight">44dp</item>
+    </style>
+
+    <style name="Deprem.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">?attr/deprem_glassFill</item>
+        <item name="boxStrokeColor">?attr/colorPrimary</item>
+        <item name="boxCornerRadiusTopStart">18dp</item>
+        <item name="boxCornerRadiusTopEnd">18dp</item>
+        <item name="boxCornerRadiusBottomStart">18dp</item>
+        <item name="boxCornerRadiusBottomEnd">18dp</item>
+    </style>
+
+    <style name="Deprem.GlassButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">?attr/deprem_glassFillStrong</item>
+        <item name="strokeColor">?attr/deprem_glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Deprem.ToolbarTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Deprem.SectionTitle" parent="">
+        <item name="android:textAppearance">?attr/textAppearanceTitleSmall</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:layout_marginTop">22dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:layout_marginStart">4dp</item>
+    </style>
+
+    <style name="Deprem.Shape.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Deprem.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/deprem_glassTintColor</item>
+    </style>
+
+    <!-- Düz beyaz: hareketli renkler yok, sade zemin, ince gri kenarlı kartlar -->
+    <style name="ThemeOverlay.Deprem.PureWhite" parent="">
+        <item name="android:windowBackground">@color/deprem_pure_white</item>
+        <item name="android:colorBackground">@color/deprem_pure_white</item>
+        <item name="colorSurface">@color/deprem_pure_white</item>
+        <item name="deprem_glassFill">#FFF4F4F7</item>
+        <item name="deprem_glassFillStrong">#FFFFFFFF</item>
+        <item name="deprem_glassStroke">#FFE3E3E8</item>
+    </style>
+
+    <!-- Düz siyah (AMOLED): tamamen siyah zemin, pil dostu -->
+    <style name="ThemeOverlay.Deprem.PureBlack" parent="">
+        <item name="android:windowBackground">@color/deprem_pure_black</item>
+        <item name="android:colorBackground">@color/deprem_pure_black</item>
+        <item name="colorSurface">@color/deprem_pure_black</item>
+        <item name="deprem_glassFill">#FF111113</item>
+        <item name="deprem_glassFillStrong">#FF1C1C1F</item>
+        <item name="deprem_glassStroke">#FF2C2C30</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Deprem.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <!-- Hap şeklinde cam buton -->
+    <style name="Deprem.PillButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">?attr/deprem_glassFillStrong</item>
+        <item name="strokeColor">?attr/deprem_glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelLarge</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="shapeAppearance">@style/Deprem.Shape.Pill</item>
+        <item name="rippleColor">?attr/deprem_glassTintColor</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- Hap şeklinde dolu ana buton -->
+    <style name="Deprem.PrimaryPill" parent="Widget.Material3.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="shapeAppearance">@style/Deprem.Shape.Pill</item>
+        <item name="elevation">0dp</item>
+    </style>
+</resources>

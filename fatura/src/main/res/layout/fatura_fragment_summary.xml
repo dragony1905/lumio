@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/summary_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:paddingBottom="@dimen/fatura_nav_clearance"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/summary_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/fatura_screen_padding"
+            android:paddingTop="6dp"
+            android:paddingEnd="@dimen/fatura_screen_padding">
+
+            <!-- Month header -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_header"
+                style="@style/Fatura.Card.Strong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/fatura_glass_sheen">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="22dp">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/sum_month"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/fatura_bg_glass_pill"
+                                android:paddingStart="12dp"
+                                android:paddingTop="4dp"
+                                android:paddingEnd="12dp"
+                                android:paddingBottom="4dp"
+                                android:textColor="?attr/colorPrimary"
+                                android:textSize="13sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="14dp"
+                                android:text="@string/fatura_summary_total_label"
+                                android:textColor="?attr/fatura_textMuted"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/sum_total"
+                                style="@style/Fatura.BigNumber"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp" />
+
+                            <TextView
+                                android:id="@+id/sum_paid_left"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:fontFeatureSettings="tnum"
+                                android:textColor="?attr/fatura_textMuted"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/sum_overdue"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="10dp"
+                                android:background="@drawable/fatura_bg_glass_pill"
+                                android:drawablePadding="6dp"
+                                android:gravity="center_vertical"
+                                android:paddingStart="10dp"
+                                android:paddingTop="5dp"
+                                android:paddingEnd="12dp"
+                                android:paddingBottom="5dp"
+                                android:textColor="?attr/fatura_statusOverdue"
+                                android:textSize="13sp"
+                                android:textStyle="bold"
+                                android:visibility="gone"
+                                app:drawableStartCompat="@drawable/fatura_ic_warning"
+                                app:drawableTint="?attr/fatura_statusOverdue" />
+                        </LinearLayout>
+
+                        <com.dragony.faturatakibi.ui.RingView
+                            android:id="@+id/sum_ring"
+                            android:layout_width="@dimen/fatura_ring_size"
+                            android:layout_height="@dimen/fatura_ring_size"
+                            android:layout_marginStart="12dp" />
+                    </LinearLayout>
+                </FrameLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Subscriptions -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_subs"
+                style="@style/Fatura.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/fatura_card_gap">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="18dp">
+
+                    <TextView
+                        android:id="@+id/subs_badge"
+                        android:layout_width="@dimen/fatura_badge_size"
+                        android:layout_height="@dimen/fatura_badge_size"
+                        android:background="@drawable/fatura_bg_circle"
+                        android:gravity="center"
+                        android:importantForAccessibility="no"
+                        android:text="🔁"
+                        android:textSize="20sp" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/fatura_subs_title"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/subs_count"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:textColor="?attr/fatura_textMuted"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:gravity="end"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/subs_month"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFeatureSettings="tnum"
+                            android:maxLines="1"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="20sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/subs_year"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:fontFeatureSettings="tnum"
+                            android:maxLines="1"
+                            android:textColor="?attr/fatura_textMuted"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Overdue -->
+            <TextView
+                android:id="@+id/title_overdue"
+                style="@style/Fatura.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/fatura_section_overdue"
+                android:textColor="?attr/fatura_statusOverdue"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/list_overdue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <!-- Upcoming -->
+            <TextView
+                android:id="@+id/title_upcoming"
+                style="@style/Fatura.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/fatura_section_upcoming" />
+
+            <LinearLayout
+                android:id="@+id/list_upcoming"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_upcoming_empty"
+                style="@style/Fatura.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="12dp"
+                    android:gravity="center_vertical"
+                    android:padding="20dp"
+                    android:text="@string/fatura_upcoming_empty"
+                    android:textColor="?attr/fatura_textMuted"
+                    android:textSize="15sp"
+                    app:drawableStartCompat="@drawable/fatura_ic_check"
+                    app:drawableTint="?attr/fatura_statusPaid" />
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Empty state (no bills at all) -->
+    <LinearLayout
+        android:id="@+id/empty_state"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingStart="36dp"
+        android:paddingEnd="36dp"
+        android:paddingBottom="@dimen/fatura_nav_clearance"
+        android:visibility="gone">
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Fatura.Card.Strong"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            app:cardCornerRadius="64dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/fatura_glass_sheen"
+                android:gravity="center"
+                android:importantForAccessibility="no"
+                android:text="🧾"
+                android:textSize="58sp" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            style="@style/Fatura.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:gravity="center"
+            android:text="@string/fatura_empty_title" />
+
+        <TextView
+            style="@style/Fatura.Subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:lineSpacingExtra="3dp"
+            android:text="@string/fatura_empty_text"
+            android:textSize="15sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/empty_add"
+            style="@style/Fatura.PrimaryButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:text="@string/fatura_empty_action"
+            app:icon="@drawable/fatura_ic_add" />
+    </LinearLayout>
+</FrameLayout>

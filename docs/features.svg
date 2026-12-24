@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Lumio modülleri (çizim): İlaç Hatırlatıcı, Deprem Çantam, Fatura Takibi; ORBİT yakında" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Lumio modülleri</title>
+<defs>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16"/>
+      <feOffset dy="12"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.26"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="5"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.25"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2140"/>
+      <stop offset="0.5" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#0F3D4A"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A7F3E4"/><stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+  <clipPath id="frame"><rect width="1200" height="600" rx="40"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="600" fill="url(#bg)"/>
+<g filter="url(#blur)">
+  <circle cx="200" cy="200" r="190" fill="#2DD4BF" opacity="0.65"/>
+  <circle cx="600" cy="560" r="180" fill="#38BDF8" opacity="0.40"/>
+  <circle cx="620" cy="160" r="150" fill="#FB923C" opacity="0.45"/>
+  <circle cx="1020" cy="220" r="190" fill="#A78BFA" opacity="0.70"/>
+  <circle cx="1120" cy="560" r="140" fill="#F472B6" opacity="0.40"/>
+</g>
+</g>
+<text x="48" y="74" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Tek uygulama, üç modül</text>
+<text x="1152" y="74" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#FFFFFF" fill-opacity="0.65" text-anchor="end">Liquid Glass ana ekrandan aç</text>
+<rect x="44" y="112" width="352" height="352" rx="34" fill="#2DD4BF" fill-opacity="0.10"/>
+<g filter="url(#shadow)"><rect x="44" y="112" width="352" height="352" rx="34" fill="url(#glass)"/></g>
+<path d="M78 112 H362 A34 34 0 0 1 396 146 V232 C290 208 150 246 44 222 V146 A34 34 0 0 1 78 112 Z" fill="url(#sheen)" opacity="0.6"/>
+<rect x="44.75" y="112.75" width="350.5" height="350.5" rx="33.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<g><rect x="72.0" y="140.0" width="72" height="72" rx="20.9" fill="#2DD4BF" fill-opacity="0.55"/><rect x="72.0" y="140.0" width="72" height="72" rx="20.9" fill="url(#glass)"/><path d="M92.9 140.0 H123.1 A20.9 20.9 0 0 1 144.0 160.9 V165.9 C115.2 160.2 93.6 170.2 72.0 165.9 V160.9 A20.9 20.9 0 0 1 92.9 140.0 Z" fill="#FFFFFF" opacity="0.16"/><rect x="72.75" y="140.75" width="70.5" height="70.5" rx="20.1" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/><g transform="translate(108 176) scale(0.78)"><g transform="rotate(-45)" filter="url(#soft)">
+  <path d="M0 -15 H-22 A15 15 0 0 0 -22 15 H0 Z" fill="#FFFFFF"/>
+  <path d="M0 -15 H22 A15 15 0 0 1 22 15 H0 Z" fill="url(#mint)"/>
+  <path d="M-26 -8 H18" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="3.5" stroke-linecap="round"/>
+</g></g></g>
+<text x="72" y="252" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-0.3">İlaç Hatırlatıcı</text>
+<text x="73" y="280" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#FFFFFF" fill-opacity="0.62">Medicine Reminder</text>
+<path d="M72 302 H368" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="82" cy="332" r="9" fill="#2DD4BF" fill-opacity="0.9"/><path d="M78 332 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="338" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Saatinde alarmlı hatırlatma</text>
+<circle cx="82" cy="366" r="9" fill="#2DD4BF" fill-opacity="0.9"/><path d="M78 366 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="372" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Bildirimden Aldım / Ertele</text>
+<circle cx="82" cy="400" r="9" fill="#2DD4BF" fill-opacity="0.9"/><path d="M78 400 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="406" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Bugün ekranı, uyum yüzdesi</text>
+<circle cx="82" cy="434" r="9" fill="#2DD4BF" fill-opacity="0.9"/><path d="M78 434 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="440" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Stok takibi ve geçmiş</text>
+<rect x="424" y="112" width="352" height="352" rx="34" fill="#FB923C" fill-opacity="0.10"/>
+<g filter="url(#shadow)"><rect x="424" y="112" width="352" height="352" rx="34" fill="url(#glass)"/></g>
+<path d="M458 112 H742 A34 34 0 0 1 776 146 V232 C670 208 530 246 424 222 V146 A34 34 0 0 1 458 112 Z" fill="url(#sheen)" opacity="0.6"/>
+<rect x="424.75" y="112.75" width="350.5" height="350.5" rx="33.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<g><rect x="452.0" y="140.0" width="72" height="72" rx="20.9" fill="#FB923C" fill-opacity="0.55"/><rect x="452.0" y="140.0" width="72" height="72" rx="20.9" fill="url(#glass)"/><path d="M472.9 140.0 H503.1 A20.9 20.9 0 0 1 524.0 160.9 V165.9 C495.2 160.2 473.6 170.2 452.0 165.9 V160.9 A20.9 20.9 0 0 1 472.9 140.0 Z" fill="#FFFFFF" opacity="0.16"/><rect x="452.75" y="140.75" width="70.5" height="70.5" rx="20.1" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/><g transform="translate(488 176) scale(0.78)"><g filter="url(#soft)">
+  <path d="M-10 -19 V-24 A6 6 0 0 1 -4 -30 H4 A6 6 0 0 1 10 -24 V-19" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="-24" y="-20" width="48" height="50" rx="13" fill="#FFFFFF"/>
+  <rect x="-15" y="8" width="30" height="16" rx="6" fill="#FB923C" fill-opacity="0.35"/>
+  <rect x="-3" y="-13" width="6" height="18" rx="2" fill="#FB923C"/>
+  <rect x="-9" y="-7" width="18" height="6" rx="2" fill="#FB923C"/>
+</g></g></g>
+<text x="452" y="252" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-0.3">Deprem Çantam</text>
+<text x="453" y="280" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#FFFFFF" fill-opacity="0.62">Emergency Kit</text>
+<path d="M452 302 H748" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="462" cy="332" r="9" fill="#FB923C" fill-opacity="0.9"/><path d="M458 332 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="482" y="338" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Hazır çanta listesi (~25)</text>
+<circle cx="462" cy="366" r="9" fill="#FB923C" fill-opacity="0.9"/><path d="M458 366 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="482" y="372" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Son kullanma hatırlatması</text>
+<circle cx="462" cy="400" r="9" fill="#FB923C" fill-opacity="0.9"/><path d="M458 400 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="482" y="406" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Konumumu gönder, Ben iyiyim</text>
+<circle cx="462" cy="434" r="9" fill="#FB923C" fill-opacity="0.9"/><path d="M458 434 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="482" y="440" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">112, fener, düdük, rehber</text>
+<rect x="804" y="112" width="352" height="352" rx="34" fill="#A78BFA" fill-opacity="0.10"/>
+<g filter="url(#shadow)"><rect x="804" y="112" width="352" height="352" rx="34" fill="url(#glass)"/></g>
+<path d="M838 112 H1122 A34 34 0 0 1 1156 146 V232 C1050 208 910 246 804 222 V146 A34 34 0 0 1 838 112 Z" fill="url(#sheen)" opacity="0.6"/>
+<rect x="804.75" y="112.75" width="350.5" height="350.5" rx="33.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<g><rect x="832.0" y="140.0" width="72" height="72" rx="20.9" fill="#A78BFA" fill-opacity="0.55"/><rect x="832.0" y="140.0" width="72" height="72" rx="20.9" fill="url(#glass)"/><path d="M852.9 140.0 H883.1 A20.9 20.9 0 0 1 904.0 160.9 V165.9 C875.2 160.2 853.6 170.2 832.0 165.9 V160.9 A20.9 20.9 0 0 1 852.9 140.0 Z" fill="#FFFFFF" opacity="0.16"/><rect x="832.75" y="140.75" width="70.5" height="70.5" rx="20.1" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/><g transform="translate(868 176) scale(0.78)"><g filter="url(#soft)">
+  <path d="M-20 -24 A5 5 0 0 1 -15 -29 H15 A5 5 0 0 1 20 -24 V27 L13.3 22 L6.7 27 L0 22 L-6.7 27 L-13.3 22 L-20 27 Z" fill="#FFFFFF"/>
+  <g stroke="#A78BFA" stroke-width="4" stroke-linecap="round">
+    <path d="M-11 -16 H11"/><path d="M-11 -6 H6"/><path d="M-11 4 H9"/>
+  </g>
+  <circle cx="9" cy="13" r="3.5" fill="#A78BFA"/>
+</g></g></g>
+<text x="832" y="252" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-0.3">Fatura Takibi</text>
+<text x="833" y="280" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#FFFFFF" fill-opacity="0.62">Bill Tracker</text>
+<path d="M832 302 H1128" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="842" cy="332" r="9" fill="#A78BFA" fill-opacity="0.9"/><path d="M838 332 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="862" y="338" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Fatura ve abonelik takibi</text>
+<circle cx="842" cy="366" r="9" fill="#A78BFA" fill-opacity="0.9"/><path d="M838 366 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="862" y="372" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Vadeden önce hatırlatma</text>
+<circle cx="842" cy="400" r="9" fill="#A78BFA" fill-opacity="0.9"/><path d="M838 400 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="862" y="406" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Özet ve istatistikler</text>
+<circle cx="842" cy="434" r="9" fill="#A78BFA" fill-opacity="0.9"/><path d="M838 434 l3 3 5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="862" y="440" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Ödeme geçmişi, JSON yedek</text>
+<rect x="34.3" y="500" width="285.0" height="44" rx="22" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+<circle cx="56.3" cy="522" r="6" fill="#2DD4BF"/>
+<text x="70.3" y="528" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" fill-opacity="0.92">Ortak tema: 5 mod + 5 renk</text>
+<rect x="333.3" y="500" width="195.4" height="44" rx="22" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+<circle cx="355.3" cy="522" r="6" fill="#38BDF8"/>
+<text x="369.3" y="528" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" fill-opacity="0.92">Türkçe · English</text>
+<rect x="542.6" y="500" width="204.3" height="44" rx="22" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+<circle cx="564.6" cy="522" r="6" fill="#FB923C"/>
+<text x="578.6" y="528" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" fill-opacity="0.92">İnternet izni yok</text>
+<rect x="761.0" y="500" width="204.3" height="44" rx="22" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+<circle cx="783.0" cy="522" r="6" fill="#A78BFA"/>
+<text x="797.0" y="528" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" fill-opacity="0.92">Veriler telefonda</text>
+<rect x="979.3" y="500" width="186.4" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.3" stroke-dasharray="5 5"/>
+<circle cx="1001.3" cy="522" r="6" fill="#F472B6"/>
+<text x="1015.3" y="528" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" fill-opacity="0.92">ORBİT · yakında</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplOWU0MDA5OC1kMGU4LTRiMmUtYWJiNS1lZDkzZjg5ODI5MGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKjclEaFRmRiYarw/r0IjRUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNDAwM2FjYy05ZWU1LTRiZDgtODFiYi1lMWNkNDZlZDFjYjBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoNYg/QUiLHzFipur7NICffAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgghlu1JZQ71oajPOroXn4Bpqxbika/pS9LL4x4U8ytqcikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKfodtbDq/Sqy9TFDq8lkOIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFbIARmDL447G7NG8ATvkmfbxH+lV6/53zjhvzyUxtQvZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GT9ZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmU5ZTQwMDk4LWQwZTgtNGIyZS1hYmI1LWVkOTNmODk4MjkwYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ4YTdhMDExLWU0ZDktNDVkNS05MjVkLTVhODNlODAzMTBmNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCGW7UllDvWhqM86uhefgGmrFuKRr+lL0svjHhTzK2pyKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggtp0lm7OXunzdac21NFwZvIbyzVDfSEBNBR4ECa7e1smiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggf2ELax0abu0TonUoRpb6XC2FE/AMSiresKvgS7QJcZZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQH3dZ/T6mKuQspLrIAo3bWj7TxCCeL5pgLclQcAn/MI9FXrm4J5O/+ALKr3Kub9d9Q5Ewkyva0d0LTg/YmjLE10=</c2pa:manifest></metadata></svg>

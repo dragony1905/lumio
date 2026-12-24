@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deprem_brand">#0D9488</color>
+    <color name="deprem_brand_dark">#0F766E</color>
+    <color name="deprem_ic_launcher_bg">#0D9488</color>
+    <color name="deprem_mint">#CCFBF1</color>
+
+    <color name="deprem_md_primary">#0D9488</color>
+    <color name="deprem_md_on_primary">#FFFFFF</color>
+    <color name="deprem_md_primary_container">#CCFBF1</color>
+    <color name="deprem_md_on_primary_container">#042F2E</color>
+    <color name="deprem_md_secondary">#4F46E5</color>
+    <color name="deprem_md_on_secondary">#FFFFFF</color>
+    <color name="deprem_md_secondary_container">#E0E7FF</color>
+    <color name="deprem_md_on_secondary_container">#1E1B4B</color>
+    <color name="deprem_md_tertiary">#E11D48</color>
+    <color name="deprem_md_background">#F6FAF9</color>
+    <color name="deprem_md_surface">#F6FAF9</color>
+    <color name="deprem_md_on_surface">#0F1F1D</color>
+    <color name="deprem_md_surface_variant">#E3EEEC</color>
+    <color name="deprem_md_on_surface_variant">#3F4E4C</color>
+    <color name="deprem_md_outline">#8A9A98</color>
+    <color name="deprem_card">#FFFFFF</color>
+
+    <color name="deprem_status_taken">#16A34A</color>
+    <color name="deprem_status_skipped">#64748B</color>
+    <color name="deprem_status_missed">#DC2626</color>
+    <color name="deprem_status_due">#D97706</color>
+
+    <!-- Liquid Glass -->
+    <color name="deprem_glass_fill">#8CFFFFFF</color>
+    <color name="deprem_glass_fill_strong">#C7FFFFFF</color>
+    <color name="deprem_glass_stroke">#E6FFFFFF</color>
+    <color name="deprem_glass_sheen">#59FFFFFF</color>
+    <color name="deprem_glass_tint">#330D9488</color>
+    <color name="deprem_bg_top">#EAF7F5</color>
+    <color name="deprem_bg_mid">#EEF1FF</color>
+    <color name="deprem_bg_bottom">#FDF1F4</color>
+    <color name="deprem_blob_1">#B35EEAD4</color>
+    <color name="deprem_blob_2">#A6A5B4FC</color>
+    <color name="deprem_blob_3">#99F9A8D4</color>
+    <color name="deprem_blob_4">#99FDE68A</color>
+    <color name="deprem_glass_dialog">#F2FFFFFF</color>
+    <color name="deprem_pure_white">#FFFFFFFF</color>
+    <color name="deprem_pure_black">#FF000000</color>
+    <color name="deprem_sos_red">#DC2626</color>
+    <color name="deprem_ok_green">#16A34A</color>
+    <color name="deprem_warn_amber">#D97706</color>
+</resources>

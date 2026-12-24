@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ===================== Lumio shell theme =====================
+         Light/dark comes from values / values-night colors. At runtime LumioTheme.apply() adds one
+         accent overlay (ThemeOverlay.Lumio.Ocean ...) and, for the plain modes, ThemeOverlay.Lumio.Black / .White. -->
+    <style name="Theme.Lumio" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/lumio_acc_ocean</item>
+        <item name="colorOnPrimary">@color/lumio_white</item>
+        <item name="colorSecondary">@color/lumio_acc_ocean_2</item>
+        <item name="colorOnSecondary">@color/lumio_white</item>
+        <item name="android:colorBackground">@color/lumio_surface</item>
+        <item name="colorSurface">@color/lumio_surface</item>
+        <item name="colorOnSurface">@color/lumio_on_surface</item>
+        <item name="colorOnBackground">@color/lumio_on_surface</item>
+        <item name="android:textColorPrimary">@color/lumio_text_primary</item>
+        <item name="android:textColorSecondary">@color/lumio_text_muted</item>
+
+        <item name="lumio_glassFill">@color/lumio_glass_fill</item>
+        <item name="lumio_glassStroke">@color/lumio_glass_stroke</item>
+        <item name="lumio_glassSheen">@color/lumio_glass_sheen</item>
+        <item name="lumio_glassPressed">@color/lumio_glass_pressed</item>
+        <item name="lumio_trackFill">@color/lumio_track_fill</item>
+        <item name="lumio_thumbFill">@color/lumio_thumb_fill</item>
+        <item name="lumio_textPrimary">@color/lumio_text_primary</item>
+        <item name="lumio_textMuted">@color/lumio_text_muted</item>
+        <item name="lumio_accent">@color/lumio_acc_ocean</item>
+        <item name="lumio_accent2">@color/lumio_acc_ocean_2</item>
+        <item name="lumio_blob1">@color/lumio_acc_ocean_blob_1</item>
+        <item name="lumio_blob2">@color/lumio_acc_ocean_blob_2</item>
+        <item name="lumio_blob3">@color/lumio_acc_ocean_blob_3</item>
+        <item name="lumio_blob4">@color/lumio_acc_ocean_blob_4</item>
+        <item name="lumio_showBlobs">true</item>
+
+        <!-- Inter everywhere -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="textAppearanceDisplayLarge">@style/Lumio.TextAppearance.DisplayLarge</item>
+        <item name="textAppearanceDisplayMedium">@style/Lumio.TextAppearance.DisplayMedium</item>
+        <item name="textAppearanceDisplaySmall">@style/Lumio.TextAppearance.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/Lumio.TextAppearance.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/Lumio.TextAppearance.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/Lumio.TextAppearance.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/Lumio.TextAppearance.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/Lumio.TextAppearance.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/Lumio.TextAppearance.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/Lumio.TextAppearance.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/Lumio.TextAppearance.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/Lumio.TextAppearance.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/Lumio.TextAppearance.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/Lumio.TextAppearance.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/Lumio.TextAppearance.LabelSmall</item>
+
+        <!-- Edge-to-edge: soft gradient window, transparent system bars -->
+        <item name="android:windowBackground">@drawable/lumio_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/lumio_light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/lumio_light_bars</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+    </style>
+
+    <!-- Inter text appearances for Material components -->
+    <style name="Lumio.TextAppearance.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Lumio.TextAppearance.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+
+    <!-- ===================== Accent overlays ===================== -->
+    <style name="ThemeOverlay.Lumio.Ocean" parent="">
+        <item name="colorPrimary">@color/lumio_acc_ocean</item>
+        <item name="colorOnPrimary">@color/lumio_white</item>
+        <item name="colorSecondary">@color/lumio_acc_ocean_2</item>
+        <item name="lumio_accent">@color/lumio_acc_ocean</item>
+        <item name="lumio_accent2">@color/lumio_acc_ocean_2</item>
+        <item name="lumio_blob1">@color/lumio_acc_ocean_blob_1</item>
+        <item name="lumio_blob2">@color/lumio_acc_ocean_blob_2</item>
+        <item name="lumio_blob3">@color/lumio_acc_ocean_blob_3</item>
+        <item name="lumio_blob4">@color/lumio_acc_ocean_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Lumio.Teal" parent="">
+        <item name="colorPrimary">@color/lumio_acc_teal</item>
+        <item name="colorOnPrimary">@color/lumio_white</item>
+        <item name="colorSecondary">@color/lumio_acc_teal_2</item>
+        <item name="lumio_accent">@color/lumio_acc_teal</item>
+        <item name="lumio_accent2">@color/lumio_acc_teal_2</item>
+        <item name="lumio_blob1">@color/lumio_acc_teal_blob_1</item>
+        <item name="lumio_blob2">@color/lumio_acc_teal_blob_2</item>
+        <item name="lumio_blob3">@color/lumio_acc_teal_blob_3</item>
+        <item name="lumio_blob4">@color/lumio_acc_teal_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Lumio.Lavender" parent="">
+        <item name="colorPrimary">@color/lumio_acc_lavender</item>
+        <item name="colorOnPrimary">@color/lumio_white</item>
+        <item name="colorSecondary">@color/lumio_acc_lavender_2</item>
+        <item name="lumio_accent">@color/lumio_acc_lavender</item>
+        <item name="lumio_accent2">@color/lumio_acc_lavender_2</item>
+        <item name="lumio_blob1">@color/lumio_acc_lavender_blob_1</item>
+        <item name="lumio_blob2">@color/lumio_acc_lavender_blob_2</item>
+        <item name="lumio_blob3">@color/lumio_acc_lavender_blob_3</item>
+        <item name="lumio_blob4">@color/lumio_acc_lavender_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Lumio.Rose" parent="">
+        <item name="colorPrimary">@color/lumio_acc_rose</item>
+        <item name="colorOnPrimary">@color/lumio_white</item>
+        <item name="colorSecondary">@color/lumio_acc_rose_2</item>
+        <item name="lumio_accent">@color/lumio_acc_rose</item>
+        <item name="lumio_accent2">@color/lumio_acc_rose_2</item>
+        <item name="lumio_blob1">@color/lumio_acc_rose_blob_1</item>
+        <item name="lumio_blob2">@color/lumio_acc_rose_blob_2</item>
+        <item name="lumio_blob3">@color/lumio_acc_rose_blob_3</item>
+        <item name="lumio_blob4">@color/lumio_acc_rose_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Lumio.Sunset" parent="">
+        <item name="colorPrimary">@color/lumio_acc_sunset</item>
+        <item name="colorOnPrimary">@color/lumio_white</item>
+        <item name="colorSecondary">@color/lumio_acc_sunset_2</item>
+        <item name="lumio_accent">@color/lumio_acc_sunset</item>
+        <item name="lumio_accent2">@color/lumio_acc_sunset_2</item>
+        <item name="lumio_blob1">@color/lumio_acc_sunset_blob_1</item>
+        <item name="lumio_blob2">@color/lumio_acc_sunset_blob_2</item>
+        <item name="lumio_blob3">@color/lumio_acc_sunset_blob_3</item>
+        <item name="lumio_blob4">@color/lumio_acc_sunset_blob_4</item>
+    </style>
+
+    <!-- Pure black: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Lumio.Black" parent="">
+        <item name="android:windowBackground">@color/lumio_plain_black_window</item>
+        <item name="android:colorBackground">@color/lumio_plain_black_window</item>
+        <item name="colorSurface">@color/lumio_plain_black_window</item>
+        <item name="colorOnSurface">@color/lumio_plain_black_text</item>
+        <item name="colorOnBackground">@color/lumio_plain_black_text</item>
+        <item name="android:textColorPrimary">@color/lumio_plain_black_text</item>
+        <item name="android:textColorSecondary">@color/lumio_plain_black_muted</item>
+        <item name="lumio_glassFill">@color/lumio_plain_black_card</item>
+        <item name="lumio_glassStroke">@color/lumio_plain_black_stroke</item>
+        <item name="lumio_glassSheen">@color/lumio_transparent</item>
+        <item name="lumio_glassPressed">@color/lumio_plain_black_pressed</item>
+        <item name="lumio_trackFill">@color/lumio_plain_black_track</item>
+        <item name="lumio_thumbFill">@color/lumio_plain_black_thumb</item>
+        <item name="lumio_textPrimary">@color/lumio_plain_black_text</item>
+        <item name="lumio_textMuted">@color/lumio_plain_black_muted</item>
+        <item name="lumio_blob1">@color/lumio_transparent</item>
+        <item name="lumio_blob2">@color/lumio_transparent</item>
+        <item name="lumio_blob3">@color/lumio_transparent</item>
+        <item name="lumio_blob4">@color/lumio_transparent</item>
+        <item name="lumio_showBlobs">false</item>
+    </style>
+
+    <!-- Pure white: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Lumio.White" parent="">
+        <item name="android:windowBackground">@color/lumio_plain_white_window</item>
+        <item name="android:colorBackground">@color/lumio_plain_white_window</item>
+        <item name="colorSurface">@color/lumio_plain_white_window</item>
+        <item name="colorOnSurface">@color/lumio_plain_white_text</item>
+        <item name="colorOnBackground">@color/lumio_plain_white_text</item>
+        <item name="android:textColorPrimary">@color/lumio_plain_white_text</item>
+        <item name="android:textColorSecondary">@color/lumio_plain_white_muted</item>
+        <item name="lumio_glassFill">@color/lumio_plain_white_card</item>
+        <item name="lumio_glassStroke">@color/lumio_plain_white_stroke</item>
+        <item name="lumio_glassSheen">@color/lumio_transparent</item>
+        <item name="lumio_glassPressed">@color/lumio_plain_white_pressed</item>
+        <item name="lumio_trackFill">@color/lumio_plain_white_track</item>
+        <item name="lumio_thumbFill">@color/lumio_plain_white_thumb</item>
+        <item name="lumio_textPrimary">@color/lumio_plain_white_text</item>
+        <item name="lumio_textMuted">@color/lumio_plain_white_muted</item>
+        <item name="lumio_blob1">@color/lumio_transparent</item>
+        <item name="lumio_blob2">@color/lumio_transparent</item>
+        <item name="lumio_blob3">@color/lumio_transparent</item>
+        <item name="lumio_blob4">@color/lumio_transparent</item>
+        <item name="lumio_showBlobs">false</item>
+    </style>
+
+</resources>

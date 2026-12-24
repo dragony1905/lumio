@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Sadece iki izin: bildirim göstermek ve telefon açılınca hatırlatmayı yeniden kurmak.
+         İnternet, SMS, rehber, konum, tam zamanlı alarm izni yok. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application>
+
+        <activity
+            android:theme="@style/Theme.Fatura"
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop">
+        </activity>
+
+        <activity
+            android:theme="@style/Theme.Fatura"
+            android:name=".ui.EditBillActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:theme="@style/Theme.Fatura"
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+
+        <receiver
+            android:name=".alarm.ReminderReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".alarm.ActionReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".alarm.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

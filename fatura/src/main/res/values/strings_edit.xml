@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Agent B screens: bills list, history, pay sheet, edit bill, settings. -->
+<resources>
+    <!-- Common -->
+    <string name="fatura_b_back">Back</string>
+    <string name="fatura_b_cancel">Cancel</string>
+    <string name="fatura_b_delete">Delete</string>
+    <string name="fatura_b_save">Save</string>
+    <string name="fatura_b_saved">Saved</string>
+    <string name="fatura_b_no_app">No app found to open this</string>
+
+    <!-- Bills tab -->
+    <string name="fatura_b_tab_active">Active</string>
+    <string name="fatura_b_tab_history">History</string>
+    <string name="fatura_b_filter_all">All</string>
+    <string name="fatura_b_filter_bills">Bills</string>
+    <string name="fatura_b_filter_subs">Subscriptions</string>
+    <plurals name="fatura_b_bills_summary">
+        <item quantity="one">%1$d item · about %2$s a month</item>
+        <item quantity="other">%1$d items · about %2$s a month</item>
+    </plurals>
+    <string name="fatura_b_pay">Pay</string>
+    <string name="fatura_b_empty_bills_title">No bills yet</string>
+    <string name="fatura_b_empty_bills_text">Add your bills and subscriptions and I\'ll remind you before they\'re due.</string>
+    <string name="fatura_b_empty_filter_title">Nothing here</string>
+    <string name="fatura_b_empty_filter_text">There\'s nothing in this list yet.</string>
+    <string name="fatura_b_empty_add">Add a bill</string>
+
+    <!-- History -->
+    <string name="fatura_b_empty_history_title">No payments yet</string>
+    <string name="fatura_b_empty_history_text">When you mark a bill as paid, it shows up here.</string>
+    <string name="fatura_b_history_hint">Long-press or swipe a payment to undo it.</string>
+    <string name="fatura_b_auto_tag">auto</string>
+    <string name="fatura_b_undo_title">Undo this payment?</string>
+    <string name="fatura_b_undo_message">%1$s · %2$s, paid on %3$s. Undoing removes the payment and marks the bill as unpaid again.</string>
+    <string name="fatura_b_undo">Undo</string>
+    <string name="fatura_b_delete_record">Delete record only</string>
+    <string name="fatura_b_undone">Payment undone</string>
+    <string name="fatura_b_record_deleted">Record deleted</string>
+
+    <!-- Pay sheet -->
+    <string name="fatura_b_pay_due">Due %1$s · %2$s</string>
+    <string name="fatura_b_pay_amount">Amount paid</string>
+    <string name="fatura_b_pay_date">Payment date</string>
+    <string name="fatura_b_pay_autopay_note">This bill is on autopay. It\'s marked as paid on its own on the due day.</string>
+    <string name="fatura_b_pay_confirm">Mark as paid</string>
+    <string name="fatura_b_pay_saved_next">Payment saved. Next due: %s</string>
+    <string name="fatura_b_pay_saved_archived">Payment saved and moved to the archive.</string>
+    <string name="fatura_b_pay_failed">Couldn\'t save the payment.</string>
+    <string name="fatura_b_bill_missing">This bill no longer exists.</string>
+
+    <!-- Edit bill -->
+    <string name="fatura_b_edit_new_title">New bill</string>
+    <string name="fatura_b_edit_title">Edit bill</string>
+    <string name="fatura_b_field_name">Name</string>
+    <string name="fatura_b_field_name_placeholder">e.g. Electricity, Netflix</string>
+    <string name="fatura_b_field_amount">Amount</string>
+    <string name="fatura_b_section_category">Category</string>
+    <string name="fatura_b_section_period">How often?</string>
+    <string name="fatura_b_field_due">Next due date</string>
+    <string name="fatura_b_section_remind">Remind me</string>
+    <string name="fatura_b_remind_same_day">On the day</string>
+    <plurals name="fatura_b_remind_days">
+        <item quantity="one">%d day before</item>
+        <item quantity="other">%d days before</item>
+    </plurals>
+    <string name="fatura_b_autopay_title">Automatic payment</string>
+    <string name="fatura_b_autopay_hint">Turn on if your bank or card pays it for you. It\'s marked as paid on the due day and you just get a heads-up.</string>
+    <string name="fatura_b_field_note">Note (optional)</string>
+    <string name="fatura_b_err_name">Give it a name</string>
+    <string name="fatura_b_err_amount">Enter a valid amount</string>
+    <string name="fatura_b_delete_title">Delete %s?</string>
+    <string name="fatura_b_delete_message">Past payments stay in your history.</string>
+    <string name="fatura_b_deleted">Deleted</string>
+
+    <!-- Settings -->
+    <string name="fatura_b_settings_title">Settings</string>
+    <string name="fatura_b_set_language">Language</string>
+    <string name="fatura_b_lang_system">Phone language</string>
+    <string name="fatura_b_lang_tr">Türkçe</string>
+    <string name="fatura_b_lang_en">English</string>
+    <string name="fatura_b_set_currency">Currency</string>
+    <string name="fatura_b_set_reminders">Reminders</string>
+    <string name="fatura_b_set_notifications">Notifications</string>
+    <string name="fatura_b_set_notifications_sub">Get a reminder before a bill is due</string>
+    <string name="fatura_b_set_time">Reminder time</string>
+    <string name="fatura_b_set_time_sub">Your bills are checked every day at this time</string>
+    <string name="fatura_b_set_overdue">Remind daily when overdue</string>
+    <string name="fatura_b_set_overdue_sub">Keeps reminding you until you mark it as paid</string>
+    <string name="fatura_b_set_test">Send a test notification</string>
+    <string name="fatura_b_test_sent">Test notification sent</string>
+    <string name="fatura_b_notif_off_title">Notifications are off</string>
+    <string name="fatura_b_notif_off_text">Notifications are turned off for this app, so reminders can\'t reach you. You can turn them on in your phone\'s settings.</string>
+    <string name="fatura_b_open_settings">Open settings</string>
+    <string name="fatura_b_set_backup">Backup</string>
+    <string name="fatura_b_set_backup_sub">Save all your bills and payments to a file, or bring them back from one. Handy when you switch phones.</string>
+    <string name="fatura_b_export">Save a backup</string>
+    <string name="fatura_b_import">Restore from a backup</string>
+    <string name="fatura_b_export_done">Backup saved</string>
+    <string name="fatura_b_export_failed">Couldn\'t save the backup</string>
+    <string name="fatura_b_import_title">Restore this backup?</string>
+    <string name="fatura_b_import_message">This replaces your current bills and payment history with the ones in the file.</string>
+    <string name="fatura_b_import_confirm">Restore</string>
+    <string name="fatura_b_import_done">Backup restored</string>
+    <string name="fatura_b_import_failed">This file isn\'t a valid backup</string>
+    <string name="fatura_b_set_battery">Battery tip</string>
+    <string name="fatura_b_battery_text">On Xiaomi, Huawei and some other phones, battery saving can stop reminders from showing up. In your phone\'s settings, set battery usage for this app to \"No restrictions\" and allow autostart.</string>
+    <string name="fatura_b_battery_open">Open app settings</string>
+    <string name="fatura_b_set_about">About</string>
+    <string name="fatura_b_version">Version %s</string>
+    <string name="fatura_b_privacy">Your data stays on your phone. The app has no internet permission.</string>
+    <string name="fatura_b_download">Download the latest version</string>
+    <string name="fatura_b_github">Source code on GitHub</string>
+</resources>
