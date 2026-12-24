@@ -9,7 +9,6 @@ import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
-import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.media.AudioManager;
 import android.media.audiofx.Equalizer;
@@ -30,7 +29,10 @@ import java.util.List;
 import java.util.function.IntConsumer;
 
 public class MainActivity extends Activity {
-    private static final int ACCENT = 0xFF4FE3C1, CARD = 0xFF181B24, MUTED = 0xFF9AA1B2;
+    // Lumio teması: renkler onCreate'te LumioStyle'dan (mod + renk teması) gelir
+    private static final int PILL = 100; // yarıçap yüksekliğin yarısıyla sınırlanır: hap şekli
+    private LumioStyle ui;
+    private int ACCENT, MUTED, TEXT;
 
     private DialView dial;
     private Button power;
@@ -47,7 +49,10 @@ public class MainActivity extends Activity {
     };
 
     @Override protected void onCreate(Bundle b) {
+        ui = LumioStyle.install(this);
         super.onCreate(b);
+        ui.styleWindow(this);
+        ACCENT = ui.accentText; MUTED = ui.muted; TEXT = ui.text;
         audio = (AudioManager) getSystemService(AUDIO_SERVICE);
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
         readBands();
@@ -56,18 +61,20 @@ public class MainActivity extends Activity {
         root.setOrientation(LinearLayout.VERTICAL);
         root.setPadding(dp(16), dp(16), dp(16), dp(24));
 
-        TextView title = text("Ses Yükseltici", 24, 0xFFFFFFFF);
-        title.setTypeface(Typeface.DEFAULT_BOLD);
+        TextView title = text("Ses Yükseltici", 24, TEXT);
+        title.setTypeface(ui.bold());
         root.addView(title);
         status = text("", 14, MUTED);
         root.addView(status);
 
         dial = new DialView(this);
+        dial.setPalette(ui.track, ui.accent, TEXT, MUTED, ui.dark ? 0 : 0x26000000, ui.bold(), ui.regular());
         dial.listener = this::onDial;
         root.addView(dial, new LinearLayout.LayoutParams(-1, -2));
 
         power = button("", v -> { if (BoostService.running) turnOff(); else turnOn(); });
         power.setTextSize(18);
+        power.setTypeface(ui.semibold());
         root.addView(power, new LinearLayout.LayoutParams(-1, dp(56)));
 
         LinearLayout presets = new LinearLayout(this);
@@ -94,21 +101,22 @@ public class MainActivity extends Activity {
 
         LinearLayout adv = card(root, "Ses duymuyorsan");
         Switch alt = new Switch(this);
+        ui.styleSwitch(alt);
         alt.setText("Alternatif yükseltme motoru (Android 9+)");
-        alt.setTextColor(0xFFFFFFFF);
+        alt.setTextColor(TEXT);
         alt.setChecked(p.getBoolean("alt", false));
         alt.setEnabled(Build.VERSION.SDK_INT >= 28);
         alt.setOnCheckedChangeListener((v, on) -> { p.edit().putBoolean("alt", on).apply(); push(); });
         adv.addView(alt);
         adv.addView(text("Fark duymuyorsan bunu aç, sonra müziği durdurup yeniden başlat. Bazı telefonlar ve uygulamalar dışarıdan efekte izin vermez.", 13, MUTED));
 
-        TextView warn = text("⚠️ Yüksek ses işitmeye kalıcı zarar verebilir ve hoparlörü bozabilir. Kulaklıkta düşükten başla.", 13, 0xFFFFC857);
+        TextView warn = text("⚠️ Yüksek ses işitmeye kalıcı zarar verebilir ve hoparlörü bozabilir. Kulaklıkta düşükten başla.", 13, ui.warn);
         root.addView(warn, spaced());
 
         ScrollView scroll = new ScrollView(this);
         scroll.addView(root);
         scroll.setFitsSystemWindows(true);
-        setContentView(scroll);
+        setContentView(ui.wrap(scroll));
 
         if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
             requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1);
@@ -214,11 +222,11 @@ public class MainActivity extends Activity {
         boolean on = BoostService.running;
         dial.setValue(Prefs.boost(this));
         power.setText(on ? "KAPAT" : "AÇ");
-        power.setTextColor(on ? 0xFF0E1016 : ACCENT);
-        power.setBackground(shape(on ? ACCENT : CARD, 28));
+        power.setTextColor(on ? 0xFFFFFFFF : ACCENT);
+        power.setBackground(ui.ripple(on ? ui.accentFill(PILL) : ui.card(PILL)));
         status.setText(!on ? "Kapalı" : !BoostService.supported ? "Bu cihaz genel ses yükseltmeye izin vermiyor"
                 : BoostService.alternativeActive ? "Açık · alternatif motor" : "Açık");
-        status.setTextColor(on && !BoostService.supported ? 0xFFFF5D73 : on ? ACCENT : MUTED);
+        status.setTextColor(on && !BoostService.supported ? ui.danger : on ? ACCENT : MUTED);
     }
 
     // API 33 altında bayrak yok; yayın yalnızca ekranı tazeler, sahtesi zararsız.
@@ -231,6 +239,12 @@ public class MainActivity extends Activity {
         // Yeni oturumda yüksek seviye onayı korunur, ayarlar ekrana yansır.
         volume.setProgress(audio.getStreamVolume(AudioManager.STREAM_MUSIC));
         refresh();
+    }
+
+    @Override protected void onResume() {
+        super.onResume();
+        // Tema Lumio ayarlarında ya da başka bir modülde değiştiyse yeniden çiz
+        if (ui.changed(this)) recreate();
     }
 
     @Override protected void onStop() { unregisterReceiver(changed); super.onStop(); }
@@ -248,6 +262,7 @@ public class MainActivity extends Activity {
     private TextView text(String s, int sp, int color) {
         TextView t = new TextView(this);
         t.setText(s); t.setTextSize(sp); t.setTextColor(color);
+        t.setTypeface(ui.regular());
         return t;
     }
 
@@ -259,10 +274,12 @@ public class MainActivity extends Activity {
 
     private Button button(String s, View.OnClickListener l) {
         Button b = new Button(this);
-        b.setText(s); b.setAllCaps(false); b.setTextColor(0xFFFFFFFF);
-        b.setBackground(shape(0xFF232733, 14));
+        b.setText(s); b.setAllCaps(false); b.setTextColor(TEXT);
+        b.setTypeface(ui.medium());
+        b.setBackground(ui.ripple(ui.control(PILL)));
         b.setMinWidth(0); b.setMinimumWidth(0); b.setStateListAnimator(null);
         b.setOnClickListener(l);
+        LumioStyle.press(b);
         return b;
     }
 
@@ -275,10 +292,10 @@ public class MainActivity extends Activity {
     private LinearLayout card(LinearLayout root, String title) {
         LinearLayout c = new LinearLayout(this);
         c.setOrientation(LinearLayout.VERTICAL);
-        c.setPadding(dp(14), dp(14), dp(14), dp(14));
-        c.setBackground(shape(CARD, 18));
-        TextView t = text(title, 17, 0xFFFFFFFF);
-        t.setTypeface(Typeface.DEFAULT_BOLD);
+        c.setPadding(dp(18), dp(16), dp(18), dp(16));
+        c.setBackground(ui.card(26));
+        TextView t = text(title, 17, TEXT);
+        t.setTypeface(ui.semibold());
         t.setPadding(0, 0, 0, dp(8));
         c.addView(t);
         root.addView(c, spaced());
@@ -290,6 +307,7 @@ public class MainActivity extends Activity {
         t.setPadding(0, dp(8), 0, 0);
         parent.addView(t);
         SeekBar s = new SeekBar(this);
+        ui.styleSeekBar(s);
         s.setMax(max); s.setProgress(value); s.setContentDescription(label);
         s.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
             @Override public void onProgressChanged(SeekBar bar, int v, boolean user) { if (user) onUser.accept(v); }

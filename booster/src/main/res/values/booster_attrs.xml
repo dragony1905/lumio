@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lumio renk temasının ana rengi; Booster.Accent.* katmanları çalışırken değiştirir -->
+    <attr name="booster_accentColor" format="color" />
+</resources>

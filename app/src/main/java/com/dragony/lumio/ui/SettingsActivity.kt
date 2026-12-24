@@ -1,5 +1,6 @@
 package com.dragony.lumio.ui
 
+import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.res.ColorStateList
 import android.graphics.Color
@@ -14,9 +15,11 @@ import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.isVisible
 import androidx.core.view.updatePadding
 import com.dragony.lumio.R
 import com.dragony.lumio.core.LumioPrefs
+import com.dragony.lumio.core.account.LumioAccount
 
 /**
  * Shared settings for every Lumio app: appearance, accent color and language, plus About.
@@ -46,6 +49,7 @@ class SettingsActivity : LumioActivity() {
 
         // Glass section cards
         listOf(
+            R.id.lumio_card_account,
             R.id.lumio_card_appearance,
             R.id.lumio_card_color,
             R.id.lumio_card_language,
@@ -54,6 +58,7 @@ class SettingsActivity : LumioActivity() {
         findViewById<View>(R.id.lumio_about_divider)
             .setBackgroundColor((textPrimary and 0x00FFFFFF) or (0x1A shl 24))
 
+        setupAccount()
         setupAppearance()
         setupAccent()
         setupLanguage()
@@ -73,10 +78,43 @@ class SettingsActivity : LumioActivity() {
         }
     }
 
+    override fun onResume() {
+        super.onResume()
+        updateAccount()
+    }
+
     override fun onDestroy() {
         pending?.let { handler.removeCallbacks(it) }
         pending = null
         super.onDestroy()
+    }
+
+    private fun setupAccount() {
+        val row = findViewById<View>(R.id.lumio_card_account)
+        row.pressSpring(0.97f)
+        row.setOnClickListener { startActivity(Intent(this, AccountActivity::class.java)) }
+        findViewById<View>(R.id.lumio_settings_account_avatar).background = LumioGlass.circle(this)
+    }
+
+    /** Shows the signed-in username (with its initial) or "Not signed in". */
+    private fun updateAccount() {
+        val name = LumioAccount.username(this)
+        val avatar = findViewById<View>(R.id.lumio_settings_account_avatar)
+        val icon = findViewById<View>(R.id.lumio_settings_account_icon)
+        val initial = findViewById<TextView>(R.id.lumio_settings_account_initial)
+        val value = findViewById<TextView>(R.id.lumio_settings_account_value)
+        if (name == null) {
+            avatar.background = LumioGlass.circle(this)
+            icon.isVisible = true
+            initial.isVisible = false
+            value.setText(R.string.lumio_account_not_signed_in)
+        } else {
+            avatar.background = LumioAccountUi.avatar(this)
+            icon.isVisible = false
+            initial.isVisible = true
+            initial.text = LumioAccountUi.initial(this, name) ?: "O"
+            value.text = name.ifBlank { getString(R.string.lumio_account_no_name) }
+        }
     }
 
     /** Runs [block] after [delayMs] (lets the selection animation play), replacing an earlier one. */

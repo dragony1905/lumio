@@ -9,7 +9,6 @@ import android.content.pm.PackageManager;
 import android.content.res.ColorStateList;
 import android.database.Cursor;
 import android.graphics.Color;
-import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.RippleDrawable;
 import android.media.Ringtone;
@@ -24,6 +23,7 @@ import android.provider.Settings;
 import android.text.InputType;
 import android.view.Gravity;
 import android.view.View;
+import android.view.ViewGroup;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
@@ -57,15 +57,13 @@ public class MainActivity extends Activity {
     private static final int REQ_EMG = 102;
     private static final int REQ_SOUND = 103;
 
-    private static final int COL_BG = 0xFF0F1226;
-    private static final int COL_CARD = 0xFF1A1F3D;
-    private static final int COL_TEXT = 0xFFF2F4FF;
-    private static final int COL_MUTED = 0xFF9AA3C7;
-    private static final int COL_ACCENT = 0xFF7C5CFF;
-    private static final int COL_ACCENT2 = 0xFF22D3EE;
-    private static final int COL_OK = 0xFF34D399;
-    private static final int COL_WARN = 0xFFFBBF24;
-    private static final int COL_LINE = 0xFF39406B;
+    // Lumio teması: renkler onCreate'te LumioStyle'dan (mod + renk teması) gelir
+    private LumioStyle ui;
+    private int COL_TEXT;
+    private int COL_MUTED;
+    private int COL_ACCENT_TEXT;
+    private int COL_OK;
+    private int COL_WARN;
     private static final int[] AVATAR_COLORS = {
             0xFF7C5CFF, 0xFF22D3EE, 0xFFF472B6, 0xFFFBBF24, 0xFF34D399, 0xFFFB923C
     };
@@ -86,12 +84,18 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        ui = LumioStyle.install(this);
         super.onCreate(savedInstanceState);
+        ui.styleWindow(this);
+        COL_TEXT = ui.text;
+        COL_MUTED = ui.muted;
+        COL_ACCENT_TEXT = ui.accentText;
+        COL_OK = ui.ok;
+        COL_WARN = ui.warn;
         sp = getSharedPreferences(CallReceiver.PREFS, MODE_PRIVATE);
         L.init(this);
 
         ScrollView scroll = new ScrollView(this);
-        scroll.setBackgroundColor(COL_BG);
         scroll.setFillViewport(true);
 
         LinearLayout root = new LinearLayout(this);
@@ -287,7 +291,7 @@ public class MainActivity extends Activity {
         note.setPadding(dp(4), dp(4), dp(4), 0);
         root.addView(note);
 
-        setContentView(scroll);
+        setContentView(ui.wrap(scroll));
         refreshList();
 
         // Bu telefonu sunucuya kaydet (push anahtarıyla), sonra eşleşme durumunu al
@@ -299,6 +303,11 @@ public class MainActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        // Tema Lumio ayarlarında ya da başka bir modülde değiştiyse yeniden çiz
+        if (ui.changed(this)) {
+            recreate();
+            return;
+        }
         updatePermInfo();
         updateNotifStatus();
         updateEmgStatus();
@@ -390,8 +399,8 @@ public class MainActivity extends Activity {
             row.setOrientation(LinearLayout.HORIZONTAL);
             row.setGravity(Gravity.CENTER_VERTICAL);
             row.setPadding(0, dp(6), 0, dp(6));
-            row.setBackground(new RippleDrawable(ColorStateList.valueOf(0x22FFFFFF),
-                    null, round(0xFFFFFFFF, 12)));
+            row.setBackground(new RippleDrawable(ColorStateList.valueOf(ui.ripple),
+                    null, round(0xFFFFFFFF, 16)));
             row.setOnClickListener(v -> showPersonDialog(raw));
 
             // Avatar
@@ -414,7 +423,7 @@ public class MainActivity extends Activity {
             if (!e.name.trim().isEmpty() && !e.number.isEmpty()) {
                 col.addView(tv(e.number, 13, COL_MUTED, false));
             }
-            col.addView(tv("📞 " + e.call.label(), 12, COL_ACCENT2, false));
+            col.addView(tv("📞 " + e.call.label(), 12, COL_ACCENT_TEXT, false));
             if (BuildConfig.FULL) col.addView(tv("💬 " + e.msg.label(), 12, COL_OK, false));
             row.addView(col, new LinearLayout.LayoutParams(
                     0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
@@ -448,8 +457,18 @@ public class MainActivity extends Activity {
         // Desen
         box.addView(tv(L.s("Desen", "Pattern"), 12, COL_MUTED, false));
         Spinner spin = new Spinner(this);
-        ArrayAdapter<String> ad = new ArrayAdapter<>(this,
-                android.R.layout.simple_spinner_item, Patterns.names());
+        ArrayAdapter<String> ad = new ArrayAdapter<String>(this,
+                android.R.layout.simple_spinner_item, Patterns.names()) {
+            @Override
+            public View getView(int position, View convertView, ViewGroup parent) {
+                return interText(super.getView(position, convertView, parent));
+            }
+
+            @Override
+            public View getDropDownView(int position, View convertView, ViewGroup parent) {
+                return interText(super.getDropDownView(position, convertView, parent));
+            }
+        };
         ad.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
         spin.setAdapter(ad);
         spin.setSelection(h[0].pattern, false);
@@ -472,6 +491,7 @@ public class MainActivity extends Activity {
         lvl.setPadding(0, dp(10), 0, 0);
         box.addView(lvl);
         SeekBar sb = new SeekBar(this);
+        ui.styleSeekBar(sb);
         sb.setMin(10);
         sb.setMax(100);
         sb.setProgress(h[0].level);
@@ -501,6 +521,7 @@ public class MainActivity extends Activity {
         rg.setOrientation(RadioGroup.HORIZONTAL);
         for (int i = 0; i < 3; i++) {
             RadioButton rb = new RadioButton(this);
+            ui.styleRadio(rb);
             rb.setId(2000 + i);
             rb.setText(Patterns.speedName(i));
             rb.setPadding(0, 0, dp(14), 0);
@@ -702,6 +723,7 @@ public class MainActivity extends Activity {
         vol.setPadding(0, dp(10), 0, 0);
         box.addView(vol);
         SeekBar vb = new SeekBar(this);
+        ui.styleSeekBar(vb);
         vb.setMin(10);
         vb.setMax(100);
         vb.setProgress(Emergency.volume(sp));
@@ -738,6 +760,7 @@ public class MainActivity extends Activity {
         rg.setOrientation(RadioGroup.HORIZONTAL);
         for (int i = 0; i < Emergency.MINUTES.length; i++) {
             RadioButton rb = new RadioButton(this);
+            ui.styleRadio(rb);
             rb.setId(3000 + i);
             rb.setText(Emergency.MINUTES[i] + L.s(" dk", " min"));
             rb.setPadding(0, 0, dp(12), 0);
@@ -1177,6 +1200,7 @@ public class MainActivity extends Activity {
     private void addAppSwitch(LinearLayout parent, String name, String pkg) {
         Set<String> off = sp.getStringSet(Messages.KEY_APPS_OFF, null);
         Switch s = new Switch(this);
+        ui.styleSwitch(s);
         s.setText(name);
         s.setTextColor(COL_TEXT);
         s.setTextSize(15);
@@ -1241,11 +1265,11 @@ public class MainActivity extends Activity {
         if (hasPermissions()) {
             permPill.setText(L.s("●  İzinler tamam", "●  Permissions OK"));
             permPill.setTextColor(COL_OK);
-            permPill.setBackground(round(0x2234D399, 20));
+            permPill.setBackground(round(LumioStyle.withAlpha(COL_OK, 0x26), 20));
         } else {
             permPill.setText(L.s("!  İzin gerekli, dokun", "!  Permission needed, tap here"));
             permPill.setTextColor(COL_WARN);
-            permPill.setBackground(round(0x22FBBF24, 20));
+            permPill.setBackground(round(LumioStyle.withAlpha(COL_WARN, 0x26), 20));
         }
     }
 
@@ -1255,7 +1279,7 @@ public class MainActivity extends Activity {
         LinearLayout c = new LinearLayout(this);
         c.setOrientation(LinearLayout.VERTICAL);
         c.setPadding(dp(18), dp(16), dp(18), dp(18));
-        c.setBackground(round(COL_CARD, 20));
+        c.setBackground(ui.card(26));
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         lp.bottomMargin = dp(14);
@@ -1271,6 +1295,7 @@ public class MainActivity extends Activity {
 
     private void addSwitch(LinearLayout parent, String title, String desc, String key, boolean def) {
         Switch s = new Switch(this);
+        ui.styleSwitch(s);
         s.setText(title);
         s.setTextColor(COL_TEXT);
         s.setTextSize(16);
@@ -1292,26 +1317,27 @@ public class MainActivity extends Activity {
         et.setText(value);
         et.setSingleLine(true);
         et.setInputType(inputType);
-        et.setTextColor(COL_TEXT);
-        et.setHintTextColor(COL_MUTED);
+        ui.styleField(et);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.topMargin = dp(8);
+        et.setLayoutParams(lp);
         return et;
     }
 
+    // Düğmeler hap şeklinde (yarıçap yüksekliğin yarısıyla sınırlanır)
+    private static final int PILL = 100;
+
     private Button primaryButton(String text, View.OnClickListener l) {
-        GradientDrawable g = new GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT,
-                new int[]{COL_ACCENT, COL_ACCENT2});
-        g.setCornerRadius(dp(14));
-        return styledButton(text, g, Color.WHITE, l);
+        return styledButton(text, ui.accentFill(PILL), Color.WHITE, l);
     }
 
     private Button ghostButton(String text, View.OnClickListener l) {
-        GradientDrawable g = round(0x00000000, 14);
-        g.setStroke(dp(1), COL_LINE);
-        return styledButton(text, g, COL_TEXT, l);
+        return styledButton(text, ui.control(PILL), COL_TEXT, l);
     }
 
     private Button dangerButton(String text, View.OnClickListener l) {
-        Button b = styledButton(text, round(0xFFE11D48, 14), Color.WHITE, l);
+        Button b = styledButton(text, ui.solid(ui.danger, PILL), Color.WHITE, l);
         b.setTextSize(18);
         b.setMinHeight(dp(64));
         return b;
@@ -1323,11 +1349,13 @@ public class MainActivity extends Activity {
         b.setText(text);
         b.setTextColor(textColor);
         b.setTextSize(16);
-        b.setTypeface(Typeface.DEFAULT_BOLD);
+        b.setTypeface(ui.semibold());
         b.setMinHeight(dp(52));
+        b.setPadding(dp(18), dp(10), dp(18), dp(10));
         b.setStateListAnimator(null);
-        b.setBackground(new RippleDrawable(ColorStateList.valueOf(0x33FFFFFF), bg, null));
+        b.setBackground(new RippleDrawable(ColorStateList.valueOf(ui.ripple), bg, null));
         b.setOnClickListener(l);
+        LumioStyle.press(b);
         return b;
     }
 
@@ -1343,8 +1371,17 @@ public class MainActivity extends Activity {
         t.setText(text);
         t.setTextSize(sizeSp);
         t.setTextColor(color);
-        if (bold) t.setTypeface(Typeface.DEFAULT_BOLD);
+        t.setTypeface(bold ? (sizeSp >= 24 ? ui.bold() : ui.semibold()) : ui.regular());
         return t;
+    }
+
+    /** Liste / açılır menü satırlarını Inter yapar. */
+    private View interText(View v) {
+        if (v instanceof TextView) {
+            ((TextView) v).setTypeface(ui.regular());
+            ((TextView) v).setTextColor(COL_TEXT);
+        }
+        return v;
     }
 
     private GradientDrawable round(int color, int radiusDp) {

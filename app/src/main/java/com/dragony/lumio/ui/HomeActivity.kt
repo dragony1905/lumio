@@ -11,12 +11,14 @@ import android.widget.Toast
 import androidx.annotation.StringRes
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.isVisible
 import androidx.core.view.updatePadding
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.dragony.lumio.LumioModule
 import com.dragony.lumio.Modules
 import com.dragony.lumio.R
+import com.dragony.lumio.core.account.LumioAccount
 import java.util.Calendar
 import java.util.Date
 
@@ -25,6 +27,11 @@ class HomeActivity : LumioActivity() {
 
     private lateinit var greeting: TextView
     private lateinit var date: TextView
+    private lateinit var account: View
+    private lateinit var accountIcon: View
+    private lateinit var accountInitial: TextView
+
+    private val accountListener = LumioAccount.Listener { updateAccount() }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -40,6 +47,15 @@ class HomeActivity : LumioActivity() {
         settings.background = LumioGlass.circle(this)
         settings.pressSpring(0.88f)
         settings.setOnClickListener { startActivity(Intent(this, SettingsActivity::class.java)) }
+
+        account = findViewById(R.id.lumio_home_account)
+        accountIcon = findViewById(R.id.lumio_home_account_icon)
+        accountInitial = findViewById(R.id.lumio_home_account_initial)
+        account.background = LumioGlass.circle(this)
+        accountInitial.background = LumioAccountUi.avatar(this)
+        account.pressSpring(0.88f)
+        account.setOnClickListener { startActivity(Intent(this, AccountActivity::class.java)) }
+        LumioAccount.addListener(accountListener)
 
         val columns = (resources.configuration.screenWidthDp / 180).coerceAtLeast(2)
         grid.layoutManager = GridLayoutManager(this, columns)
@@ -77,6 +93,26 @@ class HomeActivity : LumioActivity() {
         // The time of day may have changed while Lumio was in the background
         greeting.setText(greetingRes())
         date.text = todayText()
+        updateAccount()
+    }
+
+    override fun onDestroy() {
+        LumioAccount.removeListener(accountListener)
+        super.onDestroy()
+    }
+
+    /** The header's account button: the username initial when signed in, a person icon when not. */
+    private fun updateAccount() {
+        val name = LumioAccount.username(this)
+        val letter = if (name != null) LumioAccountUi.initial(this, name) ?: "O" else null
+        accountInitial.isVisible = letter != null
+        accountIcon.isVisible = letter == null
+        accountInitial.text = letter ?: ""
+        account.contentDescription = if (name.isNullOrBlank()) {
+            getString(R.string.lumio_cd_account)
+        } else {
+            getString(R.string.lumio_cd_account) + ", " + name
+        }
     }
 
     private fun open(module: LumioModule) {

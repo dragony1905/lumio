@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Varsayılan renk teması: Lumio "ocean". Asıl renk LumioStyle ile Lumio ayarlarından gelir. -->
+    <color name="booster_accent">#FF2563EB</color>
+
+    <!-- Lumio modları: açık, koyu, düz siyah, düz beyaz -->
+    <color name="booster_l_window">#FFF5F7FC</color>
+    <color name="booster_l_dialog">#FFF8F9FD</color>
+    <color name="booster_l_text">#FF0B0C12</color>
+    <color name="booster_l_muted">#FF676C7B</color>
+
+    <color name="booster_d_window">#FF0C0E16</color>
+    <color name="booster_d_dialog">#FF1A1C26</color>
+    <color name="booster_d_text">#FFF5F6FA</color>
+    <color name="booster_d_muted">#FF9EA2B0</color>
+
+    <color name="booster_b_window">#FF000000</color>
+    <color name="booster_b_dialog">#FF1C1C1E</color>
+    <color name="booster_b_text">#FFF5F5F7</color>
+    <color name="booster_b_muted">#FF8E8E93</color>
+
+    <color name="booster_w_window">#FFFFFFFF</color>
+    <color name="booster_w_dialog">#FFF2F2F7</color>
+    <color name="booster_w_text">#FF111114</color>
+    <color name="booster_w_muted">#FF6C6C70</color>
+</resources>

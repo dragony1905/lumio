@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Account (shared with ORBİT). Glass backgrounds, gradients and tints are set in code. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lumio_account_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.dragony.lumio.ui.LumioBlobsView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/lumio_account_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:id="@+id/lumio_account_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="32dp">
+
+            <FrameLayout
+                android:id="@+id/lumio_account_back"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:clickable="true"
+                android:contentDescription="@string/lumio_cd_back"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/lumio_ic_back"
+                    app:tint="?attr/lumio_textPrimary" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="14dp"
+                android:fontFamily="@font/inter_bold"
+                android:includeFontPadding="false"
+                android:letterSpacing="-0.02"
+                android:text="@string/lumio_account_title"
+                android:textColor="?attr/lumio_textPrimary"
+                android:textSize="34sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/lumio_account_intro"
+                android:textColor="?attr/lumio_textMuted"
+                android:textSize="15sp" />
+
+            <!-- ================= Signed out ================= -->
+            <LinearLayout
+                android:id="@+id/lumio_account_signed_out"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/lumio_account_form_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <com.dragony.lumio.ui.LumioSegmentedControl
+                        android:id="@+id/lumio_account_mode"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <!-- Username field -->
+                    <LinearLayout
+                        android:id="@+id/lumio_account_username_field"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:layout_marginTop="16dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="8dp">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/lumio_ic_person"
+                            app:tint="?attr/lumio_textMuted" />
+
+                        <EditText
+                            android:id="@+id/lumio_account_username"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="12dp"
+                            android:layout_weight="1"
+                            android:autofillHints="username"
+                            android:background="@null"
+                            android:fontFamily="@font/inter_medium"
+                            android:hint="@string/lumio_account_username_hint"
+                            android:imeOptions="actionNext"
+                            android:importantForAutofill="yes"
+                            android:inputType="text|textNoSuggestions"
+                            android:maxLength="32"
+                            android:maxLines="1"
+                            android:paddingStart="0dp"
+                            android:paddingEnd="8dp"
+                            android:textColor="?attr/lumio_textPrimary"
+                            android:textColorHint="?attr/lumio_textMuted"
+                            android:textSize="16sp" />
+                    </LinearLayout>
+
+                    <!-- Password field -->
+                    <LinearLayout
+                        android:id="@+id/lumio_account_password_field"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="4dp">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/lumio_ic_lock"
+                            app:tint="?attr/lumio_textMuted" />
+
+                        <EditText
+                            android:id="@+id/lumio_account_password"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="12dp"
+                            android:layout_weight="1"
+                            android:autofillHints="password"
+                            android:background="@null"
+                            android:fontFamily="@font/inter_medium"
+                            android:hint="@string/lumio_account_password_hint"
+                            android:imeOptions="actionDone"
+                            android:importantForAutofill="yes"
+                            android:inputType="textPassword"
+                            android:maxLength="72"
+                            android:maxLines="1"
+                            android:paddingStart="0dp"
+                            android:paddingEnd="4dp"
+                            android:textColor="?attr/lumio_textPrimary"
+                            android:textColorHint="?attr/lumio_textMuted"
+                            android:textSize="16sp" />
+
+                        <FrameLayout
+                            android:id="@+id/lumio_account_eye"
+                            android:layout_width="44dp"
+                            android:layout_height="44dp"
+                            android:clickable="true"
+                            android:contentDescription="@string/lumio_cd_show_password"
+                            android:focusable="true">
+
+                            <ImageView
+                                android:id="@+id/lumio_account_eye_icon"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="center"
+                                android:importantForAccessibility="no"
+                                android:src="@drawable/lumio_ic_eye"
+                                app:tint="?attr/lumio_textMuted" />
+                        </FrameLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/lumio_account_rules"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="6dp"
+                        android:fontFamily="@font/inter"
+                        android:lineSpacingExtra="1dp"
+                        android:text="@string/lumio_account_register_rules"
+                        android:textColor="?attr/lumio_textMuted"
+                        android:textSize="12.5sp"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/lumio_account_error"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="6dp"
+                        android:accessibilityLiveRegion="polite"
+                        android:fontFamily="@font/inter_medium"
+                        android:lineSpacingExtra="1dp"
+                        android:textColor="@color/lumio_danger"
+                        android:textSize="13.5sp"
+                        android:visibility="gone" />
+
+                    <!-- Primary gradient button -->
+                    <FrameLayout
+                        android:id="@+id/lumio_account_primary"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:layout_marginTop="16dp"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:id="@+id/lumio_account_primary_label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/inter_semibold"
+                            android:text="@string/lumio_account_login_button"
+                            android:textColor="@color/lumio_white"
+                            android:textSize="16sp" />
+
+                        <com.dragony.lumio.ui.LumioSpinner
+                            android:id="@+id/lumio_account_primary_spinner"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="center"
+                            android:visibility="gone" />
+                    </FrameLayout>
+
+                    <!-- "or" divider -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <View
+                            android:id="@+id/lumio_account_or_line_1"
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:layout_marginEnd="12dp"
+                            android:fontFamily="@font/inter_medium"
+                            android:text="@string/lumio_account_or"
+                            android:textColor="?attr/lumio_textMuted"
+                            android:textSize="13sp" />
+
+                        <View
+                            android:id="@+id/lumio_account_or_line_2"
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1" />
+                    </LinearLayout>
+
+                    <!-- Google glass button -->
+                    <FrameLayout
+                        android:id="@+id/lumio_account_google"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:layout_marginTop="14dp"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <LinearLayout
+                            android:id="@+id/lumio_account_google_content"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:importantForAccessibility="no"
+                                android:src="@drawable/lumio_ic_google" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:fontFamily="@font/inter_semibold"
+                                android:text="@string/lumio_account_google"
+                                android:textColor="?attr/lumio_textPrimary"
+                                android:textSize="16sp" />
+                        </LinearLayout>
+
+                        <com.dragony.lumio.ui.LumioSpinner
+                            android:id="@+id/lumio_account_google_spinner"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="center"
+                            android:visibility="gone" />
+                    </FrameLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:gravity="center"
+                    android:text="@string/lumio_account_orbit_note"
+                    android:textColor="?attr/lumio_textMuted"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- ================= Signed in ================= -->
+            <LinearLayout
+                android:id="@+id/lumio_account_signed_in"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:id="@+id/lumio_account_profile_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingStart="20dp"
+                    android:paddingTop="28dp"
+                    android:paddingEnd="20dp"
+                    android:paddingBottom="24dp">
+
+                    <FrameLayout
+                        android:id="@+id/lumio_account_avatar"
+                        android:layout_width="84dp"
+                        android:layout_height="84dp">
+
+                        <TextView
+                            android:id="@+id/lumio_account_avatar_letter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/inter_bold"
+                            android:includeFontPadding="false"
+                            android:textColor="@color/lumio_white"
+                            android:textSize="36sp" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/lumio_account_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/inter_bold"
+                        android:maxLines="1"
+                        android:textColor="?attr/lumio_textPrimary"
+                        android:textSize="24sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:text="@string/lumio_account_orbit_label"
+                        android:textColor="?attr/lumio_textMuted"
+                        android:textSize="14sp" />
+
+                    <LinearLayout
+                        android:id="@+id/lumio_account_google_chip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:layout_marginTop="14dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="14dp"
+                        android:visibility="gone">
+
+                        <ImageView
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/lumio_ic_google" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:fontFamily="@font/inter_semibold"
+                            android:text="@string/lumio_account_google_linked"
+                            android:textColor="?attr/lumio_textPrimary"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp"
+                        android:fontFamily="@font/inter"
+                        android:gravity="center"
+                        android:text="@string/lumio_account_signed_in_note"
+                        android:textColor="?attr/lumio_textMuted"
+                        android:textSize="14sp" />
+                </LinearLayout>
+
+                <!-- Sign out (danger tint) -->
+                <FrameLayout
+                    android:id="@+id/lumio_account_sign_out"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:layout_marginTop="16dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <LinearLayout
+                        android:id="@+id/lumio_account_sign_out_content"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/lumio_ic_logout"
+                            app:tint="@color/lumio_danger" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:fontFamily="@font/inter_semibold"
+                            android:text="@string/lumio_account_sign_out"
+                            android:textColor="@color/lumio_danger"
+                            android:textSize="16sp" />
+                    </LinearLayout>
+
+                    <com.dragony.lumio.ui.LumioSpinner
+                        android:id="@+id/lumio_account_sign_out_spinner"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_gravity="center"
+                        android:visibility="gone" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

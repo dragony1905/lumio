@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Lumio settings: iOS-style grouped glass sections. Card backgrounds are set in code. -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/lumio_settings_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
@@ -60,6 +61,98 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
                 android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"
+                android:fontFamily="@font/inter_semibold"
+                android:letterSpacing="0.04"
+                android:text="@string/lumio_section_account"
+                android:textAllCaps="true"
+                android:textColor="?attr/lumio_textMuted"
+                android:textSize="13sp" />
+
+            <!-- Account row: opens AccountActivity -->
+            <LinearLayout
+                android:id="@+id/lumio_card_account"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="64dp"
+                android:orientation="horizontal"
+                android:paddingStart="14dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="10dp">
+
+                <FrameLayout
+                    android:id="@+id/lumio_settings_account_avatar"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp">
+
+                    <ImageView
+                        android:id="@+id/lumio_settings_account_icon"
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/lumio_ic_person"
+                        app:tint="?attr/lumio_textPrimary" />
+
+                    <TextView
+                        android:id="@+id/lumio_settings_account_initial"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/inter_bold"
+                        android:importantForAccessibility="no"
+                        android:includeFontPadding="false"
+                        android:textColor="@color/lumio_white"
+                        android:textSize="17sp"
+                        android:visibility="gone" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/inter_medium"
+                        android:text="@string/lumio_account_orbit_label"
+                        android:textColor="?attr/lumio_textPrimary"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/lumio_settings_account_value"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/inter"
+                        android:maxLines="1"
+                        android:text="@string/lumio_account_not_signed_in"
+                        android:textColor="?attr/lumio_textMuted"
+                        android:textSize="14sp" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginStart="8dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/lumio_ic_chevron_right"
+                    app:tint="?attr/lumio_textMuted" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="24dp"
                 android:layout_marginBottom="8dp"
                 android:fontFamily="@font/inter_semibold"
                 android:letterSpacing="0.04"

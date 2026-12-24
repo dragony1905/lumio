@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Telefon gece modundayken manifest'teki tema koyu başlar -->
+    <style name="Booster.Theme" parent="Booster.Mode.Dark" />
+</resources>

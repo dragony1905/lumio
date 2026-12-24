@@ -1,8 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Eski Buzzly renkleri (geriye dönük) -->
     <color name="buzzly_bg">#0F1226</color>
     <color name="buzzly_card">#1A1F3D</color>
-    <color name="buzzly_accent">#7C5CFF</color>
     <color name="buzzly_text">#F2F4FF</color>
     <color name="buzzly_muted">#9AA3C7</color>
+    <!-- Varsayılan renk teması: Lumio "ocean". Asıl renk LumioStyle ile Lumio ayarlarından gelir. -->
+    <color name="buzzly_accent">#FF2563EB</color>
+
+    <!-- Lumio modları: açık, koyu, düz siyah, düz beyaz -->
+    <color name="buzzly_l_window">#FFF5F7FC</color>
+    <color name="buzzly_l_dialog">#FFF8F9FD</color>
+    <color name="buzzly_l_text">#FF0B0C12</color>
+    <color name="buzzly_l_muted">#FF676C7B</color>
+
+    <color name="buzzly_d_window">#FF0C0E16</color>
+    <color name="buzzly_d_dialog">#FF1A1C26</color>
+    <color name="buzzly_d_text">#FFF5F6FA</color>
+    <color name="buzzly_d_muted">#FF9EA2B0</color>
+
+    <color name="buzzly_b_window">#FF000000</color>
+    <color name="buzzly_b_dialog">#FF1C1C1E</color>
+    <color name="buzzly_b_text">#FFF5F5F7</color>
+    <color name="buzzly_b_muted">#FF8E8E93</color>
+
+    <color name="buzzly_w_window">#FFFFFFFF</color>
+    <color name="buzzly_w_dialog">#FFF2F2F7</color>
+    <color name="buzzly_w_text">#FF111114</color>
+    <color name="buzzly_w_muted">#FF6C6C70</color>
 </resources>

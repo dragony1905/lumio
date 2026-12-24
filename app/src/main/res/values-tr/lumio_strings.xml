@@ -43,4 +43,43 @@
     <string name="lumio_mod_buzzly_subtitle">Önemli kişilere özel titreşim</string>
     <string name="lumio_mod_booster_title">Ses Yükseltici</string>
     <string name="lumio_mod_booster_subtitle">Her sesi çok daha yükselt</string>
+
+    <!-- Hesap (ORBİT ile ortak) -->
+    <string name="lumio_account_title">Hesap</string>
+    <string name="lumio_section_account">Hesap</string>
+    <string name="lumio_cd_account">Hesap</string>
+    <string name="lumio_account_intro">Lumio ve ORBİT oyunu için tek hesap.</string>
+    <string name="lumio_account_tab_login">Giriş yap</string>
+    <string name="lumio_account_tab_register">Hesap oluştur</string>
+    <string name="lumio_account_username_hint">Kullanıcı adı</string>
+    <string name="lumio_account_password_hint">Şifre</string>
+    <string name="lumio_account_register_rules">3–16 karakter: küçük harf, rakam, _ ve . kullanılabilir. Şifre en az 6 karakter.</string>
+    <string name="lumio_account_login_button">Giriş yap</string>
+    <string name="lumio_account_register_button">Hesap oluştur</string>
+    <string name="lumio_account_or">veya</string>
+    <string name="lumio_account_google">Google ile devam et</string>
+    <string name="lumio_account_orbit_note">ORBİT hesabınla aynı hesap</string>
+    <string name="lumio_account_orbit_label">ORBİT hesabı</string>
+    <string name="lumio_account_google_linked">Google bağlı</string>
+    <string name="lumio_account_signed_in_note">ORBİT oyununda da bu hesapla oynayabilirsin.</string>
+    <string name="lumio_account_no_name">ORBİT oyuncusu</string>
+    <string name="lumio_account_sign_out">Çıkış yap</string>
+    <string name="lumio_account_sign_out_title">Çıkış yapılsın mı?</string>
+    <string name="lumio_account_sign_out_message">Aynı hesapla istediğin zaman tekrar giriş yapabilirsin.</string>
+    <string name="lumio_account_cancel">Vazgeç</string>
+    <string name="lumio_account_not_signed_in">Giriş yapılmadı</string>
+    <string name="lumio_cd_show_password">Şifreyi göster</string>
+    <string name="lumio_cd_hide_password">Şifreyi gizle</string>
+    <string name="lumio_account_err_username">Kullanıcı adı 3–16 karakter olmalı: küçük harf, rakam, _ ve . kullanılabilir.</string>
+    <string name="lumio_account_err_password">Şifre en az 6 karakter olmalı.</string>
+    <string name="lumio_account_err_taken">Bu kullanıcı adı alınmış. Başka bir ad dene.</string>
+    <string name="lumio_account_err_rate_limited">Şu an çok fazla yeni hesap açılıyor. Birkaç dakika sonra tekrar dene.</string>
+    <string name="lumio_account_err_too_many">Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.</string>
+    <string name="lumio_account_err_credentials">Kullanıcı adı ya da şifre yanlış.</string>
+    <string name="lumio_account_err_network">Sunucuya bağlanılamadı. İnternet bağlantını kontrol et.</string>
+    <string name="lumio_account_err_session">Oturumun sona erdi. Lütfen tekrar giriş yap.</string>
+    <string name="lumio_account_err_unknown">Bir şeyler ters gitti. Lütfen tekrar dene.</string>
+    <string name="lumio_account_err_google_config">Google ile giriş bu sürümde henüz ayarlanmadı. Kullanıcı adı ve şifreyle giriş yapabilirsin.</string>
+    <string name="lumio_account_err_google_failed">Google ile giriş yapılamadı. Lütfen tekrar dene.</string>
+    <string name="lumio_account_err_google_none">Bu cihazda Google hesabı bulunamadı.</string>
 </resources>

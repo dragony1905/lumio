@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Night palette for the account screen (overrides values/lumio_colors_account.xml). -->
+<resources>
+    <color name="lumio_danger">#FFFF6B6E</color>
+</resources>

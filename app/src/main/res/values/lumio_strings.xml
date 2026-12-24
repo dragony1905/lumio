@@ -48,4 +48,43 @@
     <string name="lumio_mod_buzzly_subtitle">Vibration for the people who matter</string>
     <string name="lumio_mod_booster_title">Sound Booster</string>
     <string name="lumio_mod_booster_subtitle">Make any audio much louder</string>
+
+    <!-- Account (shared with ORBİT) -->
+    <string name="lumio_account_title">Account</string>
+    <string name="lumio_section_account">Account</string>
+    <string name="lumio_cd_account">Account</string>
+    <string name="lumio_account_intro">One account for Lumio and the ORBİT game.</string>
+    <string name="lumio_account_tab_login">Sign in</string>
+    <string name="lumio_account_tab_register">Create account</string>
+    <string name="lumio_account_username_hint">Username</string>
+    <string name="lumio_account_password_hint">Password</string>
+    <string name="lumio_account_register_rules">3–16 characters: lowercase letters, numbers, _ and . Password: at least 6 characters.</string>
+    <string name="lumio_account_login_button">Sign in</string>
+    <string name="lumio_account_register_button">Create account</string>
+    <string name="lumio_account_or">or</string>
+    <string name="lumio_account_google">Continue with Google</string>
+    <string name="lumio_account_orbit_note">Same account as ORBİT</string>
+    <string name="lumio_account_orbit_label">ORBİT account</string>
+    <string name="lumio_account_google_linked">Google linked</string>
+    <string name="lumio_account_signed_in_note">You can play ORBİT with this same account.</string>
+    <string name="lumio_account_no_name">ORBİT player</string>
+    <string name="lumio_account_sign_out">Sign out</string>
+    <string name="lumio_account_sign_out_title">Sign out?</string>
+    <string name="lumio_account_sign_out_message">You can sign in again any time with the same account.</string>
+    <string name="lumio_account_cancel">Cancel</string>
+    <string name="lumio_account_not_signed_in">Not signed in</string>
+    <string name="lumio_cd_show_password">Show password</string>
+    <string name="lumio_cd_hide_password">Hide password</string>
+    <string name="lumio_account_err_username">Username must be 3–16 characters: lowercase letters, numbers, _ and . are allowed.</string>
+    <string name="lumio_account_err_password">Password must be at least 6 characters.</string>
+    <string name="lumio_account_err_taken">This username is taken. Try another one.</string>
+    <string name="lumio_account_err_rate_limited">Too many new accounts are being created right now. Try again in a few minutes.</string>
+    <string name="lumio_account_err_too_many">Too many attempts. Wait a little and try again.</string>
+    <string name="lumio_account_err_credentials">Wrong username or password.</string>
+    <string name="lumio_account_err_network">Could not reach the server. Check your internet connection.</string>
+    <string name="lumio_account_err_session">Your session has ended. Please sign in again.</string>
+    <string name="lumio_account_err_unknown">Something went wrong. Please try again.</string>
+    <string name="lumio_account_err_google_config">Google sign-in is not set up in this version yet. You can sign in with your username and password.</string>
+    <string name="lumio_account_err_google_failed">Google sign-in did not work. Please try again.</string>
+    <string name="lumio_account_err_google_none">No Google account was found on this device.</string>
 </resources>

@@ -2,8 +2,9 @@ package com.cagri.titresim;
 
 import android.app.Activity;
 import android.graphics.Color;
-import android.graphics.Typeface;
+import android.content.res.ColorStateList;
 import android.graphics.drawable.GradientDrawable;
+import android.graphics.drawable.RippleDrawable;
 import android.os.Build;
 import android.os.Bundle;
 import android.view.Gravity;
@@ -15,9 +16,16 @@ import android.widget.TextView;
 /** Acil durum geldiğinde kilit ekranının üstünde açılan kırmızı uyarı ekranı. */
 public class AlertActivity extends Activity {
 
+    private static final int RED = 0xFFB91C1C;
+
+    private LumioStyle ui;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        // Lumio modu ve renk teması (pencereler, yazı tipi); uyarı ekranı bilerek kırmızı kalır
+        ui = LumioStyle.install(this);
         super.onCreate(savedInstanceState);
+        LumioStyle.bars(this, RED, RED, false);
         L.init(this);
 
         if (Build.VERSION.SDK_INT >= 27) {
@@ -32,7 +40,7 @@ public class AlertActivity extends Activity {
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setGravity(Gravity.CENTER);
-        root.setBackgroundColor(0xFFB91C1C);
+        root.setBackgroundColor(RED);
         root.setPadding(dp(28), dp(28), dp(28), dp(28));
 
         root.addView(text("🆘", 72, false));
@@ -46,12 +54,14 @@ public class AlertActivity extends Activity {
         stop.setAllCaps(false);
         stop.setText(L.s("DURDUR", "STOP"));
         stop.setTextSize(24);
-        stop.setTypeface(Typeface.DEFAULT_BOLD);
-        stop.setTextColor(0xFFB91C1C);
+        stop.setTypeface(ui.bold());
+        stop.setTextColor(RED);
         GradientDrawable bg = new GradientDrawable();
         bg.setColor(Color.WHITE);
-        bg.setCornerRadius(dp(18));
-        stop.setBackground(bg);
+        bg.setCornerRadius(dp(100)); // hap şeklinde
+        stop.setBackground(new RippleDrawable(ColorStateList.valueOf(0x33B91C1C), bg, null));
+        stop.setStateListAnimator(null);
+        LumioStyle.press(stop);
         stop.setMinHeight(dp(80));
         stop.setOnClickListener(v -> {
             Emergency.stop(this);
@@ -69,7 +79,7 @@ public class AlertActivity extends Activity {
         t.setTextSize(sizeSp);
         t.setTextColor(Color.WHITE);
         t.setGravity(Gravity.CENTER);
-        if (bold) t.setTypeface(Typeface.DEFAULT_BOLD);
+        t.setTypeface(bold ? ui.bold() : ui.regular());
         return t;
     }
 

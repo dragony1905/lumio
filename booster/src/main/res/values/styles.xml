@@ -1,9 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Simge zemini (booster_ic_launcher) -->
     <color name="booster_bg">#0E1016</color>
-    <style name="Booster.Theme" parent="@android:style/Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/booster_bg</item>
-        <item name="android:colorAccent">#4FE3C1</item>
-        <item name="android:statusBarColor">@color/booster_bg</item>
-        <item name="android:navigationBarColor">@color/booster_bg</item>
+    <!--
+        Manifest'teki tema: telefonun gece ayarını izler (values-night'ta koyu).
+        Etkinlikler açılırken LumioStyle.install() Lumio ayarlarındaki modu (Booster.Mode.*)
+        ve renk temasını (Booster.Accent.*) uygular.
+    -->
+    <style name="Booster.Theme" parent="Booster.Mode.Light" />
+
+    <style name="Booster.Mode.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="booster_accentColor">@color/booster_accent</item>
+        <item name="android:colorAccent">?attr/booster_accentColor</item>
+        <item name="android:colorPrimary">@color/booster_l_window</item>
+        <item name="android:colorPrimaryDark">@color/booster_l_window</item>
+        <item name="android:windowBackground">@color/booster_l_window</item>
+        <item name="android:statusBarColor">@color/booster_l_window</item>
+        <item name="android:navigationBarColor">@color/booster_l_window</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/booster_l_text</item>
+        <item name="android:textColorSecondary">@color/booster_l_muted</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:alertDialogTheme">@style/Booster.Dialog.Light</item>
+    </style>
+
+    <style name="Booster.Mode.White" parent="Booster.Mode.Light">
+        <item name="android:colorPrimary">@color/booster_w_window</item>
+        <item name="android:colorPrimaryDark">@color/booster_w_window</item>
+        <item name="android:windowBackground">@color/booster_w_window</item>
+        <item name="android:statusBarColor">@color/booster_w_window</item>
+        <item name="android:navigationBarColor">@color/booster_w_window</item>
+        <item name="android:textColorPrimary">@color/booster_w_text</item>
+        <item name="android:textColorSecondary">@color/booster_w_muted</item>
+        <item name="android:alertDialogTheme">@style/Booster.Dialog.White</item>
+    </style>
+
+    <style name="Booster.Mode.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="booster_accentColor">@color/booster_accent</item>
+        <item name="android:colorAccent">?attr/booster_accentColor</item>
+        <item name="android:colorPrimary">@color/booster_d_window</item>
+        <item name="android:colorPrimaryDark">@color/booster_d_window</item>
+        <item name="android:windowBackground">@color/booster_d_window</item>
+        <item name="android:statusBarColor">@color/booster_d_window</item>
+        <item name="android:navigationBarColor">@color/booster_d_window</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/booster_d_text</item>
+        <item name="android:textColorSecondary">@color/booster_d_muted</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:alertDialogTheme">@style/Booster.Dialog.Dark</item>
+    </style>
+
+    <style name="Booster.Mode.Black" parent="Booster.Mode.Dark">
+        <item name="android:colorPrimary">@color/booster_b_window</item>
+        <item name="android:colorPrimaryDark">@color/booster_b_window</item>
+        <item name="android:windowBackground">@color/booster_b_window</item>
+        <item name="android:statusBarColor">@color/booster_b_window</item>
+        <item name="android:navigationBarColor">@color/booster_b_window</item>
+        <item name="android:textColorPrimary">@color/booster_b_text</item>
+        <item name="android:textColorSecondary">@color/booster_b_muted</item>
+        <item name="android:alertDialogTheme">@style/Booster.Dialog.Black</item>
+    </style>
+
+    <!-- Pencereler: büyük yuvarlak köşeli zemin (booster_dialog_bg), Inter, renk teması -->
+    <style name="Booster.Dialog.Light" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">?attr/booster_accentColor</item>
+        <item name="android:colorBackground">@color/booster_l_dialog</item>
+        <item name="android:windowBackground">@drawable/booster_dialog_bg</item>
+        <item name="android:textColorPrimary">@color/booster_l_text</item>
+        <item name="android:textColorSecondary">@color/booster_l_muted</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="Booster.Dialog.White" parent="Booster.Dialog.Light">
+        <item name="android:colorBackground">@color/booster_w_dialog</item>
+        <item name="android:textColorPrimary">@color/booster_w_text</item>
+        <item name="android:textColorSecondary">@color/booster_w_muted</item>
+    </style>
+
+    <style name="Booster.Dialog.Dark" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">?attr/booster_accentColor</item>
+        <item name="android:colorBackground">@color/booster_d_dialog</item>
+        <item name="android:windowBackground">@drawable/booster_dialog_bg</item>
+        <item name="android:textColorPrimary">@color/booster_d_text</item>
+        <item name="android:textColorSecondary">@color/booster_d_muted</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="Booster.Dialog.Black" parent="Booster.Dialog.Dark">
+        <item name="android:colorBackground">@color/booster_b_dialog</item>
+        <item name="android:textColorPrimary">@color/booster_b_text</item>
+        <item name="android:textColorSecondary">@color/booster_b_muted</item>
+    </style>
+
+    <!-- Renk teması katmanları (LumioPrefs.accent) -->
+    <style name="Booster.Accent.Ocean" parent="">
+        <item name="booster_accentColor">#FF2563EB</item>
+    </style>
+    <style name="Booster.Accent.Teal" parent="">
+        <item name="booster_accentColor">#FF0D9488</item>
+    </style>
+    <style name="Booster.Accent.Lavender" parent="">
+        <item name="booster_accentColor">#FF7C3AED</item>
+    </style>
+    <style name="Booster.Accent.Rose" parent="">
+        <item name="booster_accentColor">#FFE11D48</item>
+    </style>
+    <style name="Booster.Accent.Sunset" parent="">
+        <item name="booster_accentColor">#FFEA580C</item>
     </style>
 </resources>

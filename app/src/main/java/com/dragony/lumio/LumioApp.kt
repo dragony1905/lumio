@@ -8,6 +8,7 @@ import com.dragony.depremcantasi.DepremModule
 import com.dragony.faturatakibi.FaturaModule
 import com.dragony.ilachatirlatici.IlacModule
 import com.dragony.lumio.core.LumioPrefs
+import com.dragony.lumio.core.account.LumioAccount
 
 /**
  * Lumio: one app that hosts every mini app as a module.
@@ -26,6 +27,8 @@ class LumioApp : Application() {
         initSafely("ilac") { IlacModule.init(this) }
         initSafely("deprem") { DepremModule.init(this) }
         initSafely("fatura") { FaturaModule.init(this) }
+        // Keep the shared ORBİT account session fresh; runs in the background, errors ignored
+        initSafely("account") { LumioAccount.refreshIfNeeded(this) }
     }
 
     private inline fun initSafely(name: String, block: () -> Unit) {
