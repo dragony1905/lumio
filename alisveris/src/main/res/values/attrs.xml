@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="alis_glassTintColor" format="color" />
+    <attr name="alis_blobColor1" format="color" />
+    <attr name="alis_blobColor2" format="color" />
+    <attr name="alis_blobColor3" format="color" />
+    <attr name="alis_blobColor4" format="color" />
+    <attr name="alis_glassFillColor" format="color" />
+    <attr name="alis_glassFillStrongColor" format="color" />
+    <attr name="alis_glassStrokeColor" format="color" />
+    <attr name="alis_glassSheenColor" format="color" />
+    <attr name="alis_glassDialogColor" format="color" />
+    <attr name="alis_liquidEnabled" format="boolean" />
+</resources>

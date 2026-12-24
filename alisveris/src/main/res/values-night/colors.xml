@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="alis_md_primary">#4ADE80</color>
+    <color name="alis_md_on_primary">#052E16</color>
+    <color name="alis_md_primary_container">#14532D</color>
+    <color name="alis_md_on_primary_container">#CCFBF1</color>
+    <color name="alis_md_secondary">#A5B4FC</color>
+    <color name="alis_md_on_secondary">#1E1B4B</color>
+    <color name="alis_md_secondary_container">#3730A3</color>
+    <color name="alis_md_on_secondary_container">#E0E7FF</color>
+    <color name="alis_md_tertiary">#FDA4AF</color>
+    <color name="alis_md_background">#0C1514</color>
+    <color name="alis_md_surface">#0C1514</color>
+    <color name="alis_md_on_surface">#DDE7E5</color>
+    <color name="alis_md_surface_variant">#1E2B29</color>
+    <color name="alis_md_on_surface_variant">#B4C4C1</color>
+    <color name="alis_md_outline">#6F807D</color>
+    <color name="alis_card">#152220</color>
+
+    <color name="alis_status_taken">#4ADE80</color>
+    <color name="alis_status_skipped">#94A3B8</color>
+    <color name="alis_status_missed">#F87171</color>
+    <color name="alis_status_due">#FBBF24</color>
+
+    <!-- Liquid Glass -->
+    <color name="alis_glass_fill">#1AFFFFFF</color>
+    <color name="alis_glass_fill_strong">#2EFFFFFF</color>
+    <color name="alis_glass_stroke">#33FFFFFF</color>
+    <color name="alis_glass_sheen">#1FFFFFFF</color>
+    <color name="alis_glass_tint">#405EEAD4</color>
+    <color name="alis_bg_top">#07121A</color>
+    <color name="alis_bg_mid">#0A1424</color>
+    <color name="alis_bg_bottom">#140B1C</color>
+    <color name="alis_blob_1">#990D9488</color>
+    <color name="alis_blob_2">#8C4F46E5</color>
+    <color name="alis_blob_3">#73BE185D</color>
+    <color name="alis_blob_4">#66B45309</color>
+    <color name="alis_glass_dialog">#F21A2230</color>
+</resources>

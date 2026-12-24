@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alis_app_name">Shopping List</string>
+    <string name="alis_my_lists">My lists</string>
+    <string name="alis_settings">Settings</string>
+    <string name="alis_back">Back</string>
+    <string name="alis_more">More</string>
+    <string name="alis_share">Share list</string>
+    <string name="alis_save">Save</string>
+    <string name="alis_create">Create</string>
+    <string name="alis_delete">Delete</string>
+    <string name="alis_undo">Undo</string>
+    <string name="alis_rename">Rename</string>
+    <string name="alis_duplicate">Duplicate</string>
+    <string name="alis_reorder">Reorder lists</string>
+    <string name="alis_reorder_hint">Long-press a list and drag it. Tap any list when you\'re done.</string>
+    <string name="alis_reorder_hint_short">Long-press and drag to move</string>
+
+    <string name="alis_new_list">New list</string>
+    <string name="alis_list_name_hint">List name</string>
+    <string name="alis_default_list_market">Groceries</string>
+    <string name="alis_copy_name">%1$s (copy)</string>
+    <string name="alis_color_n">Color %1$d</string>
+    <string name="alis_tpl_market">Groceries</string>
+    <string name="alis_tpl_bazaar">Market</string>
+    <string name="alis_tpl_weekly">Weekly shop</string>
+    <string name="alis_tpl_pharmacy">Pharmacy</string>
+    <string name="alis_tpl_stationery">Stationery</string>
+    <string name="alis_tpl_party">Party</string>
+    <string name="alis_delete_list">Delete list</string>
+    <string name="alis_list_deleted">%1$s deleted</string>
+
+    <string name="alis_lists_empty_title">No lists yet</string>
+    <string name="alis_lists_empty_body">Tap + to create your first list.</string>
+    <string name="alis_summary_all_done">Everything is bought</string>
+    <plurals name="alis_summary_left">
+        <item quantity="one">%d item left across your lists</item>
+        <item quantity="other">%d items left across your lists</item>
+    </plurals>
+    <plurals name="alis_items_left">
+        <item quantity="one">%d item left</item>
+        <item quantity="other">%d items left</item>
+    </plurals>
+    <string name="alis_list_empty_sub">No items yet</string>
+    <string name="alis_list_done_sub">Everything is bought</string>
+    <string name="alis_progress_n">%1$d of %2$d bought</string>
+
+    <string name="alis_add_hint">Add an item, e.g. 2 kg tomatoes</string>
+    <string name="alis_add_item">Add item</string>
+    <string name="alis_pick_category">Aisle</string>
+    <string name="alis_empty_title">The list is empty</string>
+    <string name="alis_empty_body">Type below, like \"2 kg tomatoes\" or \"milk x2\". Tap an item to tick it, long-press to edit.</string>
+    <string name="alis_all_done_toast">All done, everything is in the basket</string>
+    <string name="alis_bought_n">In the basket · %1$d</string>
+    <string name="alis_clear_short">Clear</string>
+    <string name="alis_clear_bought">Remove bought items</string>
+    <string name="alis_uncheck_all">Untick everything</string>
+    <string name="alis_toast_cleared">Bought items removed</string>
+    <string name="alis_toast_deleted">%1$s deleted</string>
+    <string name="alis_toast_exists">%1$s is already on the list</string>
+    <string name="alis_toast_updated">%1$s updated</string>
+    <string name="alis_toast_restored">%1$s is back on the list</string>
+    <string name="alis_cd_add_suggestion">Add %1$s</string>
+    <string name="alis_cd_item_checked">%1$s, bought</string>
+    <string name="alis_cd_item_unchecked">%1$s, not bought</string>
+    <string name="alis_forget_suggestion">Remove from suggestions</string>
+
+    <string name="alis_edit_item">Edit item</string>
+    <string name="alis_field_name">Item</string>
+    <string name="alis_field_qty">Quantity</string>
+    <string name="alis_field_qty_hint">e.g. 2 kg, 3 packs</string>
+    <string name="alis_field_category">Aisle</string>
+    <string name="alis_field_note">Note</string>
+    <string name="alis_field_note_hint">e.g. brand, size, ripe ones</string>
+    <string name="alis_error_name">Type a name</string>
+
+    <string name="alis_share_remaining">Only items still to buy</string>
+    <string name="alis_share_all">The whole list</string>
+    <string name="alis_share_empty">Nothing left to buy.</string>
+    <string name="alis_share_footer">Sent with Shopping List</string>
+    <string name="alis_import_text">Add from text</string>
+    <string name="alis_import_hint">Paste or type a list, one item per line</string>
+    <string name="alis_import_help">A list someone sent you works too. Quantities and aisles are picked up automatically.</string>
+    <string name="alis_import_button">Add to list</string>
+    <string name="alis_import_none">No items found in the text</string>
+    <plurals name="alis_imported_n">
+        <item quantity="one">%d item added</item>
+        <item quantity="other">%d items added</item>
+    </plurals>
+
+    <string name="alis_cat_produce">Fruit &amp; Veg</string>
+    <string name="alis_cat_bakery">Bakery</string>
+    <string name="alis_cat_dairy">Dairy &amp; Breakfast</string>
+    <string name="alis_cat_meat">Meat &amp; Fish</string>
+    <string name="alis_cat_staples">Pantry</string>
+    <string name="alis_cat_snacks">Snacks</string>
+    <string name="alis_cat_drinks">Drinks</string>
+    <string name="alis_cat_frozen">Frozen</string>
+    <string name="alis_cat_cleaning">Cleaning</string>
+    <string name="alis_cat_care">Personal care</string>
+    <string name="alis_cat_baby">Baby</string>
+    <string name="alis_cat_pet">Pets</string>
+    <string name="alis_cat_other">Other</string>
+
+    <string name="alis_set_appearance">Appearance</string>
+    <string name="alis_set_theme">Theme</string>
+    <string name="alis_set_color_theme">Color</string>
+    <string name="alis_set_language">Language</string>
+    <string name="alis_set_list">Lists</string>
+    <string name="alis_set_data">Data</string>
+    <string name="alis_lang_system">System</string>
+    <string name="alis_theme_system">System</string>
+    <string name="alis_theme_light">Light</string>
+    <string name="alis_theme_dark">Dark</string>
+    <string name="alis_theme_black">Pure black</string>
+    <string name="alis_theme_white">Pure white</string>
+    <string name="alis_color_fresh">Fresh green</string>
+    <string name="alis_color_teal">Teal</string>
+    <string name="alis_color_ocean">Ocean</string>
+    <string name="alis_color_lavender">Lavender</string>
+    <string name="alis_color_rose">Rose</string>
+    <string name="alis_color_sunset">Sunset</string>
+    <string name="alis_opt_group">Group by aisle</string>
+    <string name="alis_opt_group_sub">Fruit &amp; veg together, dairy together</string>
+    <string name="alis_opt_bottom">Move bought items down</string>
+    <string name="alis_opt_bottom_sub">Ticked items go to \"In the basket\"</string>
+    <string name="alis_opt_auto_cat">Guess the aisle</string>
+    <string name="alis_opt_auto_cat_sub">Picks the aisle from the item name</string>
+    <string name="alis_opt_suggest">Frequent items</string>
+    <string name="alis_opt_suggest_sub">One-tap suggestions above the add bar</string>
+    <string name="alis_opt_screen">Keep screen on</string>
+    <string name="alis_opt_screen_sub">While a list is open in the shop</string>
+    <string name="alis_clear_frequent">Clear frequent items</string>
+    <string name="alis_clear_frequent_q">Clear the suggestions? Your lists stay as they are.</string>
+    <string name="alis_frequent_cleared">Suggestions cleared</string>
+    <string name="alis_privacy_note">Everything stays on this phone. The app asks for no permissions and doesn\'t use the internet.</string>
+    <string name="alis_about_text">Shopping List %1$s · Inter font, SIL OFL</string>
+</resources>

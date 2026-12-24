@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Alis" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/alis_md_primary</item>
+        <item name="colorOnPrimary">@color/alis_md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/alis_md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/alis_md_on_primary_container</item>
+        <item name="colorSecondary">@color/alis_md_secondary</item>
+        <item name="colorOnSecondary">@color/alis_md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/alis_md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/alis_md_on_secondary_container</item>
+        <item name="colorTertiary">@color/alis_md_tertiary</item>
+        <item name="android:colorBackground">@color/alis_md_background</item>
+        <item name="colorSurface">@color/alis_md_surface</item>
+        <item name="colorOnSurface">@color/alis_md_on_surface</item>
+        <item name="colorSurfaceVariant">@color/alis_md_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/alis_md_on_surface_variant</item>
+        <item name="colorOutline">@color/alis_md_outline</item>
+
+        <!-- Cam görünümü: arka plan degrade, sistem çubukları saydam -->
+        <item name="android:windowBackground">@drawable/alis_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/alis_light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/alis_light_bars</item>
+
+        <item name="alis_glassTintColor">@color/alis_glass_tint</item>
+        <item name="alis_glassFillColor">@color/alis_glass_fill</item>
+        <item name="alis_glassFillStrongColor">@color/alis_glass_fill_strong</item>
+        <item name="alis_glassStrokeColor">@color/alis_glass_stroke</item>
+        <item name="alis_glassSheenColor">@color/alis_glass_sheen</item>
+        <item name="alis_glassDialogColor">@color/alis_glass_dialog</item>
+        <item name="alis_liquidEnabled">true</item>
+        <item name="alis_blobColor1">@color/alis_blob_1</item>
+        <item name="alis_blobColor2">@color/alis_blob_2</item>
+        <item name="alis_blobColor3">@color/alis_blob_3</item>
+        <item name="alis_blobColor4">@color/alis_blob_4</item>
+
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="textAppearanceDisplaySmall">@style/Alis.Text.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/Alis.Text.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/Alis.Text.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/Alis.Text.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/Alis.Text.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/Alis.Text.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/Alis.Text.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/Alis.Text.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/Alis.Text.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/Alis.Text.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/Alis.Text.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/Alis.Text.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/Alis.Text.LabelSmall</item>
+
+        <item name="materialCardViewStyle">@style/Alis.Card</item>
+        <item name="shapeAppearanceCornerLarge">@style/Alis.Shape.Large</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Alis.Shape.ExtraLarge</item>
+        <item name="materialAlertDialogTheme">@style/Alis.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/Alis.BottomSheet</item>
+    </style>
+
+    <style name="Alis.Shape.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="Alis.Shape.ExtraLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">32dp</item>
+    </style>
+
+    <style name="Alis.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="backgroundTint">?attr/alis_glassDialogColor</item>
+    </style>
+
+    <!-- Buzlu cam kart -->
+    <style name="Alis.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/alis_glassFillColor</item>
+        <item name="cardCornerRadius">28dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">?attr/alis_glassStrokeColor</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Alis.Card.Strong">
+        <item name="cardBackgroundColor">?attr/alis_glassFillStrongColor</item>
+    </style>
+
+    <style name="Alis.Chip.Filter" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/alis_chip_glass_bg</item>
+        <item name="chipStrokeColor">?attr/alis_glassStrokeColor</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">50dp</item>
+        <item name="chipMinHeight">40dp</item>
+    </style>
+
+    <style name="Alis.Chip.Input" parent="Widget.Material3.Chip.Input">
+        <item name="chipBackgroundColor">?attr/alis_glassFillColor</item>
+        <item name="chipStrokeColor">?attr/alis_glassStrokeColor</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">50dp</item>
+        <item name="chipMinHeight">44dp</item>
+    </style>
+
+    <style name="Alis.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">?attr/alis_glassFillColor</item>
+        <item name="boxStrokeColor">?attr/colorPrimary</item>
+        <item name="boxCornerRadiusTopStart">18dp</item>
+        <item name="boxCornerRadiusTopEnd">18dp</item>
+        <item name="boxCornerRadiusBottomStart">18dp</item>
+        <item name="boxCornerRadiusBottomEnd">18dp</item>
+    </style>
+
+    <style name="Alis.GlassButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">2dp</item>
+        <item name="android:insetBottom">2dp</item>
+        <item name="shapeAppearance">@style/Alis.Shape.Pill</item>
+        <item name="backgroundTint">?attr/alis_glassFillStrongColor</item>
+        <item name="strokeColor">?attr/alis_glassStrokeColor</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Alis.ToolbarTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="Alis.SectionTitle" parent="">
+        <item name="android:textAppearance">?attr/textAppearanceTitleSmall</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:layout_marginTop">22dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:layout_marginStart">4dp</item>
+    </style>
+
+    <style name="Alis.Shape.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Alis.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/alis_glassTintColor</item>
+    </style>
+
+    <!-- Düz siyah (AMOLED) -->
+    <style name="ThemeOverlay.Alis.ModeBlack" parent="">
+        <item name="android:windowBackground">@color/alis_pure_black</item>
+        <item name="android:colorBackground">@color/alis_pure_black</item>
+        <item name="colorSurface">@color/alis_pure_black</item>
+        <item name="alis_glassFillColor">#FF141416</item>
+        <item name="alis_glassFillStrongColor">#FF1C1C1E</item>
+        <item name="alis_glassStrokeColor">#FF2C2C2E</item>
+        <item name="alis_glassSheenColor">@android:color/transparent</item>
+        <item name="alis_glassDialogColor">#FF1C1C1E</item>
+        <item name="alis_liquidEnabled">false</item>
+    </style>
+
+    <!-- Düz beyaz -->
+    <style name="ThemeOverlay.Alis.ModeWhite" parent="">
+        <item name="android:windowBackground">@color/alis_pure_white</item>
+        <item name="android:colorBackground">@color/alis_pure_white</item>
+        <item name="colorSurface">@color/alis_pure_white</item>
+        <item name="alis_glassFillColor">#FFF2F2F7</item>
+        <item name="alis_glassFillStrongColor">#FFF2F2F7</item>
+        <item name="alis_glassStrokeColor">#FFE5E5EA</item>
+        <item name="alis_glassSheenColor">@android:color/transparent</item>
+        <item name="alis_glassDialogColor">#FFFFFFFF</item>
+        <item name="alis_liquidEnabled">false</item>
+    </style>
+
+    <style name="Alis.Text.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+    </style>
+    <style name="Alis.Text.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+    </style>
+    <style name="Alis.Text.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+    </style>
+    <style name="Alis.Text.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+    </style>
+    <style name="Alis.Text.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+    </style>
+    <style name="Alis.Text.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+    </style>
+    <style name="Alis.Text.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+    </style>
+    <style name="Alis.Text.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+    </style>
+    <style name="Alis.Text.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+    </style>
+    <style name="Alis.Text.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+    </style>
+    <style name="Alis.Text.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+    </style>
+    <style name="Alis.Text.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+    </style>
+    <style name="Alis.Text.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="fontFamily">@font/inter_medium</item>
+    </style>
+
+    <!-- Hap şeklinde dolgulu buton -->
+    <style name="Alis.PillButton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">40dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconPadding">6dp</item>
+        <item name="elevation">0dp</item>
+        <item name="shapeAppearance">@style/Alis.Shape.Pill</item>
+    </style>
+
+    <!-- Cam yazı alanı -->
+    <style name="Alis.Field" parent="">
+        <item name="android:background">@drawable/alis_bg_field</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textColorHint">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textCursorDrawable">@drawable/alis_cursor</item>
+    </style>
+
+    <style name="Alis.FieldLabel" parent="">
+        <item name="android:textAppearance">?attr/textAppearanceLabelLarge</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:layout_marginStart">4dp</item>
+    </style>
+
+    <style name="Alis.SheetTitle" parent="">
+        <item name="android:textAppearance">?attr/textAppearanceTitleLarge</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Alis.PillButton.Danger" parent="Alis.PillButton">
+        <item name="backgroundTint">#1FFF3B30</item>
+        <item name="android:textColor">#FFFF3B30</item>
+        <item name="iconTint">#FFFF3B30</item>
+    </style>
+
+    <style name="Alis.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:navigationBarColor">?attr/alis_glassDialogColor</item>
+        <item name="bottomSheetStyle">@style/Alis.BottomSheet.Modal</item>
+    </style>
+
+    <style name="Alis.BottomSheet.Modal" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+</resources>

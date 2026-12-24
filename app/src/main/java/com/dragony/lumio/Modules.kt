@@ -101,6 +101,16 @@ object Modules {
             open = { ctx -> Intent(ctx, BuzzlyMainActivity::class.java) },
         ),
         LumioModule(
+            id = "alisveris",
+            title = R.string.lumio_mod_alisveris_title,
+            subtitle = R.string.lumio_mod_alisveris_subtitle,
+            icon = R.drawable.lumio_ic_cart,
+            gradientStart = 0xFF22C55E.toInt(),
+            gradientEnd = 0xFF0D9488.toInt(),
+            category = LumioCategory.TOOLS,
+            open = { ctx -> Intent(ctx, com.dragony.alisverislistesi.ui.MainActivity::class.java) },
+        ),
+        LumioModule(
             id = "booster",
             title = R.string.lumio_mod_booster_title,
             subtitle = R.string.lumio_mod_booster_subtitle,

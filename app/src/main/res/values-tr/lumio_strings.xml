@@ -101,4 +101,6 @@
     <string name="lumio_empty_text">Bu bölüme yeni uygulamalar eklenecek</string>
     <string name="lumio_mod_su_title">Su Takibi</string>
     <string name="lumio_mod_su_subtitle">Her gün yeterince su iç</string>
+    <string name="lumio_mod_alisveris_title">Alışveriş Listesi</string>
+    <string name="lumio_mod_alisveris_subtitle">Market ve pazar listelerin</string>
 </resources>

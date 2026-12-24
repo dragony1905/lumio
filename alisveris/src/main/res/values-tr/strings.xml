@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alis_app_name">Alışveriş Listesi</string>
+    <string name="alis_my_lists">Listelerim</string>
+    <string name="alis_settings">Ayarlar</string>
+    <string name="alis_back">Geri</string>
+    <string name="alis_more">Diğer</string>
+    <string name="alis_share">Listeyi paylaş</string>
+    <string name="alis_save">Kaydet</string>
+    <string name="alis_create">Oluştur</string>
+    <string name="alis_delete">Sil</string>
+    <string name="alis_undo">Geri al</string>
+    <string name="alis_rename">Yeniden adlandır</string>
+    <string name="alis_duplicate">Kopyasını oluştur</string>
+    <string name="alis_reorder">Listeleri sırala</string>
+    <string name="alis_reorder_hint">Bir listeyi basılı tutup sürükle. Bitince herhangi bir listeye dokun.</string>
+    <string name="alis_reorder_hint_short">Taşımak için basılı tutup sürükle</string>
+
+    <string name="alis_new_list">Yeni liste</string>
+    <string name="alis_list_name_hint">Liste adı</string>
+    <string name="alis_default_list_market">Market</string>
+    <string name="alis_copy_name">%1$s (kopya)</string>
+    <string name="alis_color_n">Renk %1$d</string>
+    <string name="alis_tpl_market">Market</string>
+    <string name="alis_tpl_bazaar">Pazar</string>
+    <string name="alis_tpl_weekly">Haftalık alışveriş</string>
+    <string name="alis_tpl_pharmacy">Eczane</string>
+    <string name="alis_tpl_stationery">Kırtasiye</string>
+    <string name="alis_tpl_party">Davet</string>
+    <string name="alis_delete_list">Listeyi sil</string>
+    <string name="alis_list_deleted">%1$s silindi</string>
+
+    <string name="alis_lists_empty_title">Henüz liste yok</string>
+    <string name="alis_lists_empty_body">İlk listeni oluşturmak için + düğmesine dokun.</string>
+    <string name="alis_summary_all_done">Her şey alındı</string>
+    <plurals name="alis_summary_left">
+        <item quantity="one">Listelerinde %d ürün kaldı</item>
+        <item quantity="other">Listelerinde %d ürün kaldı</item>
+    </plurals>
+    <plurals name="alis_items_left">
+        <item quantity="one">%d ürün kaldı</item>
+        <item quantity="other">%d ürün kaldı</item>
+    </plurals>
+    <string name="alis_list_empty_sub">Henüz ürün yok</string>
+    <string name="alis_list_done_sub">Her şey alındı</string>
+    <string name="alis_progress_n">%2$d üründen %1$d tanesi alındı</string>
+
+    <string name="alis_add_hint">Ürün ekle, ör. 2 kg domates</string>
+    <string name="alis_add_item">Ürün ekle</string>
+    <string name="alis_pick_category">Reyon</string>
+    <string name="alis_empty_title">Liste boş</string>
+    <string name="alis_empty_body">Aşağıya \"2 kg domates\" ya da \"süt x2\" gibi yaz. Ürüne dokununca alındı olur, basılı tutunca düzenlenir.</string>
+    <string name="alis_all_done_toast">Hepsi tamam, her şey sepette</string>
+    <string name="alis_bought_n">Sepette · %1$d</string>
+    <string name="alis_clear_short">Temizle</string>
+    <string name="alis_clear_bought">Alınanları listeden çıkar</string>
+    <string name="alis_uncheck_all">Tüm işaretleri kaldır</string>
+    <string name="alis_toast_cleared">Alınanlar listeden çıkarıldı</string>
+    <string name="alis_toast_deleted">%1$s silindi</string>
+    <string name="alis_toast_exists">%1$s zaten listede</string>
+    <string name="alis_toast_updated">%1$s güncellendi</string>
+    <string name="alis_toast_restored">%1$s listeye geri döndü</string>
+    <string name="alis_cd_add_suggestion">%1$s ekle</string>
+    <string name="alis_cd_item_checked">%1$s, alındı</string>
+    <string name="alis_cd_item_unchecked">%1$s, alınmadı</string>
+    <string name="alis_forget_suggestion">Önerilerden kaldır</string>
+
+    <string name="alis_edit_item">Ürünü düzenle</string>
+    <string name="alis_field_name">Ürün</string>
+    <string name="alis_field_qty">Miktar</string>
+    <string name="alis_field_qty_hint">ör. 2 kg, 3 paket</string>
+    <string name="alis_field_category">Reyon</string>
+    <string name="alis_field_note">Not</string>
+    <string name="alis_field_note_hint">ör. marka, boyut, olgun olsun</string>
+    <string name="alis_error_name">Bir ad yaz</string>
+
+    <string name="alis_share_remaining">Sadece alınacaklar</string>
+    <string name="alis_share_all">Listenin tamamı</string>
+    <string name="alis_share_empty">Alınacak bir şey kalmadı.</string>
+    <string name="alis_share_footer">Alışveriş Listesi ile gönderildi</string>
+    <string name="alis_import_text">Metinden ekle</string>
+    <string name="alis_import_hint">Bir liste yapıştır ya da yaz, her satıra bir ürün</string>
+    <string name="alis_import_help">Birinin sana gönderdiği liste de olur. Miktarlar ve reyonlar kendiliğinden ayrılır.</string>
+    <string name="alis_import_button">Listeye ekle</string>
+    <string name="alis_import_none">Metinde ürün bulunamadı</string>
+    <plurals name="alis_imported_n">
+        <item quantity="one">%d ürün eklendi</item>
+        <item quantity="other">%d ürün eklendi</item>
+    </plurals>
+
+    <string name="alis_cat_produce">Meyve-Sebze</string>
+    <string name="alis_cat_bakery">Fırın</string>
+    <string name="alis_cat_dairy">Süt-Kahvaltılık</string>
+    <string name="alis_cat_meat">Et-Tavuk-Balık</string>
+    <string name="alis_cat_staples">Temel Gıda</string>
+    <string name="alis_cat_snacks">Atıştırmalık</string>
+    <string name="alis_cat_drinks">İçecek</string>
+    <string name="alis_cat_frozen">Dondurulmuş</string>
+    <string name="alis_cat_cleaning">Temizlik</string>
+    <string name="alis_cat_care">Kişisel Bakım</string>
+    <string name="alis_cat_baby">Bebek</string>
+    <string name="alis_cat_pet">Evcil Hayvan</string>
+    <string name="alis_cat_other">Diğer</string>
+
+    <string name="alis_set_appearance">Görünüm</string>
+    <string name="alis_set_theme">Tema</string>
+    <string name="alis_set_color_theme">Renk</string>
+    <string name="alis_set_language">Dil</string>
+    <string name="alis_set_list">Listeler</string>
+    <string name="alis_set_data">Veriler</string>
+    <string name="alis_lang_system">Sistem</string>
+    <string name="alis_theme_system">Sistem</string>
+    <string name="alis_theme_light">Açık</string>
+    <string name="alis_theme_dark">Koyu</string>
+    <string name="alis_theme_black">Düz siyah</string>
+    <string name="alis_theme_white">Düz beyaz</string>
+    <string name="alis_color_fresh">Taze yeşil</string>
+    <string name="alis_color_teal">Turkuaz</string>
+    <string name="alis_color_ocean">Okyanus</string>
+    <string name="alis_color_lavender">Lavanta</string>
+    <string name="alis_color_rose">Gül</string>
+    <string name="alis_color_sunset">Gün batımı</string>
+    <string name="alis_opt_group">Reyonlara göre grupla</string>
+    <string name="alis_opt_group_sub">Meyve-sebze bir arada, süt ürünleri bir arada</string>
+    <string name="alis_opt_bottom">Alınanları alta taşı</string>
+    <string name="alis_opt_bottom_sub">İşaretlenenler \"Sepette\" bölümüne iner</string>
+    <string name="alis_opt_auto_cat">Reyonu tahmin et</string>
+    <string name="alis_opt_auto_cat_sub">Ürün adından reyonu kendisi seçer</string>
+    <string name="alis_opt_suggest">Sık alınanlar</string>
+    <string name="alis_opt_suggest_sub">Ekleme çubuğunun üstünde tek dokunuşla öneriler</string>
+    <string name="alis_opt_screen">Ekran açık kalsın</string>
+    <string name="alis_opt_screen_sub">Markette liste açıkken</string>
+    <string name="alis_clear_frequent">Sık alınanları temizle</string>
+    <string name="alis_clear_frequent_q">Öneriler silinsin mi? Listelerin olduğu gibi kalır.</string>
+    <string name="alis_frequent_cleared">Öneriler temizlendi</string>
+    <string name="alis_privacy_note">Her şey bu telefonda kalır. Uygulama hiçbir izin istemez ve internete bağlanmaz.</string>
+    <string name="alis_about_text">Alışveriş Listesi %1$s · Inter yazı tipi, SIL OFL</string>
+</resources>

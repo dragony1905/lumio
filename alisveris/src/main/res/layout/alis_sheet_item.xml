@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView style="@style/Alis.FieldLabel"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/alis_field_name" />
+    <EditText
+        android:id="@+id/f_name"
+        style="@style/Alis.Field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:importantForAutofill="no"
+        android:inputType="textCapSentences"
+        android:maxLength="80"
+        android:maxLines="1" />
+
+    <TextView style="@style/Alis.FieldLabel"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/alis_field_qty" />
+    <EditText
+        android:id="@+id/f_qty"
+        style="@style/Alis.Field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/alis_field_qty_hint"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:maxLength="40"
+        android:maxLines="1" />
+
+    <TextView style="@style/Alis.FieldLabel"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/alis_field_category" />
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="-20dp"
+        android:layout_marginEnd="-20dp"
+        android:clipToPadding="false"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:scrollbars="none">
+        <LinearLayout
+            android:id="@+id/f_cats"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+    </HorizontalScrollView>
+
+    <TextView style="@style/Alis.FieldLabel"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/alis_field_note" />
+    <EditText
+        android:id="@+id/f_note"
+        style="@style/Alis.Field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/alis_field_note_hint"
+        android:importantForAutofill="no"
+        android:inputType="textCapSentences|textMultiLine"
+        android:maxLength="120"
+        android:maxLines="3" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/b_delete"
+            style="@style/Alis.PillButton.Danger"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1"
+            android:text="@string/alis_delete"
+            app:icon="@drawable/alis_ic_trash" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/b_save"
+            style="@style/Alis.PillButton"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1.4"
+            android:text="@string/alis_save"
+            app:icon="@drawable/alis_ic_check" />
+    </LinearLayout>
+</LinearLayout>

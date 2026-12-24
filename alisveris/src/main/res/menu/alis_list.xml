@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_share" android:icon="@drawable/alis_ic_share"
+        android:title="@string/alis_share" app:showAsAction="always" />
+    <item android:id="@+id/action_more" android:icon="@drawable/alis_ic_more"
+        android:title="@string/alis_more" app:showAsAction="always" />
+</menu>

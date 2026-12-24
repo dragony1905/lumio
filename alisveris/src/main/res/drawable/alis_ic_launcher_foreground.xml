@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon foreground: white shopping bag with a green check mark.
+     Everything sits inside the central 66dp safe zone (radius 33 around 54,54). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- soft shadow -->
+    <group android:translateY="2">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M44,52V40A10,8 0 0,1 64,40V52"
+            android:strokeColor="#26000000"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#33000000"
+            android:pathData="M38,46H70Q73,46 73.3,49L75.6,73Q76,78 71,78H37Q32,78 32.4,73L34.7,49Q35,46 38,46Z" />
+    </group>
+    <!-- handle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44,52V40A10,8 0 0,1 64,40V52"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <!-- bag body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M38,46H70Q73,46 73.3,49L75.6,73Q76,78 71,78H37Q32,78 32.4,73L34.7,49Q35,46 38,46Z" />
+    <!-- light green rim -->
+    <path
+        android:fillColor="#FFBBF7D0"
+        android:pathData="M38,46H70Q73,46 73.3,49L73.5,51H34.5L34.7,49Q35,46 38,46Z" />
+    <!-- handle rivets -->
+    <path
+        android:fillColor="#FF86EFAC"
+        android:pathData="M44,55m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0M64,55m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+    <!-- check mark -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45.5,65.5L51.5,71.5L63,60"
+        android:strokeColor="#FF16A34A"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- sparkle -->
+    <path
+        android:fillColor="#FFBBF7D0"
+        android:pathData="M74,29l1.3,3.7L79,34l-3.7,1.3L74,39l-1.3,-3.7L69,34l3.7,-1.3z" />
+</vector>
