@@ -1,15 +1,19 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Lumio — Faydalı uygulamalar, tek yerde. İlaç Hatırlatıcı, Deprem Çantam, Fatura Takibi" width="100%">
+  <img src="docs/banner.svg" alt="Lumio — Faydalı uygulamalar, tek yerde. ORBİT, İlaç Hatırlatıcı, Deprem Çantam, Fatura Takibi, Buzzly, Ses Yükseltici" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk">
-    <img src="docs/download.svg" alt="Lumio APK'yı indir — Android 8.0+ · ücretsiz" width="440">
+    <img src="docs/download.svg" alt="Lumio APK'yı indir — önerilen sürüm, Android 8.0+, ücretsiz" width="440">
   </a>
   <br>
-  <a href="https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk"><b>⬇️ Lumio.apk dosyasını indir</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/dragony1905/lumio/releases/latest">Tüm sürümler</a>
+  <a href="https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk"><b>⬇️ Lumio.apk dosyasını indir</b></a> (önerilen)
+  <br><br>
+  <a href="https://github.com/dragony1905/lumio/releases/latest/download/LumioTam.apk">
+    <img src="docs/download-full.svg" alt="LumioTam APK'yı indir — tam sürüm, Buzzly SMS ve mesaj titreşimi dahil" width="330">
+  </a>
+  <br>
+  <sub><a href="https://github.com/dragony1905/lumio/releases/latest/download/LumioTam.apk">LumioTam.apk</a> · Tam sürüm: Buzzly SMS ve WhatsApp / Instagram mesajlarında da titreşir · <a href="https://github.com/dragony1905/lumio/releases/latest">Tüm sürümler</a></sub>
 </p>
 
 <p align="center">
@@ -17,13 +21,13 @@
   <a href="https://github.com/dragony1905/lumio/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/dragony1905/lumio/build.yml?branch=main&style=flat-square&label=derleme" alt="Derleme durumu"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/Kotlin-Material%203-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin · Material 3">
-  <img src="https://img.shields.io/badge/internet%20izni-yok-0D9488?style=flat-square" alt="İnternet izni yok">
+  <img src="https://img.shields.io/badge/mod%C3%BCl-6-DB2777?style=flat-square" alt="6 modül">
 </p>
 
 <p align="center">
-  Üç faydalı uygulama tek bir APK'da: <b>İlaç Hatırlatıcı</b>, <b>Deprem Çantam</b> ve <b>Fatura Takibi</b>.<br>
-  Hepsi aynı Liquid Glass ana ekrandan açılır, aynı temayı paylaşır.<br>
-  <sub>Reklam yok · hesap yok · internet yok · veriler sadece telefonunda</sub>
+  Altı uygulama tek bir APK'da: <b>ORBİT</b>, <b>İlaç Hatırlatıcı</b>, <b>Deprem Çantam</b>, <b>Fatura Takibi</b>, <b>Buzzly</b> ve <b>Ses Yükseltici</b>.<br>
+  Hepsi aynı Liquid Glass ana ekrandan açılır, aynı temayı ve aynı hesabı paylaşır.<br>
+  <sub>Reklam yok · tek hesap: ORBİT girişin · ilaç, çanta ve fatura verileri telefonunda kalır</sub>
 </p>
 
 ---
@@ -31,17 +35,26 @@
 ## ✨ Neler var?
 
 <p align="center">
-  <img src="docs/features.svg" alt="Lumio modülleri: İlaç Hatırlatıcı, Deprem Çantam, Fatura Takibi; ORBİT yakında" width="100%">
+  <img src="docs/features.svg" alt="Lumio modülleri: ORBİT, İlaç Hatırlatıcı, Deprem Çantam, Fatura Takibi, Buzzly, Ses Yükseltici" width="100%">
 </p>
 
-Lumio'yu açınca buzlu cam kartlardan oluşan bir ana ekran karşılar. İstediğin modüle dokun, o uygulama açılır. Yeni modüller zamanla eklenecek.
+Lumio'yu açınca buzlu cam kartlardan oluşan bir ana ekran karşılar. İstediğin modüle dokun, o uygulama açılır.
 
 | Modül | Ne işe yarar |
 |---|---|
+| 🪐 **ORBİT** | Halka bulmaca oyunu: halkaları döndür, aynı renkteki küreleri eşleştir. |
 | 💊 **İlaç Hatırlatıcı** | İlacını saatinde al, aldığını tek dokunuşla işaretle. |
 | 🎒 **Deprem Çantam** | Deprem çantanı hazırla, son kullanma tarihlerini takip et, konumunu yakınlarına gönder. |
 | 🧾 **Fatura Takibi** | Faturalarını ve aboneliklerini tek yerde topla, son ödeme gününden önce hatırlatma al. |
-| 🪐 **ORBİT** | Oyun. **Yakında.** |
+| 📳 **Buzzly** | Seçtiğin kişiler aradığında kişiye özel titreşim; eşli telefonlar için acil durum butonu. |
+| 🔊 **Ses Yükseltici** | Telefonun sesini yükselt, ekolayzerle ayarla. |
+
+### 🪐 ORBİT
+
+- 🔄 Halkaları döndür, aynı renkteki küreleri eşleştir
+- 👤 Giriş yaptıysan **çevrimiçi hesap**, **sıralama tablosu** ve **arkadaşlar**
+- 📴 İnternet yokken de oynanır
+- 🔑 Lumio'ya giriş yaptığın hesap ORBİT hesabının ta kendisi; oyun bu oturumu kendiliğinden kullanır
 
 ### 💊 İlaç Hatırlatıcı
 
@@ -77,11 +90,40 @@ Lumio'yu açınca buzlu cam kartlardan oluşan bir ana ekran karşılar. İstedi
 - 🗓️ Ödeme geçmişi (**Geri al** ile) ve JSON dosyasına yedekleme / geri yükleme
 - 💱 ₺ · $ · € · £
 
+### 📳 Buzzly
+
+- 📳 Seçtiğin kişiler aradığında **o kişiye özel titreşim**: telefona bakmadan kimin aradığını anla
+- 🆘 **Acil durum butonu**: eşleştirdiğin telefonlar için
+- ✉️ **Sadece LumioTam'da**: SMS ve WhatsApp / Instagram mesajlarında da kişiye özel titreşim
+
+### 🔊 Ses Yükseltici
+
+- 🔊 Telefonun sesini daha yüksek çalar
+- 🎚️ **Ekolayzer** ile sesi istediğin gibi ayarla
+- ⚡ Hızlı ayarlar paneline eklenebilen **kutucuk** ile tek dokunuşla aç / kapat
+
 > Yukarıdaki görseller tanıtım çizimidir, uygulamadan alınmış ekran görüntüsü değildir.
+
+## 👤 Tek hesap
+
+Lumio'da her şey için **tek hesap** var: **ORBİT kullanıcı adın ve şifrenle** giriş yaparsın. Bu, ORBİT oyunundaki hesabınla aynıdır; Lumio içindeki ORBİT bu oturumu kendiliğinden kullanır, ayrıca giriş yapman gerekmez.
+
+🔜 **Google ile giriş yakında.**
+
+## 📦 Hangi APK?
+
+Her derlemede iki APK, `son-surum` etiketli sürümde yayınlanır:
+
+| | Dosya | Ne fark var |
+|---|---|---|
+| ⭐ **Önerilen** | [**Lumio.apk**](https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk) | Altı modülün hepsi. Buzzly aramalarda titreşir. |
+| 🧩 **Tam** | [**LumioTam.apk**](https://github.com/dragony1905/lumio/releases/latest/download/LumioTam.apk) | Lumio'daki her şey + Buzzly **SMS** ve **WhatsApp / Instagram** mesajlarında da titreşir. **SMS alma** ve **bildirim erişimi** izni ister; Play Protect uyarı verebilir. |
+
+Emin değilsen **Lumio.apk**'yı seç.
 
 ## 🎨 Ortak tema
 
-Tema ayarı **Ayarlar**'dadır ve tüm modüllerde aynı anda geçerli olur.
+Tema ve dil ayarı **Ayarlar**'dadır ve **altı modülün hepsinde** aynı anda geçerli olur.
 
 | | |
 |---|---|
@@ -93,23 +135,29 @@ Tema ayarı **Ayarlar**'dadır ve tüm modüllerde aynı anda geçerli olur.
 
 ## 🔒 Gizlilik ve izinler
 
-Tüm veriler telefonunda kalır. **İnternet, SMS, rehber ve arama izni yoktur.** Mesajlar her zaman senin onayınla, telefonunun kendi SMS veya paylaşım ekranından gider.
+**İlaç Hatırlatıcı, Deprem Çantam ve Fatura Takibi** verileri telefonunda kalır. İnternet hesap, ORBİT'in çevrimiçi özellikleri ve Buzzly acil durum butonu için kullanılır. Deprem Çantam'daki mesajlar her zaman senin onayınla, telefonunun kendi SMS veya paylaşım ekranından gider.
 
 | İzin | Neden |
 |---|---|
 | Bildirim göstermek | İlaç, son kullanma ve fatura hatırlatmaları için |
 | Tam zamanlı alarm | İlaç hatırlatmasının tam saatinde gelmesi için |
 | Açılışta başlat | Telefon yeniden başlayınca hatırlatmaları tekrar kurmak için |
-| Titreşim | Hatırlatmada titremek için |
+| Titreşim | Hatırlatmalarda ve Buzzly'nin kişiye özel titreşimleri için |
 | Konum | Sadece Deprem Çantam'da **Konumumu gönder**'e bastığında, mesaja konumunu eklemek için |
+| İnternet | Hesap, ORBİT çevrimiçi (sıralama, arkadaşlar) ve Buzzly acil durum butonu için |
+| Telefon durumu + arama kaydı | Buzzly: arayanın kim olduğunu tanımak için |
+| Tam ekran uyarı | Buzzly acil durum uyarısını ekranda göstermek için |
+| Ses ayarlarını değiştirme + ön plan hizmeti | Ses Yükseltici için |
+| SMS alma — **sadece LumioTam** | Buzzly: SMS gelince kişiye özel titremek için |
+| Bildirim erişimi — **sadece LumioTam** | Buzzly: WhatsApp / Instagram mesajlarında titremek için |
 
 ## 📲 Kurulum
 
-1. **[APK'yı indir](https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk)** (ya da [son sürüm sayfasından](https://github.com/dragony1905/lumio/releases/latest) `Lumio.apk` dosyasını seç).
+1. **[Lumio.apk'yı indir](https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk)** (SMS ve mesaj titreşimi istiyorsan **[LumioTam.apk](https://github.com/dragony1905/lumio/releases/latest/download/LumioTam.apk)**).
 2. İnen dosyayı aç. "Bilinmeyen uygulamaları yükle" sorulursa tarayıcına veya dosya yöneticine **izin ver**.
 3. Play Protect uyarı verirse **Daha fazla ayrıntı → Yine de yükle** de. Play Store dışından gelen uygulamalarda bu uyarı normaldir.
 4. Uygulamayı açınca bildirim iznine **İzin ver** de.
-5. Ana ekrandan bir modül seç ve başla.
+5. ORBİT kullanıcı adın ve şifrenle giriş yap, sonra ana ekrandan bir modül seç.
 
 > 💡 Xiaomi, Huawei, Oppo gibi telefonlarda hatırlatmalar gecikirse: Ayarlar → Uygulamalar → Lumio → Pil → **Kısıtlama yok**.
 
@@ -117,15 +165,18 @@ Tüm veriler telefonunda kalır. **İnternet, SMS, rehber ve arama izni yoktur.*
 
 ## 🛠️ Nasıl derleniyor
 
-`main` dalına her gönderimde **GitHub Actions** ([`.github/workflows/build.yml`](.github/workflows/build.yml)) APK'yı derler ve [Releases](https://github.com/dragony1905/lumio/releases/latest) bölümüne `son-surum` etiketiyle `Lumio.apk` olarak koyar. Yukarıdaki indirme butonu her zaman en son sürümü indirir.
+`main` dalına her gönderimde **GitHub Actions** ([`.github/workflows/build.yml`](.github/workflows/build.yml)) iki sürümü derler: `standart` → **Lumio.apk**, `tam` → **LumioTam.apk**. İkisi de [Releases](https://github.com/dragony1905/lumio/releases/latest) bölümüne `son-surum` etiketiyle konur. Yukarıdaki indirme butonları her zaman en son sürümü indirir.
 
 ```
 lumio/
-├── app/      Uygulama ve ana ekran (modül seçici)
-├── core/     Ortak tema ve ayarlar, Inter yazı tipi
+├── app/      Uygulama, ana ekran (modül seçici), standart ve tam sürümler
+├── core/     Ortak tema, dil, ayarlar ve hesap, Inter yazı tipi
 ├── ilac/     İlaç Hatırlatıcı modülü
 ├── deprem/   Deprem Çantam modülü
-└── fatura/   Fatura Takibi modülü
+├── fatura/   Fatura Takibi modülü
+├── buzzly/   Buzzly modülü
+├── booster/  Ses Yükseltici modülü
+└── orbit/    ORBİT oyunu
 ```
 
 Paket adı: `com.dragony.lumio` · En düşük sürüm: Android 8.0 (API 26)
@@ -133,7 +184,8 @@ Paket adı: `com.dragony.lumio` · En düşük sürüm: Android 8.0 (API 26)
 Kendin derlemek için JDK 17 ve Android SDK kurulu olsun:
 
 ```bash
-gradle assembleDebug
+gradle assembleStandartDebug   # Lumio.apk
+gradle assembleTamDebug        # LumioTam.apk
 ```
 
 ---
@@ -143,9 +195,16 @@ gradle assembleDebug
 
 <br>
 
-**Lumio** bundles three useful apps in one APK: **Medicine Reminder**, **Emergency Kit** and **Bill Tracker**. Each one opens from a Liquid Glass home screen, and they all share one theme. More modules will be added later; a game called **ORBİT** is coming soon.
+**Lumio** bundles six apps in one APK: **ORBİT**, **Medicine Reminder**, **Emergency Kit**, **Bill Tracker**, **Buzzly** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
 
-**[⬇️ Download the APK](https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk)** · [All releases](https://github.com/dragony1905/lumio/releases/latest) · Android 8.0+ · free · no ads · no account
+**[⬇️ Download Lumio.apk](https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk)** (recommended) · [LumioTam.apk](https://github.com/dragony1905/lumio/releases/latest/download/LumioTam.apk) (Full) · [All releases](https://github.com/dragony1905/lumio/releases/latest) · Android 8.0+ · free · no ads
+
+**🪐 ORBİT**
+
+- Ring puzzle game: rotate the rings and match spheres of the same color
+- When signed in: online account, leaderboard and friends
+- Plays offline too
+- Your Lumio account is your ORBİT account; the game picks up the session by itself
 
 **💊 Medicine Reminder**
 
@@ -175,22 +234,55 @@ This module helps you prepare; it does not replace official guidance (AFAD in Tu
 - Summary screen, stats (last 6 months chart, category donut), payment history with undo
 - JSON backup / restore, ₺ $ € £
 
+**📳 Buzzly**
+
+- A custom vibration per contact for incoming calls, so you know who is calling without looking
+- An emergency button for paired phones
+- **LumioTam only:** custom vibration for SMS and WhatsApp / Instagram messages too
+
+**🔊 Sound Booster**
+
+- Boosts your phone's audio loudness
+- Equalizer
+- Quick settings tile to turn it on or off
+
+**👤 One account:** sign in with your **ORBİT username and password**. It is the same account as the ORBİT game, and the game inside Lumio picks up the session automatically. Google sign-in is coming soon.
+
+**📦 Which APK?** Both are published on every build under the release tag `son-surum`.
+
+- **Lumio.apk** (recommended): all six modules; Buzzly vibrates for calls.
+- **LumioTam.apk** (Full): everything in Lumio, plus Buzzly vibration for SMS and WhatsApp / Instagram messages. Needs SMS and notification access permissions, and Play Protect may warn you.
+
 **🎨 Shared theme** (in Settings, applies to every module): System / Light / Dark / Pure black (AMOLED) / Pure white, and 5 accent colors: ocean, teal, lavender, rose, sunset. Inter font, iOS-style controls, Turkish and English.
 
-**🔒 Privacy:** your data stays on your phone. Permissions: notifications, exact alarms (medicine reminder times), start at boot (to re-arm reminders), vibrate, and location (read only when you tap **Send my location** in Emergency Kit). No internet, SMS, contacts or call permission.
+**🔒 Privacy and permissions:** data of the Medicine Reminder, Emergency Kit and Bill Tracker modules stays on your phone. Internet is used for your account, ORBİT online features and the Buzzly emergency button.
+
+| Permission | Why |
+|---|---|
+| Notifications | Medicine, expiry and bill reminders |
+| Exact alarms | Medicine reminders at the exact time |
+| Start at boot | Re-arm reminders after a restart |
+| Vibrate | Reminders and Buzzly's custom vibrations |
+| Location | Only when you tap **Send my location** in Emergency Kit |
+| Internet | Account, ORBİT online (leaderboard, friends), Buzzly emergency |
+| Phone state + call log | Buzzly: recognize who is calling |
+| Full-screen alert | Buzzly emergency alert |
+| Modify audio settings + foreground service | Sound Booster |
+| Receive SMS — **LumioTam only** | Buzzly: vibrate for SMS |
+| Notification access — **LumioTam only** | Buzzly: vibrate for WhatsApp / Instagram messages |
 
 **📲 Install**
 
-1. Download `Lumio.apk` and open it.
+1. Download `Lumio.apk` (or `LumioTam.apk` for SMS and messaging vibration) and open it.
 2. Allow "install unknown apps" for your browser or file manager if asked.
 3. If Play Protect warns you, choose **More details → Install anyway**. This warning is normal for apps from outside the Play Store.
-4. Allow notifications, then pick a module on the home screen.
+4. Allow notifications, sign in with your ORBİT account, then pick a module on the home screen.
 
 On Xiaomi, Huawei or Oppo phones, set the app's battery option to **No restrictions** if reminders are late.
 
 This is the **first version** and it has not been tested on a real phone yet. The images above are illustrations, not screenshots.
 
-**🛠️ Build:** GitHub Actions builds every push to `main` and publishes `Lumio.apk` as the latest release (tag `son-surum`). Package `com.dragony.lumio`, minSdk 26. To build yourself: JDK 17 + Android SDK, then `gradle assembleDebug`.
+**🛠️ Build:** modules `app`, `core`, `ilac`, `deprem`, `fatura`, `buzzly`, `booster`, `orbit`. GitHub Actions builds every push to `main` in two flavors, `standart` (`Lumio.apk`) and `tam` (`LumioTam.apk`), and publishes both as the latest release (tag `son-surum`). Package `com.dragony.lumio`, minSdk 26. To build yourself: JDK 17 + Android SDK, then `gradle assembleStandartDebug` or `gradle assembleTamDebug`.
 
 </details>
 
