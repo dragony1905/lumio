@@ -174,19 +174,19 @@
     <string name="deprem_set_about">About</string>
     <string name="deprem_set_app_permissions">App permissions</string>
     <string name="deprem_about_text">Quake Kit %1$s · No ads, no account, no internet permission. Your data stays on this phone.</string>
-    <string-array name="guide_numbers">
+    <string-array name="deprem_guide_numbers">
         <item>112: single emergency number for ambulance, fire, police and AFAD in Türkiye and the EU</item>
         <item>If lines are busy, a short SMS gets through more easily</item>
         <item>Use the SOS tab to prepare your location in one tap</item>
     </string-array>
-    <string-array name="guide_before">
+    <string-array name="deprem_guide_before">
         <item>Fix cupboards, shelves and heavy objects to the wall</item>
         <item>Pick safe spots at home (under a sturdy table, by an inner wall)</item>
         <item>Agree on a family meeting point and an out-of-town contact</item>
         <item>Keep your kit near the door and check it twice a year</item>
         <item>Learn where the power, water and gas shut-offs are</item>
     </string-array>
-    <string-array name="guide_during">
+    <string-array name="deprem_guide_during">
         <item>DROP: When shaking starts, get down on your hands and knees</item>
         <item>COVER: Protect your head and neck, get under a sturdy table</item>
         <item>HOLD ON: Hold the table leg until the shaking stops</item>
@@ -194,20 +194,20 @@
         <item>Outside, move away from buildings, poles and trees</item>
         <item>In a car, stop somewhere safe, away from bridges and tunnels</item>
     </string-array>
-    <string-array name="guide_after">
+    <string-array name="deprem_guide_after">
         <item>Check yourself first, then the people around you</item>
         <item>If you smell gas, don\'t use lighters or switches, close the valve</item>
         <item>Don\'t enter damaged buildings, expect aftershocks</item>
         <item>If trapped, stay still, cover your mouth, blow a whistle or tap a pipe</item>
         <item>Follow official updates on the radio, ignore rumours</item>
     </string-array>
-    <string-array name="guide_kit">
+    <string-array name="deprem_guide_kit">
         <item>Pack water and food for at least 3 days</item>
         <item>Enter dates for water and cans so I can remind you</item>
         <item>Add what babies, elderly people or pets need</item>
         <item>Keep the kit somewhere everyone knows and can reach</item>
     </string-array>
-    <string-array name="guide_phone">
+    <string-array name="deprem_guide_phone">
         <item>Text instead of calling so lines stay free</item>
         <item>Lower brightness and close apps you don\'t need</item>
         <item>Use \"I\'m safe\" to tell your people in one go</item>

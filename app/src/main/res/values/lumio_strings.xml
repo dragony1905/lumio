@@ -44,4 +44,8 @@
     <string name="lumio_about_source">Source code</string>
     <string name="lumio_about_link" translatable="false">github.com/dragony1905/lumio</string>
     <string name="lumio_selected">%1$s, selected</string>
+    <string name="lumio_mod_buzzly_title">Buzzly</string>
+    <string name="lumio_mod_buzzly_subtitle">Vibration for the people who matter</string>
+    <string name="lumio_mod_booster_title">Sound Booster</string>
+    <string name="lumio_mod_booster_subtitle">Make any audio much louder</string>
 </resources>

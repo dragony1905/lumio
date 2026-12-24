@@ -24,22 +24,23 @@ jobs:
           gradle-version: '8.9'
 
       - name: APK derle
-        run: gradle assembleDebug --no-daemon --stacktrace
+        run: gradle assembleStandartDebug assembleTamDebug --no-daemon --continue
 
       - name: APK'yı Actions çıktısı olarak sakla
         uses: actions/upload-artifact@v4
         with:
           name: Lumio-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/*/debug/*.apk
 
       - name: APK'yı Releases bölümüne yayınla
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cp app/build/outputs/apk/debug/app-debug.apk Lumio.apk
+          cp app/build/outputs/apk/standart/debug/app-standart-debug.apk Lumio.apk
+          cp app/build/outputs/apk/tam/debug/app-tam-debug.apk LumioTam.apk
           gh release delete son-surum --cleanup-tag --yes || true
-          gh release create son-surum Lumio.apk \
+          gh release create son-surum Lumio.apk LumioTam.apk \
             --target "$GITHUB_SHA" \
             --title "Lumio (son sürüm / latest)" \
-            --notes "Telefona indirip kurun / Download and install on your phone. Commit: ${GITHUB_SHA::7}" \
+            --notes "Lumio.apk: önerilen / recommended. LumioTam.apk: Buzzly SMS ve WhatsApp/Instagram titreşimi dahil, Play Protect uyarı verebilir / includes Buzzly SMS + messaging vibration, Play Protect may warn. Commit: ${GITHUB_SHA::7}" \
             --latest

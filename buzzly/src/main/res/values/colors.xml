@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="buzzly_bg">#0F1226</color>
+    <color name="buzzly_card">#1A1F3D</color>
+    <color name="buzzly_accent">#7C5CFF</color>
+    <color name="buzzly_text">#F2F4FF</color>
+    <color name="buzzly_muted">#9AA3C7</color>
+</resources>

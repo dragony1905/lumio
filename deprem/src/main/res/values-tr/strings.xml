@@ -173,19 +173,19 @@
     <string name="deprem_set_about">Hakkında</string>
     <string name="deprem_set_app_permissions">Uygulama izinleri</string>
     <string name="deprem_about_text">Deprem Çantam %1$s · Reklam yok, hesap yok, internet izni yok. Verilerin sadece bu telefonda durur.</string>
-    <string-array name="guide_numbers">
+    <string-array name="deprem_guide_numbers">
         <item>112: Ambulans, itfaiye, polis, jandarma ve AFAD için tek acil numara</item>
         <item>Hat yoğunsa kısa SMS daha kolay ulaşır</item>
         <item>Bu uygulamadaki Acil sekmesinden konumunu tek tuşla hazırlayabilirsin</item>
     </string-array>
-    <string-array name="guide_before">
+    <string-array name="deprem_guide_before">
         <item>Dolapları, rafları ve ağır eşyaları duvara sabitle</item>
         <item>Evde güvenli noktaları (sağlam masa altı, iç duvar dibi) belirle</item>
         <item>Ailece buluşma yeri ve şehir dışından bir iletişim kişisi kararlaştırın</item>
         <item>Deprem çantanı kapının yakınında tut, yılda iki kez kontrol et</item>
         <item>Elektrik, su ve doğalgaz vanalarının yerini öğren</item>
     </string-array>
-    <string-array name="guide_during">
+    <string-array name="deprem_guide_during">
         <item>ÇÖK: Sarsıntı başlayınca olduğun yerde dizlerinin üzerine çök</item>
         <item>KAPAN: Başını ve enseni kollarınla koru, sağlam bir masanın altına gir</item>
         <item>TUTUN: Sarsıntı bitene kadar masanın ayağına tutun</item>
@@ -193,20 +193,20 @@
         <item>Dışarıdaysan binalardan, direklerden ve ağaçlardan uzaklaş</item>
         <item>Araçtaysan güvenli bir yerde dur, köprü ve tünelden uzak dur</item>
     </string-array>
-    <string-array name="guide_after">
+    <string-array name="deprem_guide_after">
         <item>Önce kendini, sonra çevreni kontrol et</item>
         <item>Gaz kokusu varsa çakmak ve elektrik düğmesi kullanma, vanayı kapat</item>
         <item>Hasarlı binaya girme, artçı sarsıntılara hazırlıklı ol</item>
         <item>Enkaz altındaysan hareketsiz kal, ağzını kapat, düdük çal ya da boruya vur</item>
         <item>Resmi açıklamaları radyodan takip et, söylentilere itibar etme</item>
     </string-array>
-    <string-array name="guide_kit">
+    <string-array name="deprem_guide_kit">
         <item>Su ve yiyecek en az 3 gün yetecek kadar olsun</item>
         <item>Su ve konservelerin tarihini uygulamaya gir, dolmadan uyarayım</item>
         <item>Bebek, yaşlı ya da evcil hayvan için ihtiyaçları ekle</item>
         <item>Çantayı herkesin bildiği, kolay ulaşılan bir yerde tut</item>
     </string-array>
-    <string-array name="guide_phone">
+    <string-array name="deprem_guide_phone">
         <item>Hatları meşgul etmemek için arama yerine kısa mesaj kullan</item>
         <item>Ekran parlaklığını düşür, gereksiz uygulamaları kapat</item>
         <item>\"Ben iyiyim\" butonuyla yakınlarına tek seferde haber ver</item>

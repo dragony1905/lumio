@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.library'
+}
+
+// Acil durum sunucusu adresi (Buzzly ile aynı): gradle -PserverUrl=... ile verilir, boşsa acil durum eşleşmesi kapalı
+def serverUrl = (project.findProperty('serverUrl') ?: '').toString().trim()
+
+android {
+    namespace 'com.cagri.titresim'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 26
+        buildConfigField "String", "SERVER_URL", "\"${serverUrl}\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    // standart: aramalar + acil durum (SMS ve bildirim erişimi yok)
+    // tam: + SMS, WhatsApp, Instagram titreşimi (Play Protect uyarı verebilir)
+    flavorDimensions = ['surum']
+    productFlavors {
+        standart {
+            dimension 'surum'
+            buildConfigField "boolean", "FULL", "false"
+        }
+        tam {
+            dimension 'surum'
+            buildConfigField "boolean", "FULL", "true"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation project(':core')
+    implementation platform('com.google.firebase:firebase-bom:33.7.0')
+    implementation 'com.google.firebase:firebase-messaging'
+}

@@ -1,0 +1,9 @@
+<resources>
+    <color name="booster_bg">#0E1016</color>
+    <style name="Booster.Theme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/booster_bg</item>
+        <item name="android:colorAccent">#4FE3C1</item>
+        <item name="android:statusBarColor">@color/booster_bg</item>
+        <item name="android:navigationBarColor">@color/booster_bg</item>
+    </style>
+</resources>

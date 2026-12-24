@@ -39,6 +39,19 @@ android {
         jvmTarget = '17'
     }
 
+    // Lumio: Buzzly'nin SMS ve bildirim erişimi yok (Play Protect'e takılmaz)
+    // Lumio Tam: + SMS, WhatsApp, Instagram titreşimi
+    flavorDimensions = ['surum']
+    productFlavors {
+        standart {
+            dimension 'surum'
+        }
+        tam {
+            dimension 'surum'
+            versionNameSuffix "-tam"
+        }
+    }
+
     androidResources {
         generateLocaleConfig false
     }
@@ -49,4 +62,6 @@ dependencies {
     implementation project(':ilac')
     implementation project(':deprem')
     implementation project(':fatura')
+    implementation project(':buzzly')
+    implementation project(':booster')
 }

@@ -8,6 +8,8 @@ import androidx.annotation.StringRes
 import com.dragony.depremcantasi.ui.MainActivity as DepremMainActivity
 import com.dragony.faturatakibi.ui.MainActivity as FaturaMainActivity
 import com.dragony.ilachatirlatici.ui.MainActivity as IlacMainActivity
+import com.cagri.titresim.MainActivity as BuzzlyMainActivity
+import com.dragony.sesyukseltici.MainActivity as BoosterMainActivity
 
 /** One mini app shown as a card on the home screen. */
 data class LumioModule(
@@ -50,6 +52,24 @@ object Modules {
             gradientStart = 0xFF6366F1.toInt(),
             gradientEnd = 0xFFA855F7.toInt(),
             open = { ctx -> Intent(ctx, FaturaMainActivity::class.java) },
+        ),
+        LumioModule(
+            id = "buzzly",
+            title = R.string.lumio_mod_buzzly_title,
+            subtitle = R.string.lumio_mod_buzzly_subtitle,
+            icon = R.drawable.lumio_ic_vibrate,
+            gradientStart = 0xFFF59E0B.toInt(),
+            gradientEnd = 0xFFEC4899.toInt(),
+            open = { ctx -> Intent(ctx, BuzzlyMainActivity::class.java) },
+        ),
+        LumioModule(
+            id = "booster",
+            title = R.string.lumio_mod_booster_title,
+            subtitle = R.string.lumio_mod_booster_subtitle,
+            icon = R.drawable.lumio_ic_volume,
+            gradientStart = 0xFF06B6D4.toInt(),
+            gradientEnd = 0xFF3B82F6.toInt(),
+            open = { ctx -> Intent(ctx, BoosterMainActivity::class.java) },
         ),
 
         // ---- Add more modules here ----

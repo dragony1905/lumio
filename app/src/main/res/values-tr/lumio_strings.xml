@@ -39,4 +39,8 @@
     <string name="lumio_about_version">Sürüm</string>
     <string name="lumio_about_source">Kaynak kod</string>
     <string name="lumio_selected">%1$s, seçili</string>
+    <string name="lumio_mod_buzzly_title">Buzzly</string>
+    <string name="lumio_mod_buzzly_subtitle">Önemli kişilere özel titreşim</string>
+    <string name="lumio_mod_booster_title">Ses Yükseltici</string>
+    <string name="lumio_mod_booster_subtitle">Her sesi çok daha yükselt</string>
 </resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Buzzly.Theme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/buzzly_bg</item>
+        <item name="android:colorAccent">@color/buzzly_accent</item>
+        <item name="android:colorPrimary">@color/buzzly_bg</item>
+        <item name="android:statusBarColor">@color/buzzly_bg</item>
+        <item name="android:navigationBarColor">@color/buzzly_bg</item>
+        <item name="android:textColorPrimary">@color/buzzly_text</item>
+        <item name="android:textColorSecondary">@color/buzzly_muted</item>
+        <item name="android:alertDialogTheme">@style/Buzzly.Dialog</item>
+    </style>
+
+    <style name="Buzzly.Dialog" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/buzzly_accent</item>
+        <item name="android:colorBackground">@color/buzzly_card</item>
+        <item name="android:textColorPrimary">@color/buzzly_text</item>
+        <item name="android:textColorSecondary">@color/buzzly_muted</item>
+    </style>
+</resources>
