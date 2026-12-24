@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Alışveriş Listesi: hiçbir izin gerekmez. Veriler telefonda kalır; paylaşım Android'in paylaş menüsüyle yapılır. -->
+    <application>
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Liste"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>

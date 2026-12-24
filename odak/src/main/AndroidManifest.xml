@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Odak (Focus): only the notification permission, asked at runtime on Android 13+.
+         No exact-alarm, boot, network or foreground-service permission. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application>
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.Odak"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Phase end alarm and the notification buttons (pause, resume, skip, reset, start) -->
+        <receiver
+            android:name=".timer.OdakReceiver"
+            android:exported="false" />
+    </application>
+</manifest>

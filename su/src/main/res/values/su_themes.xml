@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ===================== Water tracker theme =====================
+         Light/dark comes from values / values-night colors. At runtime SuTheme.apply() adds one
+         accent overlay (ThemeOverlay.Su.Ocean ...) and, for the plain modes, ThemeOverlay.Su.Black / .White. -->
+    <style name="Theme.Su" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/su_acc_ocean</item>
+        <item name="colorOnPrimary">@color/su_white</item>
+        <item name="colorSecondary">@color/su_acc_ocean_2</item>
+        <item name="colorOnSecondary">@color/su_white</item>
+        <item name="android:colorBackground">@color/su_surface</item>
+        <item name="colorSurface">@color/su_surface</item>
+        <item name="colorOnSurface">@color/su_on_surface</item>
+        <item name="colorOnBackground">@color/su_on_surface</item>
+        <item name="android:textColorPrimary">@color/su_text_primary</item>
+        <item name="android:textColorSecondary">@color/su_text_muted</item>
+
+        <item name="su_glassFill">@color/su_glass_fill</item>
+        <item name="su_glassStroke">@color/su_glass_stroke</item>
+        <item name="su_glassSheen">@color/su_glass_sheen</item>
+        <item name="su_glassPressed">@color/su_glass_pressed</item>
+        <item name="su_trackFill">@color/su_track_fill</item>
+        <item name="su_thumbFill">@color/su_thumb_fill</item>
+        <item name="su_textPrimary">@color/su_text_primary</item>
+        <item name="su_textMuted">@color/su_text_muted</item>
+        <item name="su_accent">@color/su_acc_ocean</item>
+        <item name="su_accent2">@color/su_acc_ocean_2</item>
+        <item name="su_blob1">@color/su_acc_ocean_blob_1</item>
+        <item name="su_blob2">@color/su_acc_ocean_blob_2</item>
+        <item name="su_blob3">@color/su_acc_ocean_blob_3</item>
+        <item name="su_blob4">@color/su_acc_ocean_blob_4</item>
+        <item name="su_showBlobs">true</item>
+
+        <!-- Inter everywhere -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="textAppearanceDisplayLarge">@style/Su.TextAppearance.DisplayLarge</item>
+        <item name="textAppearanceDisplayMedium">@style/Su.TextAppearance.DisplayMedium</item>
+        <item name="textAppearanceDisplaySmall">@style/Su.TextAppearance.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/Su.TextAppearance.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/Su.TextAppearance.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/Su.TextAppearance.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/Su.TextAppearance.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/Su.TextAppearance.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/Su.TextAppearance.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/Su.TextAppearance.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/Su.TextAppearance.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/Su.TextAppearance.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/Su.TextAppearance.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/Su.TextAppearance.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/Su.TextAppearance.LabelSmall</item>
+
+        <!-- Edge-to-edge: soft gradient window, transparent system bars -->
+        <item name="android:windowBackground">@drawable/su_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/su_light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/su_light_bars</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+    </style>
+
+    <!-- Inter text appearances for Material components -->
+    <style name="Su.TextAppearance.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+    <style name="Su.TextAppearance.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+
+    <!-- ===================== Accent overlays ===================== -->
+    <style name="ThemeOverlay.Su.Ocean" parent="">
+        <item name="colorPrimary">@color/su_acc_ocean</item>
+        <item name="colorOnPrimary">@color/su_white</item>
+        <item name="colorSecondary">@color/su_acc_ocean_2</item>
+        <item name="su_accent">@color/su_acc_ocean</item>
+        <item name="su_accent2">@color/su_acc_ocean_2</item>
+        <item name="su_blob1">@color/su_acc_ocean_blob_1</item>
+        <item name="su_blob2">@color/su_acc_ocean_blob_2</item>
+        <item name="su_blob3">@color/su_acc_ocean_blob_3</item>
+        <item name="su_blob4">@color/su_acc_ocean_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Su.Teal" parent="">
+        <item name="colorPrimary">@color/su_acc_teal</item>
+        <item name="colorOnPrimary">@color/su_white</item>
+        <item name="colorSecondary">@color/su_acc_teal_2</item>
+        <item name="su_accent">@color/su_acc_teal</item>
+        <item name="su_accent2">@color/su_acc_teal_2</item>
+        <item name="su_blob1">@color/su_acc_teal_blob_1</item>
+        <item name="su_blob2">@color/su_acc_teal_blob_2</item>
+        <item name="su_blob3">@color/su_acc_teal_blob_3</item>
+        <item name="su_blob4">@color/su_acc_teal_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Su.Lavender" parent="">
+        <item name="colorPrimary">@color/su_acc_lavender</item>
+        <item name="colorOnPrimary">@color/su_white</item>
+        <item name="colorSecondary">@color/su_acc_lavender_2</item>
+        <item name="su_accent">@color/su_acc_lavender</item>
+        <item name="su_accent2">@color/su_acc_lavender_2</item>
+        <item name="su_blob1">@color/su_acc_lavender_blob_1</item>
+        <item name="su_blob2">@color/su_acc_lavender_blob_2</item>
+        <item name="su_blob3">@color/su_acc_lavender_blob_3</item>
+        <item name="su_blob4">@color/su_acc_lavender_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Su.Rose" parent="">
+        <item name="colorPrimary">@color/su_acc_rose</item>
+        <item name="colorOnPrimary">@color/su_white</item>
+        <item name="colorSecondary">@color/su_acc_rose_2</item>
+        <item name="su_accent">@color/su_acc_rose</item>
+        <item name="su_accent2">@color/su_acc_rose_2</item>
+        <item name="su_blob1">@color/su_acc_rose_blob_1</item>
+        <item name="su_blob2">@color/su_acc_rose_blob_2</item>
+        <item name="su_blob3">@color/su_acc_rose_blob_3</item>
+        <item name="su_blob4">@color/su_acc_rose_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Su.Sunset" parent="">
+        <item name="colorPrimary">@color/su_acc_sunset</item>
+        <item name="colorOnPrimary">@color/su_white</item>
+        <item name="colorSecondary">@color/su_acc_sunset_2</item>
+        <item name="su_accent">@color/su_acc_sunset</item>
+        <item name="su_accent2">@color/su_acc_sunset_2</item>
+        <item name="su_blob1">@color/su_acc_sunset_blob_1</item>
+        <item name="su_blob2">@color/su_acc_sunset_blob_2</item>
+        <item name="su_blob3">@color/su_acc_sunset_blob_3</item>
+        <item name="su_blob4">@color/su_acc_sunset_blob_4</item>
+    </style>
+
+    <!-- Pure black: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Su.Black" parent="">
+        <item name="android:windowBackground">@color/su_plain_black_window</item>
+        <item name="android:colorBackground">@color/su_plain_black_window</item>
+        <item name="colorSurface">@color/su_plain_black_window</item>
+        <item name="colorOnSurface">@color/su_plain_black_text</item>
+        <item name="colorOnBackground">@color/su_plain_black_text</item>
+        <item name="android:textColorPrimary">@color/su_plain_black_text</item>
+        <item name="android:textColorSecondary">@color/su_plain_black_muted</item>
+        <item name="su_glassFill">@color/su_plain_black_card</item>
+        <item name="su_glassStroke">@color/su_plain_black_stroke</item>
+        <item name="su_glassSheen">@color/su_transparent</item>
+        <item name="su_glassPressed">@color/su_plain_black_pressed</item>
+        <item name="su_trackFill">@color/su_plain_black_track</item>
+        <item name="su_thumbFill">@color/su_plain_black_thumb</item>
+        <item name="su_textPrimary">@color/su_plain_black_text</item>
+        <item name="su_textMuted">@color/su_plain_black_muted</item>
+        <item name="su_blob1">@color/su_transparent</item>
+        <item name="su_blob2">@color/su_transparent</item>
+        <item name="su_blob3">@color/su_transparent</item>
+        <item name="su_blob4">@color/su_transparent</item>
+        <item name="su_showBlobs">false</item>
+    </style>
+
+    <!-- Pure white: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Su.White" parent="">
+        <item name="android:windowBackground">@color/su_plain_white_window</item>
+        <item name="android:colorBackground">@color/su_plain_white_window</item>
+        <item name="colorSurface">@color/su_plain_white_window</item>
+        <item name="colorOnSurface">@color/su_plain_white_text</item>
+        <item name="colorOnBackground">@color/su_plain_white_text</item>
+        <item name="android:textColorPrimary">@color/su_plain_white_text</item>
+        <item name="android:textColorSecondary">@color/su_plain_white_muted</item>
+        <item name="su_glassFill">@color/su_plain_white_card</item>
+        <item name="su_glassStroke">@color/su_plain_white_stroke</item>
+        <item name="su_glassSheen">@color/su_transparent</item>
+        <item name="su_glassPressed">@color/su_plain_white_pressed</item>
+        <item name="su_trackFill">@color/su_plain_white_track</item>
+        <item name="su_thumbFill">@color/su_plain_white_thumb</item>
+        <item name="su_textPrimary">@color/su_plain_white_text</item>
+        <item name="su_textMuted">@color/su_plain_white_muted</item>
+        <item name="su_blob1">@color/su_transparent</item>
+        <item name="su_blob2">@color/su_transparent</item>
+        <item name="su_blob3">@color/su_transparent</item>
+        <item name="su_blob4">@color/su_transparent</item>
+        <item name="su_showBlobs">false</item>
+    </style>
+
+    <!-- Floating glass dialog: the window itself is transparent, the content draws its own glass card. -->
+    <style name="Su.Dialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.35</item>
+        <item name="android:windowAnimationStyle">@style/Su.DialogAnimation</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+
+    <style name="Su.DialogAnimation" parent="">
+        <item name="android:windowEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+
+    <!-- Text styles used by the layouts -->
+    <style name="Su.Text" parent="">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textColor">?attr/su_textPrimary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="Su.Text.LargeTitle">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="Su.Text.Title">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="Su.Text.Body">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Su.Text.Caption">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/su_textMuted</item>
+    </style>
+    <style name="Su.Text.Section">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/su_textMuted</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+    <style name="Su.Text.Value">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+</resources>
