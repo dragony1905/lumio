@@ -104,4 +104,6 @@
     <string name="lumio_search_empty_text">Try another word</string>
     <string name="lumio_empty_title">New apps coming soon</string>
     <string name="lumio_empty_text">New apps for this section are on the way</string>
+    <string name="lumio_mod_su_title">Water Tracker</string>
+    <string name="lumio_mod_su_subtitle">Drink enough water every day</string>
 </resources>

@@ -16,6 +16,7 @@ deprem:$P/com.dragony.depremcantasi.ui.MainActivity
 fatura:$P/com.dragony.faturatakibi.ui.MainActivity
 buzzly:$P/com.cagri.titresim.MainActivity
 booster:$P/com.dragony.sesyukseltici.MainActivity
+su:$P/com.dragony.sutakibi.ui.MainActivity
 "
 for t in 0 1 2 3 4; do
   adb shell am start -W -n $P/.ui.HomeActivity --ei lumio_tab $t >/dev/null 2>&1

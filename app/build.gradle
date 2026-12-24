@@ -65,6 +65,7 @@ dependencies {
     implementation project(':buzzly')
     implementation project(':booster')
     implementation project(':orbit')
+    implementation project(':sutakibi')
 
     // Sign in with Google (Credential Manager) for the shared ORBİT account
     implementation 'androidx.credentials:credentials:1.3.0'

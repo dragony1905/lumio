@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soft shadow -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M54,32C54,32 38,49 38,61A16,16 0 0,0 70,61C70,49 54,32 54,32Z" />
+    <!-- Glass drop -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,30C54,30 38,47 38,59A16,16 0 0,0 70,59C70,47 54,30 54,30Z" />
+    <!-- Water inside -->
+    <path
+        android:fillColor="#FF7DD3FC"
+        android:pathData="M40.5,60C44,57.5 47.5,57.5 51,60C54.5,62.5 58,62.5 61.5,60C64,58.2 66.2,57.8 67.8,58.6A13.8,13.8 0 0,1 40.2,61Z" />
+    <!-- Highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46,55C46,51.5 48,48 50.5,45"
+        android:strokeWidth="2.6"
+        android:strokeColor="#B3FFFFFF"
+        android:strokeLineCap="round" />
+</vector>

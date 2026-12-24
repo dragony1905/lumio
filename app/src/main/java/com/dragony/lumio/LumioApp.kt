@@ -27,6 +27,7 @@ class LumioApp : Application() {
         initSafely("ilac") { IlacModule.init(this) }
         initSafely("deprem") { DepremModule.init(this) }
         initSafely("fatura") { FaturaModule.init(this) }
+        initSafely("su") { com.dragony.sutakibi.SuModule.init(this) }
         // Keep the shared ORBİT account session fresh; runs in the background, errors ignored
         initSafely("account") { LumioAccount.refreshIfNeeded(this) }
     }

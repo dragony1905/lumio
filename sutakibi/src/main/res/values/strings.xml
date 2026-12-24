@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="su_title">Water</string>
+    <string name="su_subtitle_today">Today</string>
+    <string name="su_back">Back</string>
+    <string name="su_settings">Settings</string>
+    <string name="su_selected">%1$s, selected</string>
+
+    <!-- Main screen -->
+    <string name="su_of_goal">of %1$s</string>
+    <string name="su_remaining">%1$s to go</string>
+    <string name="su_goal_reached">Goal reached, nice work!</string>
+    <string name="su_undo">Undo</string>
+    <string name="su_undone">Removed %1$s</string>
+    <string name="su_nothing_to_undo">Nothing to undo today</string>
+    <string name="su_quick_add">Quick add</string>
+    <string name="su_custom">Custom</string>
+    <string name="su_add_custom">Add a custom amount</string>
+    <string name="su_history">Last 7 days</string>
+    <string name="su_history_desc">Water per day for the last 7 days</string>
+    <string name="su_today_list">Today\'s glasses</string>
+    <string name="su_empty">Nothing yet today. Tap a glass above to log your first drink.</string>
+    <string name="su_swipe_hint">Swipe a row or tap × to remove it</string>
+    <string name="su_delete">Remove</string>
+    <string name="su_delete_entry">Remove %1$s at %2$s</string>
+    <string name="su_added">Added %1$s</string>
+    <string name="su_add_amount">Add %1$s</string>
+    <string name="su_best">Best: %1$d</string>
+    <plurals name="su_streak">
+        <item quantity="one">%1$d day streak</item>
+        <item quantity="other">%1$d day streak</item>
+    </plurals>
+
+    <!-- Amount dialog -->
+    <string name="su_dialog_add_title">Add water</string>
+    <string name="su_dialog_glass_title">Glass size</string>
+    <string name="su_amount_hint">Amount</string>
+    <string name="su_add">Add</string>
+    <string name="su_save">Save</string>
+    <string name="su_cancel">Cancel</string>
+    <string name="su_invalid_amount">Enter an amount between %1$s and %2$s</string>
+
+    <!-- Settings -->
+    <string name="su_settings_title">Water settings</string>
+    <string name="su_section_goal">Daily goal</string>
+    <string name="su_goal">Goal</string>
+    <string name="su_weight">Body weight</string>
+    <string name="su_weight_value">%1$d kg</string>
+    <string name="su_weight_unset">Not set</string>
+    <string name="su_suggestion">Suggested: %1$s (33 ml per kg)</string>
+    <string name="su_use_suggestion">Use</string>
+    <string name="su_suggestion_used">Goal set to %1$s</string>
+    <string name="su_decrease">Decrease %1$s</string>
+    <string name="su_increase">Increase %1$s</string>
+    <string name="su_section_glasses">Glass sizes</string>
+    <string name="su_glasses_hint">Tap a size to change it.</string>
+    <string name="su_glass_n">Glass %1$d</string>
+    <string name="su_section_reminders">Reminders</string>
+    <string name="su_reminders">Remind me to drink</string>
+    <string name="su_reminders_hint">No reminder once you reach your goal or right after a drink.</string>
+    <string name="su_interval">Every</string>
+    <string name="su_interval_60">1 h</string>
+    <string name="su_interval_90">1.5 h</string>
+    <string name="su_interval_120">2 h</string>
+    <string name="su_interval_180">3 h</string>
+    <string name="su_from">From</string>
+    <string name="su_until">Until</string>
+    <string name="su_section_unit">Unit</string>
+    <string name="su_unit_ml">Milliliters (ml)</string>
+    <string name="su_unit_oz">Ounces (oz)</string>
+    <string name="su_permission_denied">Notifications are off for this app, so reminders can\'t be shown.</string>
+
+    <!-- Notifications -->
+    <string name="su_channel_name">Water reminders</string>
+    <string name="su_channel_desc">Gentle reminders to drink water during the day</string>
+    <string name="su_notif_title">Time for a glass of water</string>
+    <string name="su_notif_text">%1$s of %2$s so far today</string>
+    <string name="su_notif_action">+%1$s</string>
+    <string name="su_notif_added">Added %1$s · %2$s of %3$s</string>
+
+    <!-- Standalone app -->
+    <string name="su_app_name">Water Tracker</string>
+    <string name="su_section_appearance">Appearance</string>
+    <string name="su_theme">Theme</string>
+    <string name="su_theme_system">System</string>
+    <string name="su_theme_light">Light</string>
+    <string name="su_theme_dark">Dark</string>
+    <string name="su_theme_black">Black</string>
+    <string name="su_theme_white">White</string>
+    <string name="su_color">Color</string>
+    <string name="su_accent_ocean">Ocean</string>
+    <string name="su_accent_teal">Teal</string>
+    <string name="su_accent_lavender">Lavender</string>
+    <string name="su_accent_rose">Rose</string>
+    <string name="su_accent_sunset">Sunset</string>
+    <string name="su_section_language">Language</string>
+    <string name="su_lang_system">System</string>
+    <string name="su_lang_tr">Türkçe</string>
+    <string name="su_lang_en">English</string>
+    <string name="su_range_7">7 days</string>
+    <string name="su_range_30">30 days</string>
+    <string name="su_history_title">History</string>
+    <string name="su_average">Daily average</string>
+    <string name="su_streak_label">Streak</string>
+    <string name="su_best_label">Best</string>
+    <plurals name="su_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="su_section_about">About</string>
+    <string name="su_version">Version %1$s</string>
+    <string name="su_about_text">Free, no ads, no account. Everything you log stays on this phone.</string>
+    <string name="su_glass_desc">Add %1$s</string>
+    <string name="su_notifications_off">Notifications are off. Turn them on in the phone\'s settings to get reminders.</string>
+    <string name="su_open_settings">Open</string>
+    <string name="su_goal_step">Goal</string>
+</resources>

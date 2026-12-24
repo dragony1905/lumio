@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Sadece hatırlatma için: bildirim göstermek ve telefon yeniden başlayınca hatırlatmayı geri kurmak.
+         İnternet, konum, rehber veya tam zamanlı alarm izni yok. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application>
+
+        <activity
+            android:theme="@style/Theme.Su"
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop">
+        </activity>
+
+        <activity
+            android:theme="@style/Theme.Su"
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+
+        <receiver
+            android:name=".alarm.SuReminderReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".alarm.SuActionReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".alarm.SuBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

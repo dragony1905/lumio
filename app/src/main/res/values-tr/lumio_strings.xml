@@ -99,4 +99,6 @@
     <string name="lumio_search_empty_text">Başka bir kelime dene</string>
     <string name="lumio_empty_title">Yakında yeni uygulamalar</string>
     <string name="lumio_empty_text">Bu bölüme yeni uygulamalar eklenecek</string>
+    <string name="lumio_mod_su_title">Su Takibi</string>
+    <string name="lumio_mod_su_subtitle">Her gün yeterince su iç</string>
 </resources>

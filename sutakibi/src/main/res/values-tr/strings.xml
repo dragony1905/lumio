@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="su_title">Su Takibi</string>
+    <string name="su_subtitle_today">Bugün</string>
+    <string name="su_back">Geri</string>
+    <string name="su_settings">Ayarlar</string>
+    <string name="su_selected">%1$s, seçili</string>
+
+    <!-- Ana ekran -->
+    <string name="su_of_goal">hedef %1$s</string>
+    <string name="su_remaining">%1$s kaldı</string>
+    <string name="su_goal_reached">Hedefe ulaştın, harika!</string>
+    <string name="su_undo">Geri al</string>
+    <string name="su_undone">%1$s silindi</string>
+    <string name="su_nothing_to_undo">Bugün geri alınacak kayıt yok</string>
+    <string name="su_quick_add">Hızlı ekle</string>
+    <string name="su_custom">Özel</string>
+    <string name="su_add_custom">Özel miktar ekle</string>
+    <string name="su_history">Son 7 gün</string>
+    <string name="su_history_desc">Son 7 günde içilen su</string>
+    <string name="su_today_list">Bugünkü bardaklar</string>
+    <string name="su_empty">Bugün henüz bir şey yok. İlk bardağını kaydetmek için yukarıdan birine dokun.</string>
+    <string name="su_swipe_hint">Silmek için satırı kaydır ya da × işaretine dokun</string>
+    <string name="su_delete">Sil</string>
+    <string name="su_delete_entry">%2$s saatindeki %1$s kaydını sil</string>
+    <string name="su_added">%1$s eklendi</string>
+    <string name="su_add_amount">%1$s ekle</string>
+    <string name="su_best">En iyi: %1$d</string>
+    <plurals name="su_streak">
+        <item quantity="one">%1$d günlük seri</item>
+        <item quantity="other">%1$d günlük seri</item>
+    </plurals>
+
+    <!-- Miktar penceresi -->
+    <string name="su_dialog_add_title">Su ekle</string>
+    <string name="su_dialog_glass_title">Bardak boyu</string>
+    <string name="su_amount_hint">Miktar</string>
+    <string name="su_add">Ekle</string>
+    <string name="su_save">Kaydet</string>
+    <string name="su_cancel">Vazgeç</string>
+    <string name="su_invalid_amount">%1$s ile %2$s arasında bir miktar gir</string>
+
+    <!-- Ayarlar -->
+    <string name="su_settings_title">Su ayarları</string>
+    <string name="su_section_goal">Günlük hedef</string>
+    <string name="su_goal">Hedef</string>
+    <string name="su_weight">Kilo</string>
+    <string name="su_weight_value">%1$d kg</string>
+    <string name="su_weight_unset">Girilmedi</string>
+    <string name="su_suggestion">Önerilen: %1$s (kg başına 33 ml)</string>
+    <string name="su_use_suggestion">Kullan</string>
+    <string name="su_suggestion_used">Hedef %1$s yapıldı</string>
+    <string name="su_decrease">%1$s azalt</string>
+    <string name="su_increase">%1$s artır</string>
+    <string name="su_section_glasses">Bardak boyları</string>
+    <string name="su_glasses_hint">Değiştirmek için bir boya dokun.</string>
+    <string name="su_glass_n">Bardak %1$d</string>
+    <string name="su_section_reminders">Hatırlatıcılar</string>
+    <string name="su_reminders">Su içmeyi hatırlat</string>
+    <string name="su_reminders_hint">Hedefine ulaştığında ya da az önce su içtiysen hatırlatma gelmez.</string>
+    <string name="su_interval">Sıklık</string>
+    <string name="su_interval_60">1 sa</string>
+    <string name="su_interval_90">1,5 sa</string>
+    <string name="su_interval_120">2 sa</string>
+    <string name="su_interval_180">3 sa</string>
+    <string name="su_from">Başlangıç</string>
+    <string name="su_until">Bitiş</string>
+    <string name="su_section_unit">Birim</string>
+    <string name="su_unit_ml">Mililitre (ml)</string>
+    <string name="su_unit_oz">Ons (oz)</string>
+    <string name="su_permission_denied">Bu uygulama için bildirimler kapalı, bu yüzden hatırlatma gösterilemiyor.</string>
+
+    <!-- Bildirimler -->
+    <string name="su_channel_name">Su hatırlatıcıları</string>
+    <string name="su_channel_desc">Gün içinde su içmen için nazik hatırlatmalar</string>
+    <string name="su_notif_title">Bir bardak su zamanı</string>
+    <string name="su_notif_text">Bugün şu ana kadar %1$s / %2$s</string>
+    <string name="su_notif_action">+%1$s</string>
+    <string name="su_notif_added">%1$s eklendi · %2$s / %3$s</string>
+
+    <!-- Ayrı uygulama -->
+    <string name="su_app_name">Su Takibi</string>
+    <string name="su_section_appearance">Görünüm</string>
+    <string name="su_theme">Tema</string>
+    <string name="su_theme_system">Sistem</string>
+    <string name="su_theme_light">Açık</string>
+    <string name="su_theme_dark">Koyu</string>
+    <string name="su_theme_black">Siyah</string>
+    <string name="su_theme_white">Beyaz</string>
+    <string name="su_color">Renk</string>
+    <string name="su_accent_ocean">Okyanus</string>
+    <string name="su_accent_teal">Deniz yeşili</string>
+    <string name="su_accent_lavender">Lavanta</string>
+    <string name="su_accent_rose">Gül</string>
+    <string name="su_accent_sunset">Gün batımı</string>
+    <string name="su_section_language">Dil</string>
+    <string name="su_lang_system">Sistem</string>
+    <string name="su_lang_tr">Türkçe</string>
+    <string name="su_lang_en">English</string>
+    <string name="su_range_7">7 gün</string>
+    <string name="su_range_30">30 gün</string>
+    <string name="su_history_title">Geçmiş</string>
+    <string name="su_average">Günlük ortalama</string>
+    <string name="su_streak_label">Seri</string>
+    <string name="su_best_label">En iyi</string>
+    <plurals name="su_days">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <string name="su_section_about">Hakkında</string>
+    <string name="su_version">Sürüm %1$s</string>
+    <string name="su_about_text">Ücretsiz, reklamsız, hesapsız. Kaydettiğin her şey bu telefonda kalır.</string>
+    <string name="su_glass_desc">%1$s ekle</string>
+    <string name="su_notifications_off">Bildirimler kapalı. Hatırlatma almak için telefon ayarlarından aç.</string>
+    <string name="su_open_settings">Aç</string>
+    <string name="su_goal_step">Hedef</string>
+</resources>
