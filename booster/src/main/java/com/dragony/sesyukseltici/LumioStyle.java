@@ -207,6 +207,9 @@ final class LumioStyle {
     @SuppressWarnings("deprecation")
     static void bars(Activity a, int statusColor, int navColor, boolean lightIcons) {
         Window w = a.getWindow();
+        // Pencerenin kök görünümünü önce oluştur: setContentView'dan önce çağrılınca
+        // getInsetsController() Android 11+ üzerinde çöküyordu
+        w.getDecorView();
         w.setStatusBarColor(statusColor);
         w.setNavigationBarColor(navColor);
         if (Build.VERSION.SDK_INT >= 30) {

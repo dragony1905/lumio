@@ -21,16 +21,18 @@ for s in $screens; do
   name=${s%%:*}; comp=${s#*:}
   echo "=== $name ($comp)" | tee -a $OUT/steps.txt
   adb shell am start -W -n "$comp" 2>&1 | tee -a $OUT/steps.txt
-  sleep 8
+  sleep 12
   adb exec-out screencap -p > $OUT/$name.png
-  adb shell dumpsys activity activities | grep -E "mResumedActivity|topResumedActivity" | head -2 | tee -a $OUT/steps.txt
+  adb shell dumpsys activity activities | grep -E "topResumedActivity" | head -1 | tee -a $OUT/steps.txt
   adb shell am force-stop $P
   sleep 2
 done
-# soğuk açılış: ana ekrandan bir modüle dokunmak yerine yeniden başlatma
+# ana ekrandan bir karta dokunma: ilk kart (ORBİT) ve ikinci kart
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 8
 adb exec-out screencap -p > $OUT/launch.png
 adb logcat -d -b crash > $OUT/crash.txt
 adb logcat -d '*:E' > $OUT/errors.txt
 adb logcat -d > $OUT/full.txt
-echo "--- crash buffer ---"; cat $OUT/crash.txt | head -200
+echo "--- crash buffer ---"; head -150 $OUT/crash.txt
+echo "--- orbit / webview / activity manager ---"
+grep -iE "orbit|chromium|cr_|webview|ActivityTaskManager: (Displayed|Force|Activity)|Process .*has died|Killing|ANR" $OUT/full.txt | head -150
