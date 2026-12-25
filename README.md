@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Lumio — Faydalı uygulamalar, tek yerde. ORBİT, İlaç Hatırlatıcı, Deprem Çantam, Fatura Takibi, Buzzly, Ses Yükseltici" width="100%">
+  <img src="docs/banner.svg" alt="Lumio — Faydalı uygulamalar, tek yerde. 18 uygulama: Sağlık, Güvenlik, Para, Araçlar ve Eğlence" width="100%">
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 <p align="center">
   Altı uygulama tek bir APK'da: <b>ORBİT</b>, <b>İlaç Hatırlatıcı</b>, <b>Deprem Çantam</b>, <b>Fatura Takibi</b>, <b>Buzzly</b> ve <b>Ses Yükseltici</b>.<br>
   Hepsi aynı Liquid Glass ana ekrandan açılır, aynı temayı ve aynı hesabı paylaşır.<br>
-  <sub>Reklam yok · tek hesap: ORBİT girişin · ilaç, çanta ve fatura verileri telefonunda kalır</sub>
+  <sub>Reklam yok · tek hesap: ORBİT girişin · uygulamaların verileri telefonunda kalır</sub>
 </p>
 
 ---
@@ -35,10 +35,10 @@
 ## ✨ Neler var?
 
 <p align="center">
-  <img src="docs/features.svg" alt="Lumio modülleri: ORBİT, İlaç Hatırlatıcı, Deprem Çantam, Fatura Takibi, Buzzly, Ses Yükseltici" width="100%">
+  <img src="docs/screens.png" alt="Lumio ana ekranı: Sağlık, Güvenlik, Para, Araçlar ve Eğlence sekmeleri" width="100%">
 </p>
 
-Lumio'yu açınca buzlu cam kartlardan oluşan bir ana ekran karşılar. İstediğin modüle dokun, o uygulama açılır.
+Lumio'yu açınca altta beş sekme seni karşılar: Sağlık, Güvenlik, Para, Araçlar ve Eğlence. Üstteki arama kutusuyla bir uygulamayı adından bulabilirsin. Bir karta dokununca o uygulama Lumio'nun içinde açılır.
 
 | Modül | Ne işe yarar |
 |---|---|
@@ -147,7 +147,7 @@ Tema ve dil ayarı **Ayarlar**'dadır ve **bütün modüllerde** aynı anda geç
 
 ## 🔒 Gizlilik ve izinler
 
-**İlaç Hatırlatıcı, Deprem Çantam ve Fatura Takibi** verileri telefonunda kalır. İnternet hesap, ORBİT'in çevrimiçi özellikleri ve Buzzly acil durum butonu için kullanılır. Deprem Çantam'daki mesajlar her zaman senin onayınla, telefonunun kendi SMS veya paylaşım ekranından gider.
+**Bütün uygulamaların verileri** telefonunda kalır. İnternet yalnızca hesap, ORBİT'in çevrimiçi özellikleri, Buzzly acil durum butonu ve Birim Çevirici'nin döviz kurları için kullanılır. Deprem Çantam'daki mesajlar her zaman senin onayınla, telefonunun kendi SMS veya paylaşım ekranından gider.
 
 | İzin | Neden |
 |---|---|
@@ -269,7 +269,7 @@ This module helps you prepare; it does not replace official guidance (AFAD in Tu
 
 **🎨 Shared theme** (in Settings, applies to every module): System / Light / Dark / Pure black (AMOLED) / Pure white, and 5 accent colors: ocean, teal, lavender, rose, sunset. Inter font, iOS-style controls, Turkish and English.
 
-**🔒 Privacy and permissions:** data of the Medicine Reminder, Emergency Kit and Bill Tracker modules stays on your phone. Internet is used for your account, ORBİT online features and the Buzzly emergency button.
+**🔒 Privacy and permissions:** the data of every module stays on your phone. Internet is used only for your account, ORBİT online features, the Buzzly emergency button and Unit Converter exchange rates.
 
 | Permission | Why |
 |---|---|
