@@ -147,6 +147,10 @@ Tema ve dil ayarı **Ayarlar**'dadır ve **bütün modüllerde** aynı anda geç
 | ✍️ **Modern kontroller** | Inter yazı tipi, iOS tarzı anahtarlar ve segment seçiciler |
 | 🌍 **Dil** | Türkçe ve İngilizce |
 
+## 💾 Yedekleme
+
+Ayarlar → **Yedekleme** bölümünden bütün uygulamaların verisini (notlar, listeler, tarifler, hatırlatmalar, ayarlar) tek bir `.zip` dosyasına kaydedebilirsin. Dosyanın nereye kaydedileceğini sen seçersin: telefonun, SD kart ya da kendi bulut klasörün. Lumio dosyayı hiçbir yere göndermez ve hesap girişin yedeğe girmez. Yeni telefonda **Yedekten geri yükle** ile her şey geri gelir.
+
 ## 🔒 Gizlilik ve izinler
 
 **Bütün uygulamaların verileri** telefonunda kalır. İnternet yalnızca hesap, ORBİT'in çevrimiçi özellikleri, Buzzly acil durum butonu ve Birim Çevirici'nin döviz kurları için kullanılır. Deprem Çantam'daki mesajlar her zaman senin onayınla, telefonunun kendi SMS veya paylaşım ekranından gider.

@@ -11,6 +11,12 @@ import android.os.Looper
 import android.view.View
 import android.widget.ImageView
 import android.widget.TextView
+import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
+import com.dragony.lumio.backup.LumioBackup
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
 import androidx.core.view.ViewCompat
@@ -53,15 +59,19 @@ class SettingsActivity : LumioActivity() {
             R.id.lumio_card_appearance,
             R.id.lumio_card_color,
             R.id.lumio_card_language,
+            R.id.lumio_card_backup,
             R.id.lumio_card_about,
         ).forEach { findViewById<View>(it).background = LumioGlass.card(this, 24f) }
         findViewById<View>(R.id.lumio_about_divider)
+            .setBackgroundColor((textPrimary and 0x00FFFFFF) or (0x1A shl 24))
+        findViewById<View>(R.id.lumio_backup_divider)
             .setBackgroundColor((textPrimary and 0x00FFFFFF) or (0x1A shl 24))
 
         setupAccount()
         setupAppearance()
         setupAccent()
         setupLanguage()
+        setupBackup()
         findViewById<TextView>(R.id.lumio_about_version_value).text = versionName()
 
         // Edge-to-edge
@@ -174,6 +184,76 @@ class SettingsActivity : LumioActivity() {
                 )
             }
         }
+    }
+
+    /* ---------------- Yedekleme ---------------- */
+
+    private val exportLauncher = registerForActivityResult(
+        ActivityResultContracts.CreateDocument("application/zip"),
+    ) { uri ->
+        if (uri == null) return@registerForActivityResult
+        val app = applicationContext
+        Thread {
+            val msg = try {
+                getString(R.string.lumio_backup_done, LumioBackup.export(app, uri).files)
+            } catch (e: Exception) {
+                getString(R.string.lumio_backup_failed)
+            }
+            runOnUiThread { Toast.makeText(app, msg, Toast.LENGTH_LONG).show() }
+        }.start()
+    }
+
+    private val importLauncher = registerForActivityResult(
+        ActivityResultContracts.OpenDocument(),
+    ) { uri ->
+        if (uri == null) return@registerForActivityResult
+        LumioConfirmDialog.show(
+            activity = this,
+            title = R.string.lumio_backup_restore_title,
+            message = R.string.lumio_backup_restore_message,
+            confirm = R.string.lumio_backup_restore_confirm,
+            cancel = R.string.lumio_backup_cancel,
+            danger = true,
+        ) { restoreFrom(uri) }
+    }
+
+    private fun setupBackup() {
+        val export = findViewById<View>(R.id.lumio_backup_export)
+        val restore = findViewById<View>(R.id.lumio_backup_import)
+        export.pressSpring(0.97f)
+        restore.pressSpring(0.97f)
+        export.setOnClickListener {
+            val day = SimpleDateFormat("yyyy-MM-dd", Locale.ROOT).format(Date())
+            exportLauncher.launch("lumio-yedek-$day.zip")
+        }
+        restore.setOnClickListener {
+            importLauncher.launch(arrayOf("application/zip", "application/octet-stream", "application/x-zip-compressed"))
+        }
+    }
+
+    private fun restoreFrom(uri: android.net.Uri) {
+        val app = applicationContext
+        Thread {
+            val error: Int? = try {
+                LumioBackup.restore(app, uri)
+                null
+            } catch (e: LumioBackup.NotABackup) {
+                R.string.lumio_backup_not_backup
+            } catch (e: Exception) {
+                R.string.lumio_backup_restore_failed
+            }
+            runOnUiThread {
+                if (error != null) {
+                    Toast.makeText(app, error, Toast.LENGTH_LONG).show()
+                } else {
+                    // Bellekteki eski ayarlar yazılmasın diye süreci yeniden başlat
+                    val restart = Intent(app, HomeActivity::class.java)
+                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+                    startActivity(restart)
+                    Runtime.getRuntime().exit(0)
+                }
+            }
+        }.start()
     }
 
     private fun versionName(): String = try {

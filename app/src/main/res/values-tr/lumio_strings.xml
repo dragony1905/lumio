@@ -127,4 +127,18 @@
     <string name="lumio_mod_tarif_subtitle">Tarifler, pişirme modu ve alışveriş</string>
     <string name="lumio_mod_bitki_title">Bitki Bakımı</string>
     <string name="lumio_mod_bitki_subtitle">Sulama ve bakım hatırlatmaları</string>
+    <string name="lumio_section_backup">Yedekleme</string>
+    <string name="lumio_backup_export">Tüm uygulamaları yedekle</string>
+    <string name="lumio_backup_export_sub">Bütün uygulamaların verisini tek dosyaya kaydeder</string>
+    <string name="lumio_backup_import">Yedekten geri yükle</string>
+    <string name="lumio_backup_import_sub">Bu telefondaki verinin yerine dosyadakini koyar</string>
+    <string name="lumio_backup_note">Dosyanın nereye kaydedileceğini sen seçersin. Lumio onu hiçbir yere göndermez. Hesap girişin yedeğe girmez.</string>
+    <string name="lumio_backup_done">Yedek kaydedildi (%1$d dosya)</string>
+    <string name="lumio_backup_failed">Yedek kaydedilemedi</string>
+    <string name="lumio_backup_restore_title">Bu yedek geri yüklensin mi?</string>
+    <string name="lumio_backup_restore_message">Bu telefondaki notlar, listeler, hatırlatmalar ve ayarların yerine yedektekiler gelir. Lumio yeniden başlar.</string>
+    <string name="lumio_backup_restore_confirm">Geri yükle</string>
+    <string name="lumio_backup_cancel">Vazgeç</string>
+    <string name="lumio_backup_not_backup">Bu dosya bir Lumio yedeği değil</string>
+    <string name="lumio_backup_restore_failed">Yedek geri yüklenemedi</string>
 </resources>

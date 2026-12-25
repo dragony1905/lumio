@@ -132,4 +132,18 @@
     <string name="lumio_mod_tarif_subtitle">Recipes, cooking mode and shopping</string>
     <string name="lumio_mod_bitki_title">Plant Care</string>
     <string name="lumio_mod_bitki_subtitle">Watering and care reminders</string>
+    <string name="lumio_section_backup">Backup</string>
+    <string name="lumio_backup_export">Back up all apps</string>
+    <string name="lumio_backup_export_sub">Saves every app\'s data to one file</string>
+    <string name="lumio_backup_import">Restore from backup</string>
+    <string name="lumio_backup_import_sub">Replaces the data on this phone with the file</string>
+    <string name="lumio_backup_note">You choose where the file is saved. Lumio never uploads it. Your account sign-in is not included.</string>
+    <string name="lumio_backup_done">Backup saved (%1$d files)</string>
+    <string name="lumio_backup_failed">Couldn\'t save the backup</string>
+    <string name="lumio_backup_restore_title">Restore this backup?</string>
+    <string name="lumio_backup_restore_message">The notes, lists, reminders and settings on this phone will be replaced with the backup. Lumio will restart.</string>
+    <string name="lumio_backup_restore_confirm">Restore</string>
+    <string name="lumio_backup_cancel">Cancel</string>
+    <string name="lumio_backup_not_backup">This file isn\'t a Lumio backup</string>
+    <string name="lumio_backup_restore_failed">Couldn\'t restore the backup</string>
 </resources>
