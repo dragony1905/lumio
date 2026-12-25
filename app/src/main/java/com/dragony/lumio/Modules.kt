@@ -81,6 +81,16 @@ object Modules {
             open = { ctx -> Intent(ctx, com.dragony.uykualarm.ui.MainActivity::class.java) },
         ),
         LumioModule(
+            id = "gunluk",
+            title = R.string.lumio_mod_gunluk_title,
+            subtitle = R.string.lumio_mod_gunluk_subtitle,
+            icon = R.drawable.lumio_ic_book,
+            gradientStart = 0xFF8B5CF6.toInt(),
+            gradientEnd = 0xFFEC4899.toInt(),
+            category = LumioCategory.HEALTH,
+            open = { ctx -> Intent(ctx, com.dragony.gunluk.ui.MainActivity::class.java) },
+        ),
+        LumioModule(
             id = "deprem",
             title = R.string.lumio_mod_deprem_title,
             subtitle = R.string.lumio_mod_deprem_subtitle,

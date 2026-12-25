@@ -122,4 +122,6 @@
     <string name="lumio_mod_birim_subtitle">Units, currency and a calculator</string>
     <string name="lumio_mod_qr_title">QR Scanner</string>
     <string name="lumio_mod_qr_subtitle">Scan and create QR codes</string>
+    <string name="lumio_mod_gunluk_title">Journal</string>
+    <string name="lumio_mod_gunluk_subtitle">Daily mood and notes, with a lock</string>
 </resources>
