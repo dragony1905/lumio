@@ -23,7 +23,9 @@ PY
 }
 # bir not bırak ki geri yüklemede veri olduğu görülsün
 adb shell am start -W -n $P/.ui.SettingsActivity >/dev/null 2>&1; sleep 5
-for i in 1 2 3; do adb shell input swipe 500 1600 500 500 300; sleep 1; done
+WH=$(adb shell wm size | tr -d '\r' | grep -o '[0-9]*x[0-9]*' | tail -1); W=${WH%x*}; H=${WH#*x}
+log "ekran $W x $H"
+for i in 1 2 3 4; do adb shell input swipe $((W/2)) $((H*8/10)) $((W/2)) $((H*2/10)) 300; sleep 1; done
 adb exec-out screencap -p > $OUT/settings_backup.png
 tap_text '^(Back up all apps|Tüm uygulamaları yedekle)$' || true
 sleep 5; adb exec-out screencap -p > $OUT/backup_picker.png
