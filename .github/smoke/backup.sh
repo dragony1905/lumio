@@ -39,8 +39,12 @@ log "yedek dosyası: ${F:-YOK}"
 PID1=$(adb shell pidof $P | tr -d '\r')
 tap_text '^(Restore from backup|Yedekten geri yükle)$' || true
 sleep 5; adb exec-out screencap -p > $OUT/restore_picker.png
-tap_text 'lumio-yedek' || true
-sleep 4; adb exec-out screencap -p > $OUT/restore_confirm.png
+for k in 1 2 3; do
+  tap_text 'lumio-yed' || true
+  sleep 4
+  adb shell dumpsys activity activities | grep -q "topResumedActivity.*documentsui" || break
+done
+sleep 1; adb exec-out screencap -p > $OUT/restore_confirm.png
 tap_text '^(Restore|Geri yükle)$' || true
 sleep 10; adb exec-out screencap -p > $OUT/restore_after.png
 PID2=$(adb shell pidof $P | tr -d '\r')
