@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="birim_b_back">Back</string>
+    <string name="birim_b_cancel">Cancel</string>
+    <string name="birim_b_delete">Delete</string>
+    <string name="birim_b_save">Save</string>
+    <string name="birim_b_no_app">No app found to open this</string>
+    <string name="birim_b_settings_title">Settings</string>
+    <string name="birim_b_set_language">Language</string>
+    <string name="birim_b_lang_system">Phone language</string>
+    <string name="birim_b_lang_tr">Türkçe</string>
+    <string name="birim_b_lang_en">English</string>
+    <string name="birim_b_set_about">About</string>
+    <string name="birim_b_version">Version %s</string>
+    <string name="birim_b_download">Download the latest version</string>
+    <string name="birim_b_github">Source code on GitHub</string>
+</resources>

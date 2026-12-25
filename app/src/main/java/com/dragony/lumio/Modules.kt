@@ -161,6 +161,16 @@ object Modules {
             open = { ctx -> Intent(ctx, com.dragony.onemligunler.ui.MainActivity::class.java) },
         ),
         LumioModule(
+            id = "birim",
+            title = R.string.lumio_mod_birim_title,
+            subtitle = R.string.lumio_mod_birim_subtitle,
+            icon = R.drawable.lumio_ic_convert,
+            gradientStart = 0xFF14B8A6.toInt(),
+            gradientEnd = 0xFF3B82F6.toInt(),
+            category = LumioCategory.TOOLS,
+            open = { ctx -> Intent(ctx, com.dragony.birimcevirici.ui.MainActivity::class.java) },
+        ),
+        LumioModule(
             id = "booster",
             title = R.string.lumio_mod_booster_title,
             subtitle = R.string.lumio_mod_booster_subtitle,

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/calc_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/birim_screen_padding"
+    android:paddingEnd="@dimen/birim_screen_padding"
+    android:paddingBottom="@dimen/birim_calc_bottom_clearance">
+
+    <com.google.android.material.card.MaterialCardView
+        style="@style/Birim.Card"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.8"
+        android:minHeight="112dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/birim_glass_sheen">
+
+            <ImageView
+                android:id="@+id/calc_history"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/birim_bg_round_glass"
+                android:contentDescription="@string/birim_calc_history"
+                android:padding="9dp"
+                android:src="@drawable/birim_ic_history" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:orientation="vertical"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:paddingBottom="10dp">
+
+                <HorizontalScrollView
+                    android:id="@+id/calc_expr_scroll"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="40dp"
+                    android:scrollbars="none">
+
+                    <TextView
+                        android:id="@+id/calc_expr"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/inter_medium"
+                        android:fontFeatureSettings="tnum"
+                        android:gravity="end"
+                        android:maxLines="1"
+                        android:minWidth="260dp"
+                        android:textColor="?attr/birim_textMuted"
+                        android:textSize="20sp" />
+                </HorizontalScrollView>
+
+                <TextView
+                    android:id="@+id/calc_result"
+                    android:layout_width="match_parent"
+                    android:layout_height="58dp"
+                    android:fontFamily="@font/inter_bold"
+                    android:fontFeatureSettings="tnum"
+                    android:gravity="end|center_vertical"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:text="0"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="50sp" />
+            </LinearLayout>
+        </FrameLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/calc_to_converter"
+            style="@style/cv_SmallPill"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:text="@string/birim_calc_send_converter"
+            android:textColor="?attr/birim_brandColor"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/calc_to_currency"
+            style="@style/cv_SmallPill"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:text="@string/birim_calc_send_currency"
+            android:textColor="?attr/birim_brandColor"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/calc_keys"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_weight="2.3"
+        android:orientation="vertical" />
+</LinearLayout>

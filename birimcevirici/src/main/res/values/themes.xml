@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ===================== App theme =====================
+         Default palette = violet glass. At runtime ThemeManager.apply() adds one
+         ThemeOverlay.Birim.Accent.* and, for the plain modes, ThemeOverlay.Birim.Surface.*.
+         Switchable colors are theme attributes (res/values/attrs.xml): use ?attr/... in XML. -->
+    <style name="Theme.Birim" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/birim_md_primary</item>
+        <item name="colorOnPrimary">@color/birim_md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/birim_md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/birim_md_on_primary_container</item>
+        <item name="colorSecondary">@color/birim_md_secondary</item>
+        <item name="colorOnSecondary">@color/birim_md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/birim_md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/birim_md_on_secondary_container</item>
+        <item name="colorTertiary">@color/birim_md_tertiary</item>
+        <item name="colorOnTertiary">@color/birim_md_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/birim_md_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/birim_md_on_tertiary_container</item>
+        <item name="colorError">@color/birim_md_error</item>
+        <item name="colorOnError">@color/birim_md_on_error</item>
+        <item name="colorErrorContainer">@color/birim_md_error_container</item>
+        <item name="colorOnErrorContainer">@color/birim_md_on_error_container</item>
+        <item name="android:colorBackground">@color/birim_md_background</item>
+        <item name="colorOnBackground">@color/birim_md_on_background</item>
+        <item name="colorSurface">@color/birim_md_surface</item>
+        <item name="colorOnSurface">@color/birim_md_on_surface</item>
+        <item name="colorSurfaceVariant">@color/birim_md_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/birim_md_on_surface_variant</item>
+        <item name="colorOutline">@color/birim_md_outline</item>
+        <item name="colorOutlineVariant">@color/birim_md_outline_variant</item>
+        <item name="colorSurfaceInverse">@color/birim_md_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/birim_md_inverse_on_surface</item>
+        <item name="colorPrimaryInverse">@color/birim_md_inverse_primary</item>
+
+        <!-- Switchable app colors (see attrs.xml) -->
+        <item name="birim_glassFill">@color/birim_glass_fill</item>
+        <item name="birim_glassFillStrong">@color/birim_glass_fill_strong</item>
+        <item name="birim_glassStroke">@color/birim_glass_stroke</item>
+        <item name="birim_glassSheen">@color/birim_glass_sheen</item>
+        <item name="birim_glassTint">@color/birim_glass_tint</item>
+        <item name="birim_glassDialog">@color/birim_glass_dialog</item>
+        <item name="birim_glassPressed">@color/birim_glass_pressed</item>
+        <item name="birim_glassField">@color/birim_glass_fill</item>
+        <item name="birim_blob1">@color/birim_blob_1</item>
+        <item name="birim_blob2">@color/birim_blob_2</item>
+        <item name="birim_blob3">@color/birim_blob_3</item>
+        <item name="birim_blob4">@color/birim_blob_4</item>
+        <item name="birim_bgTop">@color/birim_bg_top</item>
+        <item name="birim_bgMid">@color/birim_bg_mid</item>
+        <item name="birim_bgBottom">@color/birim_bg_bottom</item>
+        <item name="birim_showGlassBlobs">true</item>
+        <item name="birim_textMuted">@color/birim_text_muted</item>
+        <item name="birim_brandColor">@color/birim_brand</item>
+        <item name="birim_brandColor2">@color/birim_brand_2</item>
+        <item name="birim_brandColorLight">@color/birim_brand_light</item>
+        <item name="birim_onBrand">@color/birim_on_brand</item>
+        <item name="birim_statusPaid">@color/birim_status_paid</item>
+        <item name="birim_statusDue">@color/birim_status_due</item>
+        <item name="birim_statusOverdue">@color/birim_status_overdue</item>
+        <item name="birim_statusUpcoming">@color/birim_status_upcoming</item>
+        <item name="birim_chartTrack">@color/birim_chart_track</item>
+        <item name="birim_chartBarInactive">@color/birim_chart_bar_inactive</item>
+        <item name="birim_chartAccent">@color/birim_accent</item>
+
+        <!-- Inter everywhere: plain TextViews via the theme, Material components via text appearances -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.Birim.DisplayLarge</item>
+        <item name="textAppearanceDisplayMedium">@style/TextAppearance.Birim.DisplayMedium</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.Birim.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Birim.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Birim.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Birim.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Birim.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Birim.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Birim.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Birim.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Birim.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Birim.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Birim.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Birim.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Birim.LabelSmall</item>
+
+        <!-- Liquid Glass: gradient window, fully transparent system bars (edge-to-edge) -->
+        <item name="android:windowBackground">@drawable/birim_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/birim_light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/birim_light_bars</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+
+        <item name="materialCardViewStyle">@style/Birim.Card</item>
+        <item name="shapeAppearanceCornerLarge">@style/Birim.Shape.Large</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Birim.Shape.ExtraLarge</item>
+        <item name="materialAlertDialogTheme">@style/Birim.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/Birim.BottomSheet</item>
+        <item name="toolbarStyle">@style/Birim.Toolbar</item>
+    </style>
+
+    <!-- ===================== Accent overlays ===================== -->
+    <style name="ThemeOverlay.Birim.Accent.Violet" parent="">
+        <item name="colorPrimary">@color/birim_acc_violet_primary</item>
+        <item name="colorOnPrimary">@color/birim_acc_violet_on_primary</item>
+        <item name="colorPrimaryContainer">@color/birim_acc_violet_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/birim_acc_violet_on_primary_container</item>
+        <item name="colorSecondary">@color/birim_acc_violet_secondary</item>
+        <item name="colorSecondaryContainer">@color/birim_acc_violet_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/birim_acc_violet_on_primary_container</item>
+        <item name="birim_brandColor">@color/birim_acc_violet_brand</item>
+        <item name="birim_brandColor2">@color/birim_acc_violet_brand_2</item>
+        <item name="birim_brandColorLight">@color/birim_acc_violet_brand_light</item>
+        <item name="birim_onBrand">@color/birim_acc_violet_on_brand</item>
+        <item name="birim_glassTint">@color/birim_acc_violet_glass_tint</item>
+        <item name="birim_chartBarInactive">@color/birim_acc_violet_bar_inactive</item>
+        <item name="birim_blob1">@color/birim_acc_violet_blob_1</item>
+        <item name="birim_blob2">@color/birim_acc_violet_blob_2</item>
+        <item name="birim_blob3">@color/birim_acc_violet_blob_3</item>
+        <item name="birim_blob4">@color/birim_acc_violet_blob_4</item>
+        <item name="birim_bgTop">@color/birim_acc_violet_bg_top</item>
+        <item name="birim_bgMid">@color/birim_acc_violet_bg_mid</item>
+        <item name="birim_bgBottom">@color/birim_acc_violet_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Birim.Accent.Ocean" parent="">
+        <item name="colorPrimary">@color/birim_acc_ocean_primary</item>
+        <item name="colorOnPrimary">@color/birim_acc_ocean_on_primary</item>
+        <item name="colorPrimaryContainer">@color/birim_acc_ocean_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/birim_acc_ocean_on_primary_container</item>
+        <item name="colorSecondary">@color/birim_acc_ocean_secondary</item>
+        <item name="colorSecondaryContainer">@color/birim_acc_ocean_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/birim_acc_ocean_on_primary_container</item>
+        <item name="birim_brandColor">@color/birim_acc_ocean_brand</item>
+        <item name="birim_brandColor2">@color/birim_acc_ocean_brand_2</item>
+        <item name="birim_brandColorLight">@color/birim_acc_ocean_brand_light</item>
+        <item name="birim_onBrand">@color/birim_acc_ocean_on_brand</item>
+        <item name="birim_glassTint">@color/birim_acc_ocean_glass_tint</item>
+        <item name="birim_chartBarInactive">@color/birim_acc_ocean_bar_inactive</item>
+        <item name="birim_blob1">@color/birim_acc_ocean_blob_1</item>
+        <item name="birim_blob2">@color/birim_acc_ocean_blob_2</item>
+        <item name="birim_blob3">@color/birim_acc_ocean_blob_3</item>
+        <item name="birim_blob4">@color/birim_acc_ocean_blob_4</item>
+        <item name="birim_bgTop">@color/birim_acc_ocean_bg_top</item>
+        <item name="birim_bgMid">@color/birim_acc_ocean_bg_mid</item>
+        <item name="birim_bgBottom">@color/birim_acc_ocean_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Birim.Accent.Mint" parent="">
+        <item name="colorPrimary">@color/birim_acc_mint_primary</item>
+        <item name="colorOnPrimary">@color/birim_acc_mint_on_primary</item>
+        <item name="colorPrimaryContainer">@color/birim_acc_mint_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/birim_acc_mint_on_primary_container</item>
+        <item name="colorSecondary">@color/birim_acc_mint_secondary</item>
+        <item name="colorSecondaryContainer">@color/birim_acc_mint_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/birim_acc_mint_on_primary_container</item>
+        <item name="birim_brandColor">@color/birim_acc_mint_brand</item>
+        <item name="birim_brandColor2">@color/birim_acc_mint_brand_2</item>
+        <item name="birim_brandColorLight">@color/birim_acc_mint_brand_light</item>
+        <item name="birim_onBrand">@color/birim_acc_mint_on_brand</item>
+        <item name="birim_glassTint">@color/birim_acc_mint_glass_tint</item>
+        <item name="birim_chartBarInactive">@color/birim_acc_mint_bar_inactive</item>
+        <item name="birim_blob1">@color/birim_acc_mint_blob_1</item>
+        <item name="birim_blob2">@color/birim_acc_mint_blob_2</item>
+        <item name="birim_blob3">@color/birim_acc_mint_blob_3</item>
+        <item name="birim_blob4">@color/birim_acc_mint_blob_4</item>
+        <item name="birim_bgTop">@color/birim_acc_mint_bg_top</item>
+        <item name="birim_bgMid">@color/birim_acc_mint_bg_mid</item>
+        <item name="birim_bgBottom">@color/birim_acc_mint_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Birim.Accent.Sunset" parent="">
+        <item name="colorPrimary">@color/birim_acc_sunset_primary</item>
+        <item name="colorOnPrimary">@color/birim_acc_sunset_on_primary</item>
+        <item name="colorPrimaryContainer">@color/birim_acc_sunset_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/birim_acc_sunset_on_primary_container</item>
+        <item name="colorSecondary">@color/birim_acc_sunset_secondary</item>
+        <item name="colorSecondaryContainer">@color/birim_acc_sunset_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/birim_acc_sunset_on_primary_container</item>
+        <item name="birim_brandColor">@color/birim_acc_sunset_brand</item>
+        <item name="birim_brandColor2">@color/birim_acc_sunset_brand_2</item>
+        <item name="birim_brandColorLight">@color/birim_acc_sunset_brand_light</item>
+        <item name="birim_onBrand">@color/birim_acc_sunset_on_brand</item>
+        <item name="birim_glassTint">@color/birim_acc_sunset_glass_tint</item>
+        <item name="birim_chartBarInactive">@color/birim_acc_sunset_bar_inactive</item>
+        <item name="birim_chartAccent">@color/birim_acc_sunset_chart_accent</item>
+        <item name="birim_blob1">@color/birim_acc_sunset_blob_1</item>
+        <item name="birim_blob2">@color/birim_acc_sunset_blob_2</item>
+        <item name="birim_blob3">@color/birim_acc_sunset_blob_3</item>
+        <item name="birim_blob4">@color/birim_acc_sunset_blob_4</item>
+        <item name="birim_bgTop">@color/birim_acc_sunset_bg_top</item>
+        <item name="birim_bgMid">@color/birim_acc_sunset_bg_mid</item>
+        <item name="birim_bgBottom">@color/birim_acc_sunset_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Birim.Accent.Rose" parent="">
+        <item name="colorPrimary">@color/birim_acc_rose_primary</item>
+        <item name="colorOnPrimary">@color/birim_acc_rose_on_primary</item>
+        <item name="colorPrimaryContainer">@color/birim_acc_rose_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/birim_acc_rose_on_primary_container</item>
+        <item name="colorSecondary">@color/birim_acc_rose_secondary</item>
+        <item name="colorSecondaryContainer">@color/birim_acc_rose_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/birim_acc_rose_on_primary_container</item>
+        <item name="birim_brandColor">@color/birim_acc_rose_brand</item>
+        <item name="birim_brandColor2">@color/birim_acc_rose_brand_2</item>
+        <item name="birim_brandColorLight">@color/birim_acc_rose_brand_light</item>
+        <item name="birim_onBrand">@color/birim_acc_rose_on_brand</item>
+        <item name="birim_glassTint">@color/birim_acc_rose_glass_tint</item>
+        <item name="birim_chartBarInactive">@color/birim_acc_rose_bar_inactive</item>
+        <item name="birim_blob1">@color/birim_acc_rose_blob_1</item>
+        <item name="birim_blob2">@color/birim_acc_rose_blob_2</item>
+        <item name="birim_blob3">@color/birim_acc_rose_blob_3</item>
+        <item name="birim_blob4">@color/birim_acc_rose_blob_4</item>
+        <item name="birim_bgTop">@color/birim_acc_rose_bg_top</item>
+        <item name="birim_bgMid">@color/birim_acc_rose_bg_mid</item>
+        <item name="birim_bgBottom">@color/birim_acc_rose_bg_bottom</item>
+    </style>
+
+    <style name="ThemeOverlay.Birim.Accent.Graphite" parent="">
+        <item name="colorPrimary">@color/birim_acc_graphite_primary</item>
+        <item name="colorOnPrimary">@color/birim_acc_graphite_on_primary</item>
+        <item name="colorPrimaryContainer">@color/birim_acc_graphite_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/birim_acc_graphite_on_primary_container</item>
+        <item name="colorSecondary">@color/birim_acc_graphite_secondary</item>
+        <item name="colorSecondaryContainer">@color/birim_acc_graphite_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/birim_acc_graphite_on_primary_container</item>
+        <item name="birim_brandColor">@color/birim_acc_graphite_brand</item>
+        <item name="birim_brandColor2">@color/birim_acc_graphite_brand_2</item>
+        <item name="birim_brandColorLight">@color/birim_acc_graphite_brand_light</item>
+        <item name="birim_onBrand">@color/birim_acc_graphite_on_brand</item>
+        <item name="birim_glassTint">@color/birim_acc_graphite_glass_tint</item>
+        <item name="birim_chartBarInactive">@color/birim_acc_graphite_bar_inactive</item>
+        <item name="birim_blob1">@color/birim_acc_graphite_blob_1</item>
+        <item name="birim_blob2">@color/birim_acc_graphite_blob_2</item>
+        <item name="birim_blob3">@color/birim_acc_graphite_blob_3</item>
+        <item name="birim_blob4">@color/birim_acc_graphite_blob_4</item>
+        <item name="birim_bgTop">@color/birim_acc_graphite_bg_top</item>
+        <item name="birim_bgMid">@color/birim_acc_graphite_bg_mid</item>
+        <item name="birim_bgBottom">@color/birim_acc_graphite_bg_bottom</item>
+    </style>
+
+    <!-- ===================== Surface overlays (plain modes) ===================== -->
+    <!-- Pure black: OLED black window, solid near-black cards with a hairline edge, no blobs -->
+    <style name="ThemeOverlay.Birim.Surface.Black" parent="">
+        <item name="android:windowBackground">@color/birim_sb_window</item>
+        <item name="android:colorBackground">@color/birim_sb_window</item>
+        <item name="colorOnBackground">@color/birim_sb_on_surface</item>
+        <item name="colorSurface">@color/birim_sb_surface</item>
+        <item name="colorOnSurface">@color/birim_sb_on_surface</item>
+        <item name="colorSurfaceVariant">@color/birim_sb_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/birim_sb_on_surface_variant</item>
+        <item name="colorOutline">@color/birim_sb_outline</item>
+        <item name="colorOutlineVariant">@color/birim_sb_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/birim_sb_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/birim_sb_container_low</item>
+        <item name="colorSurfaceContainer">@color/birim_sb_container</item>
+        <item name="colorSurfaceContainerHigh">@color/birim_sb_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/birim_sb_container_highest</item>
+        <item name="colorSurfaceInverse">@color/birim_sb_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/birim_sb_inverse_on_surface</item>
+        <item name="birim_glassFill">@color/birim_sb_card</item>
+        <item name="birim_glassFillStrong">@color/birim_sb_card_strong</item>
+        <item name="birim_glassStroke">@color/birim_sb_stroke</item>
+        <item name="birim_glassSheen">@color/birim_no_blob</item>
+        <item name="birim_glassDialog">@color/birim_sb_dialog</item>
+        <item name="birim_glassPressed">@color/birim_sb_pressed</item>
+        <item name="birim_glassField">@color/birim_sb_field</item>
+        <item name="birim_textMuted">@color/birim_sb_text_muted</item>
+        <item name="birim_chartTrack">@color/birim_sb_chart_track</item>
+        <item name="birim_blob1">@color/birim_no_blob</item>
+        <item name="birim_blob2">@color/birim_no_blob</item>
+        <item name="birim_blob3">@color/birim_no_blob</item>
+        <item name="birim_blob4">@color/birim_no_blob</item>
+        <item name="birim_bgTop">@color/birim_sb_window</item>
+        <item name="birim_bgMid">@color/birim_sb_window</item>
+        <item name="birim_bgBottom">@color/birim_sb_window</item>
+        <item name="birim_showGlassBlobs">false</item>
+    </style>
+
+    <!-- Pure white: white window, solid light-gray cards with a hairline edge, no blobs -->
+    <style name="ThemeOverlay.Birim.Surface.White" parent="">
+        <item name="android:windowBackground">@color/birim_sw_window</item>
+        <item name="android:colorBackground">@color/birim_sw_window</item>
+        <item name="colorOnBackground">@color/birim_sw_on_surface</item>
+        <item name="colorSurface">@color/birim_sw_surface</item>
+        <item name="colorOnSurface">@color/birim_sw_on_surface</item>
+        <item name="colorSurfaceVariant">@color/birim_sw_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/birim_sw_on_surface_variant</item>
+        <item name="colorOutline">@color/birim_sw_outline</item>
+        <item name="colorOutlineVariant">@color/birim_sw_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/birim_sw_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/birim_sw_container_low</item>
+        <item name="colorSurfaceContainer">@color/birim_sw_container</item>
+        <item name="colorSurfaceContainerHigh">@color/birim_sw_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/birim_sw_container_highest</item>
+        <item name="colorSurfaceInverse">@color/birim_sw_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/birim_sw_inverse_on_surface</item>
+        <item name="birim_glassFill">@color/birim_sw_card</item>
+        <item name="birim_glassFillStrong">@color/birim_sw_card_strong</item>
+        <item name="birim_glassStroke">@color/birim_sw_stroke</item>
+        <item name="birim_glassSheen">@color/birim_no_blob</item>
+        <item name="birim_glassDialog">@color/birim_sw_dialog</item>
+        <item name="birim_glassPressed">@color/birim_sw_pressed</item>
+        <item name="birim_glassField">@color/birim_sw_field</item>
+        <item name="birim_textMuted">@color/birim_sw_text_muted</item>
+        <item name="birim_chartTrack">@color/birim_sw_chart_track</item>
+        <item name="birim_blob1">@color/birim_no_blob</item>
+        <item name="birim_blob2">@color/birim_no_blob</item>
+        <item name="birim_blob3">@color/birim_no_blob</item>
+        <item name="birim_blob4">@color/birim_no_blob</item>
+        <item name="birim_bgTop">@color/birim_sw_window</item>
+        <item name="birim_bgMid">@color/birim_sw_window</item>
+        <item name="birim_bgBottom">@color/birim_sw_window</item>
+        <item name="birim_showGlassBlobs">false</item>
+    </style>
+
+    <!-- ===================== Text appearances (Inter) ===================== -->
+    <style name="TextAppearance.Birim.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Birim.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Birim.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Birim.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Birim.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Birim.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Birim.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Birim.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Birim.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Birim.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Birim.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Birim.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Birim.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Birim.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Birim.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <!-- ===================== Shapes ===================== -->
+    <style name="Birim.Shape.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="Birim.Shape.ExtraLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <style name="Birim.Shape.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Birim.Shape.Field" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <!-- ===================== Dialogs & sheets ===================== -->
+    <style name="Birim.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="alertDialogStyle">@style/Birim.Dialog.Surface</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Birim.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Birim.DialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Birim.DialogButton</item>
+    </style>
+
+    <style name="Birim.DialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">15sp</item>
+        <item name="rippleColor">?attr/birim_glassPressed</item>
+    </style>
+
+    <style name="Birim.Dialog.Surface" parent="MaterialAlertDialog.Material3">
+        <item name="backgroundTint">?attr/birim_glassDialog</item>
+        <item name="shapeAppearance">@style/Birim.Shape.ExtraLarge</item>
+    </style>
+
+    <style name="Birim.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Birim.BottomSheet.Modal</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Birim.BottomSheet.Modal" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">?attr/birim_glassDialog</item>
+        <item name="shapeAppearance">@style/Birim.Shape.ExtraLarge</item>
+    </style>
+
+    <!-- ===================== Cards (frosted glass / solid on the plain modes) ===================== -->
+    <style name="Birim.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/birim_glassFill</item>
+        <item name="cardCornerRadius">@dimen/birim_card_radius</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">?attr/birim_glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">?attr/birim_glassPressed</item>
+    </style>
+
+    <style name="Birim.Card.Strong">
+        <item name="cardBackgroundColor">?attr/birim_glassFillStrong</item>
+    </style>
+
+    <!-- ===================== Text fields ===================== -->
+    <style name="Birim.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">?attr/birim_glassField</item>
+        <item name="boxStrokeColor">@color/birim_input_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/birim_field_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/birim_field_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/birim_field_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/birim_field_radius</item>
+        <item name="hintTextColor">?attr/colorPrimary</item>
+        <item name="startIconTint">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="Birim.TextInput.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxBackgroundColor">?attr/birim_glassField</item>
+        <item name="boxStrokeColor">@color/birim_input_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/birim_field_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/birim_field_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/birim_field_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/birim_field_radius</item>
+        <item name="hintTextColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- ===================== Chips ===================== -->
+    <style name="Birim.Chip.Choice" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/birim_chip_glass_bg</item>
+        <item name="chipStrokeColor">@color/birim_chip_glass_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="shapeAppearance">@style/Birim.Shape.Pill</item>
+        <item name="android:textAppearance">@style/TextAppearance.Birim.LabelLarge</item>
+        <item name="android:textColor">@color/birim_chip_glass_text</item>
+        <item name="checkedIconTint">?attr/colorPrimary</item>
+        <item name="rippleColor">?attr/birim_glassPressed</item>
+    </style>
+
+    <!-- ===================== Buttons =====================
+         Inter SemiBold, sentence case, no letter spacing, pill corners, subtle ripple. -->
+    <style name="Birim.GlassButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">?attr/birim_glassFillStrong</item>
+        <item name="strokeColor">?attr/birim_glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+        <item name="rippleColor">?attr/birim_glassPressed</item>
+        <item name="shapeAppearance">@style/Birim.Shape.Pill</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Birim.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/birim_primary_button_bg</item>
+        <item name="android:textColor">?attr/birim_onBrand</item>
+        <item name="iconTint">?attr/birim_onBrand</item>
+        <item name="rippleColor">@color/birim_ripple_on_brand</item>
+        <item name="cornerRadius">27dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <!-- Quiet text button (e.g. "Cancel" under a primary button) -->
+    <style name="Birim.TextButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="rippleColor">?attr/birim_glassPressed</item>
+        <item name="shapeAppearance">@style/Birim.Shape.Pill</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- Small tinted pill, e.g. the "Pay" button in list rows -->
+    <style name="Birim.PillButton.Small" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">?attr/birim_glassTint</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+        <item name="shapeAppearance">@style/Birim.Shape.Pill</item>
+        <item name="android:minHeight">34dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="rippleColor">?attr/birim_glassPressed</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- Segment of a MaterialButtonToggleGroup (glass segmented control) -->
+    <style name="Birim.ToggleButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/birim_toggle_glass_bg</item>
+        <item name="strokeColor">?attr/birim_glassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/birim_toggle_glass_text</item>
+        <item name="rippleColor">?attr/birim_glassPressed</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- ===================== Toolbar ===================== -->
+    <style name="Birim.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="titleTextAppearance">@style/Birim.ToolbarTitle</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="contentInsetStart">@dimen/birim_screen_padding</item>
+    </style>
+
+    <style name="Birim.ToolbarTitle" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <!-- ===================== Bottom navigation ===================== -->
+    <style name="Birim.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/birim_glassTint</item>
+    </style>
+
+    <style name="Birim.NavLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- ===================== Text ===================== -->
+    <style name="Birim.SectionTitle" parent="">
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textColor">?attr/birim_textMuted</item>
+        <item name="android:layout_marginTop">26dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:layout_marginStart">6dp</item>
+    </style>
+
+    <style name="Birim.Title" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.Birim.HeadlineSmall</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Birim.CardTitle" parent="">
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Birim.Subtitle" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/birim_textMuted</item>
+    </style>
+
+    <style name="Birim.Body" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Birim.BigNumber" parent="">
+        <item name="android:textSize">@dimen/birim_text_big_number</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:letterSpacing">-0.03</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+    </style>
+</resources>

@@ -118,4 +118,6 @@
     <string name="lumio_mod_uyku_subtitle">Alarms, bedtime and sleep log</string>
     <string name="lumio_mod_gunler_title">Important Days</string>
     <string name="lumio_mod_gunler_subtitle">Birthdays, anniversaries and countdowns</string>
+    <string name="lumio_mod_birim_title">Unit Converter</string>
+    <string name="lumio_mod_birim_subtitle">Units, currency and a calculator</string>
 </resources>

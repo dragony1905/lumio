@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status bar icon: budget ring opening at the top with an up arrow. White only. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M16.226,2.937A10,10 0 1 1 7.774,2.937L9.042,5.656A7,7 0 1 0 14.958,5.656Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,2.2L16,6.4H13.25V15.5H10.75V6.4H8Z" />
+</vector>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tek izin: döviz kurlarını indirmek. Konum, rehber, depolama, bildirim yok. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application>
+
+        <activity
+            android:theme="@style/Theme.Birim"
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize|stateHidden">
+        </activity>
+
+        <activity
+            android:theme="@style/Theme.Birim"
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+    </application>
+</manifest>

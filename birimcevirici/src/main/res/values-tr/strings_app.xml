@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="birim_app_search">Ara</string>
+    <string name="birim_app_clear">Temizle</string>
+    <string name="birim_app_no_match">Aramana uyan bir şey yok</string>
+    <string name="birim_app_favorite_add">Sık kullanılanlara ekle</string>
+    <string name="birim_app_favorite_remove">Sık kullanılanlardan çıkar</string>
+    <string name="birim_app_copy">Sonucu kopyala</string>
+    <string name="birim_app_copied">Kopyalandı: %s</string>
+    <string name="birim_app_swap">Yer değiştir</string>
+
+    <string name="birim_cv_all_units">Tüm birimler</string>
+    <string name="birim_cv_all_hint">Bir birime dokununca ona çevrilir. Basılı tutunca değeri kopyalanır.</string>
+    <string name="birim_cv_pick_from">Şundan çevir</string>
+    <string name="birim_cv_pick_to">Şuna çevir</string>
+    <string name="birim_cv_formula">%1$s = %2$s</string>
+
+    <string name="birim_cu_refresh">Yenile</string>
+    <string name="birim_cu_others">Diğer para birimleri</string>
+    <string name="birim_cu_disclaimer">Kurlar bilgi amaçlı ortalama piyasa kurlarıdır. Bankalar ve döviz büroları kendi alış ve satış kurlarını kullanır.</string>
+    <string name="birim_cu_loading">Kurlar indiriliyor…</string>
+    <string name="birim_cu_refresh_done">Kurlar güncellendi</string>
+    <string name="birim_cu_refresh_failed">Kurlar indirilemedi. İnternet bağlantını kontrol et.</string>
+    <string name="birim_cu_pick_from">Şundan çevir</string>
+    <string name="birim_cu_pick_to">Şuna çevir</string>
+    <string name="birim_cu_no_rates">Henüz kur yok. İndirmek için Yenile\'ye dokun.</string>
+    <string name="birim_cu_no_rates_offline">İnternet yok. İnternete bağlanınca kurlar inecek.</string>
+    <string name="birim_cu_offline_using">Çevrimdışı · %s kurları kullanılıyor</string>
+    <string name="birim_cu_updated">%1$s kurları · %2$s</string>
+    <string name="birim_cu_need_rates">Döviz çevirmek için kurlar gerekli</string>
+    <string name="birim_cu_no_rates_long">Kurları indirmek için bir kez internete bağlan. Sonra döviz çevirme son kurlarla internetsiz de çalışır.</string>
+
+    <string name="birim_fv_favorites">Sık kullanılanlar</string>
+    <string name="birim_fv_recent">Son çeviriler</string>
+    <string name="birim_fv_clear_title">Son çeviriler silinsin mi?</string>
+    <string name="birim_fv_clear_message">Çeviri ve hesap makinesi geçmişin silinir. Sık kullanılanlar kalır.</string>
+    <string name="birim_fv_no_favorites">Çevir ya da Döviz ekranındaki yıldıza dokunarak bir çifti buraya ekleyebilirsin.</string>
+    <string name="birim_fv_no_recent">Yaptığın çeviriler burada görünecek.</string>
+
+    <string name="birim_calc_send_converter">Çeviriciye</string>
+    <string name="birim_calc_send_currency">Dövize</string>
+    <string name="birim_calc_history">Geçmiş</string>
+    <string name="birim_calc_backspace">Sil</string>
+    <string name="birim_calc_err_div0">Sıfıra bölünemez</string>
+    <string name="birim_calc_err_math">Tanımsız</string>
+    <string name="birim_calc_err_syntax">İşlemi kontrol et</string>
+    <string name="birim_calc_history_empty">Yaptığın hesaplar burada görünecek.</string>
+    <string name="birim_calc_history_clear">Geçmişi temizle</string>
+</resources>

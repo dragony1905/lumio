@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Keeps the keypad above the floating nav pill (system nav bar inset is added in code) -->
+    <dimen name="birim_calc_bottom_clearance">104dp</dimen>
+</resources>

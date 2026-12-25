@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cu_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:paddingBottom="@dimen/birim_nav_clearance">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Rate status: last update, source, refresh -->
+        <LinearLayout
+            android:id="@+id/cu_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/birim_screen_padding"
+            android:layout_marginEnd="@dimen/birim_screen_padding"
+            android:layout_marginTop="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/cu_status_icon"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/birim_ic_globe" />
+
+            <TextView
+                android:id="@+id/cu_status_text"
+                style="@style/birim_b_Muted"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/cu_refresh"
+                style="@style/cv_SmallPill"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:drawableStart="@drawable/birim_ic_refresh"
+                android:drawablePadding="6dp"
+                android:drawableTint="?attr/birim_brandColor"
+                android:text="@string/birim_cu_refresh"
+                android:textColor="?attr/birim_brandColor" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/birim_screen_padding"
+            android:paddingEnd="@dimen/birim_screen_padding">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- From -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cu_from_card"
+                        style="@style/Birim.Card"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/birim_glass_sheen"
+                            android:orientation="vertical"
+                            android:padding="18dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:id="@+id/cu_from_unit"
+                                    style="@style/cv_UnitPill"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content" />
+
+                                <View
+                                    android:layout_width="0dp"
+                                    android:layout_height="1dp"
+                                    android:layout_weight="1" />
+
+                                <ImageView
+                                    android:id="@+id/cu_star"
+                                    android:layout_width="40dp"
+                                    android:layout_height="40dp"
+                                    android:background="@drawable/birim_bg_round_glass"
+                                    android:contentDescription="@string/birim_app_favorite_add"
+                                    android:padding="10dp"
+                                    android:src="@drawable/birim_ic_star" />
+                            </LinearLayout>
+
+                            <EditText
+                                android:id="@+id/cu_input"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="10dp"
+                                android:background="@null"
+                                android:digits="0123456789.,"
+                                android:fontFamily="@font/inter_semibold"
+                                android:hint="0"
+                                android:imeOptions="actionDone"
+                                android:importantForAutofill="no"
+                                android:inputType="numberDecimal"
+                                android:maxLength="24"
+                                android:maxLines="1"
+                                android:paddingTop="2dp"
+                                android:paddingBottom="2dp"
+                                android:textColor="?attr/colorOnSurface"
+                                android:textColorHint="?attr/birim_textMuted"
+                                android:textSize="38sp" />
+
+                            <TextView
+                                android:id="@+id/cu_from_name"
+                                style="@style/birim_b_Muted"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <!-- To -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cu_to_card"
+                        style="@style/Birim.Card.Strong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/birim_glass_sheen"
+                            android:orientation="vertical"
+                            android:padding="18dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:id="@+id/cu_to_unit"
+                                    style="@style/cv_UnitPill"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content" />
+
+                                <View
+                                    android:layout_width="0dp"
+                                    android:layout_height="1dp"
+                                    android:layout_weight="1" />
+
+                                <ImageView
+                                    android:id="@+id/cu_copy"
+                                    android:layout_width="40dp"
+                                    android:layout_height="40dp"
+                                    android:background="@drawable/birim_bg_round_glass"
+                                    android:contentDescription="@string/birim_app_copy"
+                                    android:padding="10dp"
+                                    android:src="@drawable/birim_ic_copy" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/cu_result"
+                                android:layout_width="match_parent"
+                                android:layout_height="52dp"
+                                android:maxLines="1"
+                                android:gravity="center_vertical"
+                                android:layout_marginTop="10dp"
+                                android:fontFamily="@font/inter_bold"
+                                android:fontFeatureSettings="tnum"
+                                android:includeFontPadding="false"
+                                android:paddingTop="4dp"
+                                android:paddingBottom="4dp"
+                                android:textColor="?attr/birim_brandColor"
+                                android:textIsSelectable="false"
+                                android:textSize="38sp" />
+
+                            <TextView
+                                android:id="@+id/cu_to_name"
+                                style="@style/birim_b_Muted"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <!-- Swap button sits on the seam between the cards; vertical position set in code -->
+                <ImageView
+                    android:id="@+id/cu_swap"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_gravity="end|top"
+                    android:layout_marginEnd="22dp"
+                    android:background="@drawable/birim_bg_round_brand"
+                    android:contentDescription="@string/birim_app_swap"
+                    android:elevation="4dp"
+                    android:padding="12dp"
+                    android:src="@drawable/birim_ic_swap"
+                    android:tint="?attr/birim_onBrand" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/cu_formula"
+                style="@style/birim_b_Muted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="12dp"
+                android:fontFeatureSettings="tnum"
+                android:textSize="14sp" />
+
+            <!-- Quick values -->
+            <LinearLayout
+                android:id="@+id/cu_quick"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal" />
+
+            <TextView
+                style="@style/Birim.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/birim_cu_others" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Birim.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:id="@+id/cu_all"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                style="@style/birim_b_Muted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="10dp"
+                android:text="@string/birim_cu_disclaimer" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="birim_s_title">Ayarlar</string>
+    <string name="birim_s_section_appearance">Görünüm</string>
+    <string name="birim_s_section_general">Genel</string>
+    <string name="birim_s_accent">Renk</string>
+    <string name="birim_s_theme_note">Düz siyah keskin görünür ve OLED ekranlarda pil tasarrufu sağlar. Düz beyaz her şeyi temiz ve aydınlık tutar.</string>
+    <string name="birim_s_lang_system">Sistem</string>
+    <string name="birim_s_download_sub">En yeni APK, doğrudan GitHub\'dan</string>
+    <string name="birim_s_switch_on">Açık</string>
+    <string name="birim_s_switch_off">Kapalı</string>
+
+    <string name="birim_st_haptics">Dokunma titreşimi</string>
+    <string name="birim_st_haptics_sub">Tuşlara basınca hafif bir titreşim</string>
+    <string name="birim_st_language_note">“Sistem” telefonunun dilini kullanır. Sayılar o dilin ayırıcılarıyla gösterilir; ondalık için hem virgül hem nokta yazabilirsin.</string>
+    <string name="birim_st_section_numbers">Sayılar</string>
+    <string name="birim_st_decimals">Ondalık basamak</string>
+    <string name="birim_st_decimals_auto">Oto</string>
+    <string name="birim_st_grouping">Binlik ayırıcı</string>
+    <string name="birim_st_grouping_sub">Büyük sayıları 1.234.567 diye göster</string>
+    <string name="birim_st_sample">Örnek: %1$s · %2$s</string>
+    <string name="birim_st_section_currency">Döviz</string>
+    <string name="birim_st_home_currency">Ana para birimi</string>
+    <string name="birim_st_home_currency_sub">Döviz ekranında ilk sırada gösterilir</string>
+    <string name="birim_st_auto_rates">Kurları kendiliğinden güncelle</string>
+    <string name="birim_st_auto_rates_sub">12 saatten eski olduklarında</string>
+    <string name="birim_st_refresh_now">Kurları şimdi güncelle</string>
+    <string name="birim_st_last_update">Son indirme %1$s · %2$s</string>
+    <string name="birim_st_rates_note">Kurlar hesap gerektirmeyen ücretsiz kaynaklardan gelir: ExchangeRate-API (open.er-api.com); yedek olarak Frankfurter (Avrupa Merkez Bankası) ve currency-api. İnternet yokken son indirilen kurlar kullanılır.</string>
+    <string name="birim_st_section_data">Veriler</string>
+    <string name="birim_st_clear_history">Son çevirileri temizle</string>
+    <string name="birim_st_clear_all">Sık kullanılanları ve geçmişi sil</string>
+    <string name="birim_st_clear_all_title">Kaydedilen her şey silinsin mi?</string>
+    <string name="birim_st_clear_all_message">Sık kullanılanlar, son çeviriler, hesap makinesi geçmişi ve son seçilen birimler silinir. Ayarlar ve indirilen kurlar kalır.</string>
+    <string name="birim_st_cleared">Temizlendi</string>
+    <string name="birim_st_data_note">Her şey yalnızca bu telefonda saklanır.</string>
+    <string name="birim_st_privacy">Hesap yok, reklam yok, takip yok. Tek izin internet; yalnızca döviz kurlarını indirmek için kullanılır.</string>
+</resources>

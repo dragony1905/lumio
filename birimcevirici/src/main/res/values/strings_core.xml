@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="birim_app_name">Unit Converter</string>
+    <string name="birim_action_settings">Settings</string>
+    <string name="birim_action_add">Add</string>
+
+    <string name="birim_tab_convert">Convert</string>
+    <string name="birim_tab_currency">Currency</string>
+    <string name="birim_tab_calc">Calculator</string>
+    <string name="birim_tab_favorites">Saved</string>
+    <string name="birim_tab_convert_title">Convert</string>
+    <string name="birim_tab_currency_title">Currency</string>
+    <string name="birim_tab_calc_title">Calculator</string>
+    <string name="birim_tab_favorites_title">Saved</string>
+</resources>

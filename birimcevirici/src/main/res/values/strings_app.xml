@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="birim_app_search">Search</string>
+    <string name="birim_app_clear">Clear</string>
+    <string name="birim_app_no_match">Nothing matches your search</string>
+    <string name="birim_app_favorite_add">Add to favorites</string>
+    <string name="birim_app_favorite_remove">Remove from favorites</string>
+    <string name="birim_app_copy">Copy result</string>
+    <string name="birim_app_copied">Copied: %s</string>
+    <string name="birim_app_swap">Swap</string>
+
+    <string name="birim_cv_all_units">All units</string>
+    <string name="birim_cv_all_hint">Tap a unit to convert to it. Touch and hold to copy its value.</string>
+    <string name="birim_cv_pick_from">Convert from</string>
+    <string name="birim_cv_pick_to">Convert to</string>
+    <string name="birim_cv_formula">%1$s = %2$s</string>
+
+    <string name="birim_cu_refresh">Refresh</string>
+    <string name="birim_cu_others">Other currencies</string>
+    <string name="birim_cu_disclaimer">Rates are mid-market reference rates for information. Banks and exchange offices use their own buy and sell rates.</string>
+    <string name="birim_cu_loading">Downloading rates…</string>
+    <string name="birim_cu_refresh_done">Rates updated</string>
+    <string name="birim_cu_refresh_failed">Couldn\'t download rates. Check your internet connection.</string>
+    <string name="birim_cu_pick_from">Convert from</string>
+    <string name="birim_cu_pick_to">Convert to</string>
+    <string name="birim_cu_no_rates">No rates yet. Tap Refresh to download them.</string>
+    <string name="birim_cu_no_rates_offline">No internet. Rates will download once you\'re online.</string>
+    <string name="birim_cu_offline_using">Offline · using rates from %s</string>
+    <string name="birim_cu_updated">Rates of %1$s · %2$s</string>
+    <string name="birim_cu_need_rates">Rates are needed to convert currencies</string>
+    <string name="birim_cu_no_rates_long">Connect to the internet once to download exchange rates. After that, currency conversion also works offline with the last rates.</string>
+
+    <string name="birim_fv_favorites">Favorites</string>
+    <string name="birim_fv_recent">Recent conversions</string>
+    <string name="birim_fv_clear_title">Clear recent conversions?</string>
+    <string name="birim_fv_clear_message">Your conversion and calculator history will be removed. Favorites stay.</string>
+    <string name="birim_fv_no_favorites">Tap the star on the Convert or Currency screen to keep a pair here.</string>
+    <string name="birim_fv_no_recent">Your conversions will show up here.</string>
+
+    <string name="birim_calc_send_converter">To converter</string>
+    <string name="birim_calc_send_currency">To currency</string>
+    <string name="birim_calc_history">History</string>
+    <string name="birim_calc_backspace">Delete</string>
+    <string name="birim_calc_err_div0">Can\'t divide by zero</string>
+    <string name="birim_calc_err_math">Not defined</string>
+    <string name="birim_calc_err_syntax">Check the expression</string>
+    <string name="birim_calc_history_empty">Your calculations will show up here.</string>
+    <string name="birim_calc_history_clear">Clear history</string>
+</resources>

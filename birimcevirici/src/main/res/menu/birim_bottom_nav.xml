@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_convert"
+        android:icon="@drawable/birim_ic_nav_convert"
+        android:title="@string/birim_tab_convert" />
+    <item
+        android:id="@+id/nav_currency"
+        android:icon="@drawable/birim_ic_nav_currency"
+        android:title="@string/birim_tab_currency" />
+    <item
+        android:id="@+id/nav_calc"
+        android:icon="@drawable/birim_ic_nav_calc"
+        android:title="@string/birim_tab_calc" />
+    <item
+        android:id="@+id/nav_favorites"
+        android:icon="@drawable/birim_ic_nav_favorites"
+        android:title="@string/birim_tab_favorites" />
+</menu>

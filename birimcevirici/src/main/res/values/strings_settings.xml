@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="birim_s_title">Settings</string>
+    <string name="birim_s_section_appearance">Appearance</string>
+    <string name="birim_s_section_general">General</string>
+    <string name="birim_s_accent">Color</string>
+    <string name="birim_s_theme_note">Pure black looks sharp and saves battery on OLED screens. Pure white keeps everything clean and bright.</string>
+    <string name="birim_s_lang_system">System</string>
+    <string name="birim_s_download_sub">The newest APK, straight from GitHub</string>
+    <string name="birim_s_switch_on">On</string>
+    <string name="birim_s_switch_off">Off</string>
+
+    <string name="birim_st_haptics">Haptic feedback</string>
+    <string name="birim_st_haptics_sub">A light tap when you press keys</string>
+    <string name="birim_st_language_note">“System” uses your phone\'s language. Numbers use that language\'s separators; you can type both a comma and a dot as the decimal mark.</string>
+    <string name="birim_st_section_numbers">Numbers</string>
+    <string name="birim_st_decimals">Decimal places</string>
+    <string name="birim_st_decimals_auto">Auto</string>
+    <string name="birim_st_grouping">Thousands separator</string>
+    <string name="birim_st_grouping_sub">Show large numbers as 1,234,567</string>
+    <string name="birim_st_sample">Example: %1$s · %2$s</string>
+    <string name="birim_st_section_currency">Currency</string>
+    <string name="birim_st_home_currency">Home currency</string>
+    <string name="birim_st_home_currency_sub">Shown first on the Currency screen</string>
+    <string name="birim_st_auto_rates">Update rates automatically</string>
+    <string name="birim_st_auto_rates_sub">When they\'re older than 12 hours</string>
+    <string name="birim_st_refresh_now">Update rates now</string>
+    <string name="birim_st_last_update">Last downloaded %1$s · %2$s</string>
+    <string name="birim_st_rates_note">Rates come from free sources that need no account: ExchangeRate-API (open.er-api.com), with Frankfurter (European Central Bank) and currency-api as backups. Without internet the last downloaded rates are used.</string>
+    <string name="birim_st_section_data">Data</string>
+    <string name="birim_st_clear_history">Clear recent conversions</string>
+    <string name="birim_st_clear_all">Delete favorites and history</string>
+    <string name="birim_st_clear_all_title">Delete everything saved?</string>
+    <string name="birim_st_clear_all_message">Favorites, recent conversions, calculator history and last used units will be removed. Settings and downloaded rates stay.</string>
+    <string name="birim_st_cleared">Cleared</string>
+    <string name="birim_st_data_note">Everything is stored only on this phone.</string>
+    <string name="birim_st_privacy">No account, no ads, no tracking. The only permission is internet, used only to download exchange rates.</string>
+</resources>

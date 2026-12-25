@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="birim_b_back">Geri</string>
+    <string name="birim_b_cancel">Vazgeç</string>
+    <string name="birim_b_delete">Sil</string>
+    <string name="birim_b_save">Kaydet</string>
+    <string name="birim_b_no_app">Bunu açacak bir uygulama bulunamadı</string>
+    <string name="birim_b_settings_title">Ayarlar</string>
+    <string name="birim_b_set_language">Dil</string>
+    <string name="birim_b_lang_system">Telefonun dili</string>
+    <string name="birim_b_lang_tr">Türkçe</string>
+    <string name="birim_b_lang_en">English</string>
+    <string name="birim_b_set_about">Hakkında</string>
+    <string name="birim_b_version">Sürüm %s</string>
+    <string name="birim_b_download">En son sürümü indir</string>
+    <string name="birim_b_github">GitHub\'da kaynak kodu</string>
+</resources>
