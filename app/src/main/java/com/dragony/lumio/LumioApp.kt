@@ -32,6 +32,7 @@ class LumioApp : Application() {
         initSafely("notlar") { com.dragony.notlar.NotlarModule.init(this) }
         initSafely("butce") { com.dragony.butcetakibi.ButceModule.init(this) }
         initSafely("uyku") { com.dragony.uykualarm.UykuModule.init(this) }
+        initSafely("gunler") { com.dragony.onemligunler.GunModule.init(this) }
         // Keep the shared ORBİT account session fresh; runs in the background, errors ignored
         initSafely("account") { LumioAccount.refreshIfNeeded(this) }
     }

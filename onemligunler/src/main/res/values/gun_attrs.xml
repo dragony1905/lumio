@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gun theme attributes. Set by Theme.Gun and changed by the ThemeOverlay.Gun.* overlays. -->
+<resources>
+    <attr name="gun_glassFill" format="color|reference" />
+    <attr name="gun_glassStroke" format="color|reference" />
+    <attr name="gun_glassSheen" format="color|reference" />
+    <attr name="gun_glassPressed" format="color|reference" />
+    <attr name="gun_trackFill" format="color|reference" />
+    <attr name="gun_thumbFill" format="color|reference" />
+    <attr name="gun_textPrimary" format="color|reference" />
+    <attr name="gun_textMuted" format="color|reference" />
+    <attr name="gun_accent" format="color|reference" />
+    <attr name="gun_accent2" format="color|reference" />
+    <attr name="gun_blob1" format="color|reference" />
+    <attr name="gun_blob2" format="color|reference" />
+    <attr name="gun_blob3" format="color|reference" />
+    <attr name="gun_blob4" format="color|reference" />
+    <attr name="gun_showBlobs" format="boolean" />
+</resources>

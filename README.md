@@ -21,7 +21,7 @@
   <a href="https://github.com/dragony1905/lumio/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/dragony1905/lumio/build.yml?branch=main&style=flat-square&label=derleme" alt="Derleme durumu"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/Kotlin-Material%203-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin · Material 3">
-  <img src="https://img.shields.io/badge/mod%C3%BCl-12-DB2777?style=flat-square" alt="12 modül">
+  <img src="https://img.shields.io/badge/mod%C3%BCl-13-DB2777?style=flat-square" alt="13 modül">
 </p>
 
 <p align="center">
@@ -53,6 +53,7 @@ Lumio'yu açınca buzlu cam kartlardan oluşan bir ana ekran karşılar. İstedi
 | 📊 **Bütçe Takibi** | Gelir ve giderlerini kaydet, kategorilere aylık limit koy, grafiklerle gör. |
 | ⏱️ **Odak Zamanlayıcı** | Pomodoro oturumları, molalar ve odak istatistikleri. |
 | 📝 **Notlar** | Notlar, kontrol listeleri ve hatırlatmalı görevler. |
+| 🎁 **Önemli Günler** | Doğum günleri, yıl dönümleri ve geri sayımlar; gününden önce hatırlatma. |
 | 🌙 **Uyku ve Alarm** | Alarmlar (kilit ekranında da çalar), yatma saati hatırlatması ve uyku günlüğü. |
 
 ### 🪐 ORBİT
@@ -202,7 +203,7 @@ gradle assembleTamDebug        # LumioTam.apk
 
 <br>
 
-**Lumio** bundles twelve apps in one APK: **ORBİT**, **Medicine Reminder**, **Water Tracker**, **Sleep and Alarm**, **Emergency Kit**, **Bill Tracker**, **Budget**, **Buzzly**, **Shopping List**, **Focus Timer**, **Notes** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
+**Lumio** bundles thirteen apps in one APK: **Important Days**, **ORBİT**, **Medicine Reminder**, **Water Tracker**, **Sleep and Alarm**, **Emergency Kit**, **Bill Tracker**, **Budget**, **Buzzly**, **Shopping List**, **Focus Timer**, **Notes** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
 
 **[⬇️ Download Lumio.apk](https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk)** (recommended) · [LumioTam.apk](https://github.com/dragony1905/lumio/releases/latest/download/LumioTam.apk) (Full) · [All releases](https://github.com/dragony1905/lumio/releases/latest) · Android 8.0+ · free · no ads
 

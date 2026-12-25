@@ -151,6 +151,16 @@ object Modules {
             open = { ctx -> Intent(ctx, com.dragony.notlar.ui.MainActivity::class.java) },
         ),
         LumioModule(
+            id = "gunler",
+            title = R.string.lumio_mod_gunler_title,
+            subtitle = R.string.lumio_mod_gunler_subtitle,
+            icon = R.drawable.lumio_ic_gift,
+            gradientStart = 0xFFEC4899.toInt(),
+            gradientEnd = 0xFFA855F7.toInt(),
+            category = LumioCategory.TOOLS,
+            open = { ctx -> Intent(ctx, com.dragony.onemligunler.ui.MainActivity::class.java) },
+        ),
+        LumioModule(
             id = "booster",
             title = R.string.lumio_mod_booster_title,
             subtitle = R.string.lumio_mod_booster_subtitle,

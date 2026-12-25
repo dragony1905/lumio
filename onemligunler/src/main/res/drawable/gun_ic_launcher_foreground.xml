@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Calendar page with two binding tabs and a heart; kept inside the 66dp safe circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- page: frosted glass fill with a bold white outline -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M41,37H67A9,9 0,0 1,76 46V68A9,9 0,0 1,67 77H41A9,9 0,0 1,32 68V46A9,9 0,0 1,41 37Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round" />
+    <!-- header band -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M41,37H67A9,9 0,0 1,76 46V50H32V46A9,9 0,0 1,41 37Z" />
+    <!-- binding tabs -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M42,32.5A2.5,2.5 0,0 1,47 32.5V41A2.5,2.5 0,0 1,42 41Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M61,32.5A2.5,2.5 0,0 1,66 32.5V41A2.5,2.5 0,0 1,61 41Z" />
+    <!-- heart -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,71.18C51.54,68.72 44.16,64.62 44.16,59.7C44.16,56.42 46.62,54.78 49.08,54.78C51.54,54.78 53.18,56.42 54,58.06C54.82,56.42 56.46,54.78 58.92,54.78C61.38,54.78 63.84,56.42 63.84,59.7C63.84,64.62 56.46,68.72 54,71.18Z" />
+</vector>

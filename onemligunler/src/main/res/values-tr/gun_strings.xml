@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gun_title">Önemli Günler</string>
+    <string name="gun_back">Geri</string>
+    <string name="gun_selected">%1$s, seçili</string>
+    <string name="gun_settings">Ayarlar</string>
+    <string name="gun_add">Gün ekle</string>
+    <string name="gun_on">Açık</string>
+    <string name="gun_off">Kapalı</string>
+
+    <string name="gun_kind_birthday">Doğum günü</string>
+    <string name="gun_kind_anniversary">Yıldönümü</string>
+    <string name="gun_kind_memorial">Anma</string>
+    <string name="gun_kind_holiday">Özel gün</string>
+    <string name="gun_kind_other">Diğer</string>
+
+    <string name="gun_today">Bugün</string>
+    <string name="gun_tomorrow">Yarın</string>
+    <string name="gun_yesterday">Dün</string>
+    <string name="gun_past">Geçti</string>
+    <plurals name="gun_in_days">
+        <item quantity="one">%d gün sonra</item>
+        <item quantity="other">%d gün sonra</item>
+    </plurals>
+    <plurals name="gun_days_ago">
+        <item quantity="one">%d gün önce</item>
+        <item quantity="other">%d gün önce</item>
+    </plurals>
+    <plurals name="gun_days_unit">
+        <item quantity="one">gün</item>
+        <item quantity="other">gün</item>
+    </plurals>
+    <plurals name="gun_years">
+        <item quantity="one">%d. yıl</item>
+        <item quantity="other">%d. yıl</item>
+    </plurals>
+    <string name="gun_turns">%d yaşına giriyor</string>
+    <string name="gun_age_now">%d yaşında</string>
+    <string name="gun_rule_nth">%3$s ayının %1$d. %2$s günü</string>
+    <string name="gun_rule_last">%2$s ayının son %1$s günü</string>
+
+    <string name="gun_next_up">Sıradaki</string>
+    <string name="gun_today_celebrate">Bugün!</string>
+    <string name="gun_filter_all">Tümü</string>
+    <string name="gun_filter_birthdays">Doğum günleri</string>
+    <string name="gun_filter_anniversaries">Yıldönümleri</string>
+    <string name="gun_filter_other">Diğer</string>
+    <string name="gun_section_today">Bugün</string>
+    <string name="gun_section_week">Bu hafta</string>
+    <string name="gun_section_month">Bu ay</string>
+    <string name="gun_section_later">Daha sonra</string>
+    <string name="gun_section_past">Geçenler</string>
+    <string name="gun_search_hint">Ara</string>
+    <string name="gun_empty_title">Henüz gün yok</string>
+    <string name="gun_empty_text">Unutmak istemediğin doğum günlerini, yıldönümlerini ve diğer günleri ekle. Her birinden önce hatırlatma gelir.</string>
+    <string name="gun_empty_add">İlk günü ekle</string>
+    <string name="gun_empty_presets">Türkiye\'deki özel günleri ekle</string>
+    <string name="gun_empty_filter">Burada henüz bir şey yok</string>
+    <string name="gun_presets_added">%d özel gün eklendi</string>
+    <string name="gun_count_summary">%1$d önemli gün · bu ay %2$d</string>
+    <string name="gun_change_date">Sabit tarih kullan</string>
+    <string name="gun_greet_share_title">Kutlama mesajı paylaş</string>
+    <string name="gun_age_line">%1$s · şu an %2$d</string>
+    <string name="gun_notif_banner">Hatırlatma almak için bildirimleri aç</string>
+    <string name="gun_notif_banner_action">Aç</string>
+    <string name="gun_deleted">Silindi</string>
+    <string name="gun_undo">Geri al</string>
+    <string name="gun_card_desc">%1$s, %2$s, %3$s</string>
+
+    <string name="gun_new_day">Yeni gün</string>
+    <string name="gun_edit_day">Günü düzenle</string>
+    <string name="gun_save">Kaydet</string>
+    <string name="gun_saved">Kaydedildi</string>
+    <string name="gun_name_hint">Ad, ör. Annem</string>
+    <string name="gun_section_kind">Tür</string>
+    <string name="gun_section_date">Tarih</string>
+    <string name="gun_day_hint">Gün</string>
+    <string name="gun_month">Ay</string>
+    <string name="gun_year_hint">Yıl (isteğe bağlı)</string>
+    <string name="gun_year_hint_required">Yıl</string>
+    <string name="gun_repeat_yearly">Her yıl tekrarla</string>
+    <string name="gun_repeat_yearly_sub">Sınav gibi tek seferlik bir tarih için kapat</string>
+    <string name="gun_section_presets">Hazır günler</string>
+    <string name="gun_section_reminders">Hatırlat</string>
+    <string name="gun_reminder_0">Aynı gün</string>
+    <string name="gun_reminder_1">1 gün önce</string>
+    <string name="gun_reminder_2">2 gün önce</string>
+    <string name="gun_reminder_3">3 gün önce</string>
+    <string name="gun_reminder_7">1 hafta önce</string>
+    <string name="gun_reminder_14">2 hafta önce</string>
+    <string name="gun_reminder_30">1 ay önce</string>
+    <string name="gun_reminder_time">Hatırlatma saati: %1$s. Ayarlar\'dan değiştirebilirsin.</string>
+    <string name="gun_section_note">Not</string>
+    <string name="gun_note_hint">Hediye fikirleri, gönderilecek mesaj…</string>
+    <string name="gun_share">Kutlama mesajı paylaş</string>
+    <string name="gun_delete">Sil</string>
+    <string name="gun_delete_title">Bu gün silinsin mi?</string>
+    <string name="gun_delete_message">%1$s ve hatırlatmaları silinecek.</string>
+    <string name="gun_cancel">Vazgeç</string>
+    <string name="gun_err_name">Bir ad yaz</string>
+    <string name="gun_err_date">Geçerli bir tarih seç</string>
+    <string name="gun_err_year">Tek seferlik tarih için yılı yaz</string>
+    <string name="gun_err_future_birth">Bu doğum günü gelecekte</string>
+    <string name="gun_preview_next">%1$s · %2$s</string>
+    <string name="gun_fixed_rule">Her yıl %1$s</string>
+    <string name="gun_chip_selected_desc">%1$s, açık</string>
+
+    <string name="gun_greet_birthday">İyi ki doğdun %1$s! 🎂 Nice mutlu, sağlıklı yıllara.</string>
+    <string name="gun_greet_birthday_age">İyi ki doğdun %1$s! 🎂 %2$d yaşın kutlu olsun, nice mutlu yıllara.</string>
+    <string name="gun_greet_anniversary">Yıldönümümüz kutlu olsun! 💞 %1$s</string>
+    <string name="gun_greet_other">%1$s kutlu olsun! 🎉</string>
+
+    <string name="gun_p_newyear">Yılbaşı</string>
+    <string name="gun_p_valentine">Sevgililer Günü</string>
+    <string name="gun_p_women">Dünya Kadınlar Günü</string>
+    <string name="gun_p_apr23">23 Nisan Ulusal Egemenlik ve Çocuk Bayramı</string>
+    <string name="gun_p_labour">1 Mayıs Emek ve Dayanışma Günü</string>
+    <string name="gun_p_may19">19 Mayıs Gençlik ve Spor Bayramı</string>
+    <string name="gun_p_mother">Anneler Günü</string>
+    <string name="gun_p_father">Babalar Günü</string>
+    <string name="gun_p_jul15">15 Temmuz Demokrasi ve Millî Birlik Günü</string>
+    <string name="gun_p_aug30">30 Ağustos Zafer Bayramı</string>
+    <string name="gun_p_oct29">29 Ekim Cumhuriyet Bayramı</string>
+    <string name="gun_p_nov10">10 Kasım Atatürk\'ü Anma Günü</string>
+    <string name="gun_p_teacher">Öğretmenler Günü</string>
+
+    <string name="gun_channel">Hatırlatmalar</string>
+    <string name="gun_channel_desc">Doğum günü, yıldönümü ve diğer özel günlerden önce</string>
+</resources>

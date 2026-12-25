@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar ekranı (SettingsActivity). gun_set_lang_tr / gun_set_lang_en çevrilmez, yalnızca values/ içinde. -->
+<resources>
+    <string name="gun_set_title">Ayarlar</string>
+
+    <string name="gun_set_section_appearance">Görünüm</string>
+    <string name="gun_set_theme_system">Sistem</string>
+    <string name="gun_set_theme_light">Açık</string>
+    <string name="gun_set_theme_dark">Koyu</string>
+    <string name="gun_set_theme_black">Düz siyah</string>
+    <string name="gun_set_theme_white">Düz beyaz</string>
+    <string name="gun_set_accent">Renk</string>
+    <string name="gun_set_accent_ocean">Okyanus</string>
+    <string name="gun_set_accent_teal">Turkuaz</string>
+    <string name="gun_set_accent_lavender">Lavanta</string>
+    <string name="gun_set_accent_rose">Gül</string>
+    <string name="gun_set_accent_sunset">Gün batımı</string>
+
+    <string name="gun_set_section_reminders">Hatırlatmalar</string>
+    <string name="gun_set_remind_time">Hatırlatma saati</string>
+    <string name="gun_set_remind_time_sub">Tüm hatırlatmalar bu saatte gelir</string>
+    <string name="gun_set_test">Deneme bildirimi gönder</string>
+    <string name="gun_set_test_sub">En yakın günün hatırlatmasını önceden gör</string>
+    <string name="gun_set_test_none">Önce bir gün ekle</string>
+    <string name="gun_set_test_sent">Gönderildi</string>
+    <string name="gun_set_time_title">Hatırlatma saati</string>
+    <string name="gun_set_time_message">Bir saat seç ya da kendin yaz.</string>
+    <string name="gun_set_time_hour">Saat</string>
+    <string name="gun_set_time_minute">Dakika</string>
+    <string name="gun_set_time_hour_hint">00</string>
+    <string name="gun_set_time_minute_hint">00</string>
+    <string name="gun_set_time_invalid">00:00 ile 23:59 arasında geçerli bir saat gir</string>
+    <string name="gun_set_save">Kaydet</string>
+
+    <string name="gun_set_section_notifications">Bildirimler</string>
+    <string name="gun_set_notifications">Bildirim ayarları</string>
+    <string name="gun_set_notifications_sub">Ses, titreşim ve kilit ekranı</string>
+
+    <string name="gun_set_section_language">Dil</string>
+    <string name="gun_set_lang_system">Sistem</string>
+
+    <string name="gun_set_section_data">Veriler</string>
+    <string name="gun_set_backup">Yedekle</string>
+    <string name="gun_set_backup_sub">Tüm günlerini bir dosyaya kaydet</string>
+    <string name="gun_set_backup_done">Yedek kaydedildi</string>
+    <string name="gun_set_backup_failed">Yedek kaydedilemedi</string>
+    <string name="gun_set_restore">Yedekten geri yükle</string>
+    <string name="gun_set_restore_sub">Yedek dosyasındaki günleri ekle</string>
+    <string name="gun_set_restore_done">%1$d gün eklendi</string>
+    <string name="gun_set_restore_invalid">Bu geçerli bir yedek dosyası değil</string>
+    <string name="gun_set_restore_failed">Dosya okunamadı</string>
+    <string name="gun_set_reset">Tüm günleri sil</string>
+    <string name="gun_set_reset_title">Tüm günler silinsin mi?</string>
+    <string name="gun_set_reset_message">Tüm günler ve hatırlatmaları silinecek. Bu işlem geri alınamaz.</string>
+    <string name="gun_set_cancel">Vazgeç</string>
+    <string name="gun_set_delete">Sil</string>
+    <string name="gun_set_reset_done">Tüm günler silindi</string>
+    <string name="gun_set_data_local">Tüm veriler sadece bu telefonda kalır. İnternet izni yok.</string>
+
+    <string name="gun_set_section_about">Hakkında</string>
+    <string name="gun_set_version">Sürüm</string>
+    <string name="gun_set_source">GitHub\'da kaynak kod</string>
+    <string name="gun_set_source_sub">Ücretsiz ve açık kaynak</string>
+    <string name="gun_set_open_failed">Bu ekran açılamadı</string>
+</resources>

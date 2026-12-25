@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Gun (Focus) theme. Light/dark comes from values / values-night colors. At runtime
+         GunTheme.apply() adds one accent overlay (ThemeOverlay.Gun.Ocean ...) and, for the plain
+         modes, ThemeOverlay.Gun.Black / .White. -->
+    <style name="Theme.Gun" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gun_acc_ocean</item>
+        <item name="colorOnPrimary">@color/gun_white</item>
+        <item name="colorSecondary">@color/gun_acc_ocean_2</item>
+        <item name="colorOnSecondary">@color/gun_white</item>
+        <item name="android:colorBackground">@color/gun_surface</item>
+        <item name="colorSurface">@color/gun_surface</item>
+        <item name="colorOnSurface">@color/gun_on_surface</item>
+        <item name="colorOnBackground">@color/gun_on_surface</item>
+        <item name="android:textColorPrimary">@color/gun_text_primary</item>
+        <item name="android:textColorSecondary">@color/gun_text_muted</item>
+        <item name="android:textColorHint">@color/gun_text_muted</item>
+
+        <item name="gun_glassFill">@color/gun_glass_fill</item>
+        <item name="gun_glassStroke">@color/gun_glass_stroke</item>
+        <item name="gun_glassSheen">@color/gun_glass_sheen</item>
+        <item name="gun_glassPressed">@color/gun_glass_pressed</item>
+        <item name="gun_trackFill">@color/gun_track_fill</item>
+        <item name="gun_thumbFill">@color/gun_thumb_fill</item>
+        <item name="gun_textPrimary">@color/gun_text_primary</item>
+        <item name="gun_textMuted">@color/gun_text_muted</item>
+        <item name="gun_accent">@color/gun_acc_ocean</item>
+        <item name="gun_accent2">@color/gun_acc_ocean_2</item>
+        <item name="gun_blob1">@color/gun_acc_ocean_blob_1</item>
+        <item name="gun_blob2">@color/gun_acc_ocean_blob_2</item>
+        <item name="gun_blob3">@color/gun_acc_ocean_blob_3</item>
+        <item name="gun_blob4">@color/gun_acc_ocean_blob_4</item>
+        <item name="gun_showBlobs">true</item>
+
+        <!-- Inter everywhere -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+
+        <!-- Edge-to-edge: soft gradient window, transparent system bars -->
+        <item name="android:windowBackground">@drawable/gun_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/gun_light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/gun_light_bars</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+    </style>
+
+    <!-- ===================== Accent overlays ===================== -->
+    <style name="ThemeOverlay.Gun.Ocean" parent="">
+        <item name="colorPrimary">@color/gun_acc_ocean</item>
+        <item name="colorOnPrimary">@color/gun_white</item>
+        <item name="colorSecondary">@color/gun_acc_ocean_2</item>
+        <item name="gun_accent">@color/gun_acc_ocean</item>
+        <item name="gun_accent2">@color/gun_acc_ocean_2</item>
+        <item name="gun_blob1">@color/gun_acc_ocean_blob_1</item>
+        <item name="gun_blob2">@color/gun_acc_ocean_blob_2</item>
+        <item name="gun_blob3">@color/gun_acc_ocean_blob_3</item>
+        <item name="gun_blob4">@color/gun_acc_ocean_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Gun.Teal" parent="">
+        <item name="colorPrimary">@color/gun_acc_teal</item>
+        <item name="colorOnPrimary">@color/gun_white</item>
+        <item name="colorSecondary">@color/gun_acc_teal_2</item>
+        <item name="gun_accent">@color/gun_acc_teal</item>
+        <item name="gun_accent2">@color/gun_acc_teal_2</item>
+        <item name="gun_blob1">@color/gun_acc_teal_blob_1</item>
+        <item name="gun_blob2">@color/gun_acc_teal_blob_2</item>
+        <item name="gun_blob3">@color/gun_acc_teal_blob_3</item>
+        <item name="gun_blob4">@color/gun_acc_teal_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Gun.Lavender" parent="">
+        <item name="colorPrimary">@color/gun_acc_lavender</item>
+        <item name="colorOnPrimary">@color/gun_white</item>
+        <item name="colorSecondary">@color/gun_acc_lavender_2</item>
+        <item name="gun_accent">@color/gun_acc_lavender</item>
+        <item name="gun_accent2">@color/gun_acc_lavender_2</item>
+        <item name="gun_blob1">@color/gun_acc_lavender_blob_1</item>
+        <item name="gun_blob2">@color/gun_acc_lavender_blob_2</item>
+        <item name="gun_blob3">@color/gun_acc_lavender_blob_3</item>
+        <item name="gun_blob4">@color/gun_acc_lavender_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Gun.Rose" parent="">
+        <item name="colorPrimary">@color/gun_acc_rose</item>
+        <item name="colorOnPrimary">@color/gun_white</item>
+        <item name="colorSecondary">@color/gun_acc_rose_2</item>
+        <item name="gun_accent">@color/gun_acc_rose</item>
+        <item name="gun_accent2">@color/gun_acc_rose_2</item>
+        <item name="gun_blob1">@color/gun_acc_rose_blob_1</item>
+        <item name="gun_blob2">@color/gun_acc_rose_blob_2</item>
+        <item name="gun_blob3">@color/gun_acc_rose_blob_3</item>
+        <item name="gun_blob4">@color/gun_acc_rose_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Gun.Sunset" parent="">
+        <item name="colorPrimary">@color/gun_acc_sunset</item>
+        <item name="colorOnPrimary">@color/gun_white</item>
+        <item name="colorSecondary">@color/gun_acc_sunset_2</item>
+        <item name="gun_accent">@color/gun_acc_sunset</item>
+        <item name="gun_accent2">@color/gun_acc_sunset_2</item>
+        <item name="gun_blob1">@color/gun_acc_sunset_blob_1</item>
+        <item name="gun_blob2">@color/gun_acc_sunset_blob_2</item>
+        <item name="gun_blob3">@color/gun_acc_sunset_blob_3</item>
+        <item name="gun_blob4">@color/gun_acc_sunset_blob_4</item>
+    </style>
+
+    <!-- Pure black: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Gun.Black" parent="">
+        <item name="android:windowBackground">@color/gun_plain_black_window</item>
+        <item name="android:colorBackground">@color/gun_plain_black_window</item>
+        <item name="colorSurface">@color/gun_plain_black_window</item>
+        <item name="colorOnSurface">@color/gun_plain_black_text</item>
+        <item name="colorOnBackground">@color/gun_plain_black_text</item>
+        <item name="android:textColorPrimary">@color/gun_plain_black_text</item>
+        <item name="android:textColorSecondary">@color/gun_plain_black_muted</item>
+        <item name="android:textColorHint">@color/gun_plain_black_muted</item>
+        <item name="gun_glassFill">@color/gun_plain_black_card</item>
+        <item name="gun_glassStroke">@color/gun_plain_black_stroke</item>
+        <item name="gun_glassSheen">@color/gun_transparent</item>
+        <item name="gun_glassPressed">@color/gun_plain_black_pressed</item>
+        <item name="gun_trackFill">@color/gun_plain_black_track</item>
+        <item name="gun_thumbFill">@color/gun_plain_black_thumb</item>
+        <item name="gun_textPrimary">@color/gun_plain_black_text</item>
+        <item name="gun_textMuted">@color/gun_plain_black_muted</item>
+        <item name="gun_blob1">@color/gun_transparent</item>
+        <item name="gun_blob2">@color/gun_transparent</item>
+        <item name="gun_blob3">@color/gun_transparent</item>
+        <item name="gun_blob4">@color/gun_transparent</item>
+        <item name="gun_showBlobs">false</item>
+    </style>
+
+    <!-- Pure white: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Gun.White" parent="">
+        <item name="android:windowBackground">@color/gun_plain_white_window</item>
+        <item name="android:colorBackground">@color/gun_plain_white_window</item>
+        <item name="colorSurface">@color/gun_plain_white_window</item>
+        <item name="colorOnSurface">@color/gun_plain_white_text</item>
+        <item name="colorOnBackground">@color/gun_plain_white_text</item>
+        <item name="android:textColorPrimary">@color/gun_plain_white_text</item>
+        <item name="android:textColorSecondary">@color/gun_plain_white_muted</item>
+        <item name="android:textColorHint">@color/gun_plain_white_muted</item>
+        <item name="gun_glassFill">@color/gun_plain_white_card</item>
+        <item name="gun_glassStroke">@color/gun_plain_white_stroke</item>
+        <item name="gun_glassSheen">@color/gun_transparent</item>
+        <item name="gun_glassPressed">@color/gun_plain_white_pressed</item>
+        <item name="gun_trackFill">@color/gun_plain_white_track</item>
+        <item name="gun_thumbFill">@color/gun_plain_white_thumb</item>
+        <item name="gun_textPrimary">@color/gun_plain_white_text</item>
+        <item name="gun_textMuted">@color/gun_plain_white_muted</item>
+        <item name="gun_blob1">@color/gun_transparent</item>
+        <item name="gun_blob2">@color/gun_transparent</item>
+        <item name="gun_blob3">@color/gun_transparent</item>
+        <item name="gun_blob4">@color/gun_transparent</item>
+        <item name="gun_showBlobs">false</item>
+    </style>
+
+    <!-- ===================== Text styles (Inter) ===================== -->
+    <style name="Gun.Text" parent="">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">?attr/gun_textPrimary</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="Gun.Text.LargeTitle">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="Gun.Text.Section">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">?attr/gun_textMuted</item>
+    </style>
+    <style name="Gun.Text.Title">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="Gun.Text.Body">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Gun.Text.Muted">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/gun_textMuted</item>
+    </style>
+    <style name="Gun.Text.Counter">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <!-- Glass card container; the background is set from code (GunGlass.card) -->
+    <style name="Gun.Card" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">18dp</item>
+    </style>
+
+</resources>
