@@ -10,13 +10,17 @@ tap_text() {
   python3 - "$1" $OUT/ui_last.xml <<'PY' > /tmp/xy.txt
 import sys,re
 pat=re.compile(sys.argv[1],re.I); s=open(sys.argv[2],encoding='utf-8',errors='ignore').read()
-for m in re.finditer(r'<node [^>]*>',s):
-    n=m.group(0)
-    t=re.search(r' text="([^"]*)"',n); d=re.search(r'content-desc="([^"]*)"',n)
-    if (t and pat.search(t.group(1))) or (d and pat.search(d.group(1))):
-        b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',n)
-        if b:
-            x1,y1,x2,y2=map(int,b.groups()); print((x1+x2)//2,(y1+y2)//2); break
+nodes=re.findall(r'<node [^>]*>',s)
+def pick(attr):
+    for n in nodes:
+        t=re.search(' '+attr+r'="([^"]*)"',n)
+        if t and pat.search(t.group(1)):
+            b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',n)
+            if b:
+                x1,y1,x2,y2=map(int,b.groups()); return f"{(x1+x2)//2} {(y1+y2)//2}"
+# önce görünen yazı, sonra açıklama (önizleme düğmesine dokunmamak için)
+r=pick('text') or pick('content-desc')
+if r: print(r)
 PY
   if [ -s /tmp/xy.txt ]; then adb shell input tap $(cat /tmp/xy.txt); log "dokunuldu: $1 $(cat /tmp/xy.txt)"; return 0; fi
   log "bulunamadı: $1"; return 1
