@@ -75,6 +75,7 @@ dependencies {
     implementation project(':birimcevirici')
     implementation project(':qrokuyucu')
     implementation project(':gunluk')
+    implementation project(':aliskanlik')
 
     // Sign in with Google (Credential Manager) for the shared ORBİT account
     implementation 'androidx.credentials:credentials:1.3.0'

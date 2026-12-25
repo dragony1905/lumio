@@ -21,7 +21,7 @@
   <a href="https://github.com/dragony1905/lumio/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/dragony1905/lumio/build.yml?branch=main&style=flat-square&label=derleme" alt="Derleme durumu"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/Kotlin-Material%203-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin · Material 3">
-  <img src="https://img.shields.io/badge/mod%C3%BCl-16-DB2777?style=flat-square" alt="16 modül">
+  <img src="https://img.shields.io/badge/mod%C3%BCl-17-DB2777?style=flat-square" alt="17 modül">
 </p>
 
 <p align="center">
@@ -56,6 +56,7 @@ Lumio'yu açınca buzlu cam kartlardan oluşan bir ana ekran karşılar. İstedi
 | 🎁 **Önemli Günler** | Doğum günleri, yıl dönümleri ve geri sayımlar; gününden önce hatırlatma. |
 | 🔳 **QR Okuyucu** | QR kod ve barkod okuma, galeriden okuma, QR kod oluşturma ve geçmiş. |
 | 🔁 **Birim Çevirici** | Uzunluk, ağırlık, sıcaklık gibi birimler, döviz kurları ve hesap makinesi. |
+| ✅ **Alışkanlık Takibi** | Günlük alışkanlıklar, seriler, takvim ısı haritası ve bildirimden "Yapıldı" / "30 dk sonra" ile hatırlatmalar. |
 | 📔 **Günlük** | Her günün ruh hali ve notları, takvim ve istatistik, isteğe bağlı PIN / parmak izi kilidi ve akşam hatırlatması. Kilit yalnızca Günlük'e uygulanır. |
 | 🌙 **Uyku ve Alarm** | Alarmlar (kilit ekranında da çalar), yatma saati hatırlatması ve uyku günlüğü. |
 
@@ -149,7 +150,7 @@ Tema ve dil ayarı **Ayarlar**'dadır ve **bütün modüllerde** aynı anda geç
 
 | İzin | Neden |
 |---|---|
-| Bildirim göstermek | İlaç, son kullanma, fatura, su, odak, not ve günlük hatırlatmaları için |
+| Bildirim göstermek | İlaç, son kullanma, fatura, su, odak, not, günlük ve alışkanlık hatırlatmaları için |
 | Tam zamanlı alarm | İlaç hatırlatmasının tam saatinde gelmesi için |
 | Açılışta başlat | Telefon yeniden başlayınca hatırlatmaları tekrar kurmak için |
 | Titreşim | Hatırlatmalarda ve Buzzly'nin kişiye özel titreşimleri için |
@@ -207,7 +208,7 @@ gradle assembleTamDebug        # LumioTam.apk
 
 <br>
 
-**Lumio** bundles sixteen apps in one APK: **Journal**, **Important Days**, **Unit Converter**, **QR Scanner**, **ORBİT**, **Medicine Reminder**, **Water Tracker**, **Sleep and Alarm**, **Emergency Kit**, **Bill Tracker**, **Budget**, **Buzzly**, **Shopping List**, **Focus Timer**, **Notes** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
+**Lumio** bundles seventeen apps in one APK: **Habit Tracker**, **Journal**, **Important Days**, **Unit Converter**, **QR Scanner**, **ORBİT**, **Medicine Reminder**, **Water Tracker**, **Sleep and Alarm**, **Emergency Kit**, **Bill Tracker**, **Budget**, **Buzzly**, **Shopping List**, **Focus Timer**, **Notes** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
 
 **[⬇️ Download Lumio.apk](https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk)** (recommended) · [LumioTam.apk](https://github.com/dragony1905/lumio/releases/latest/download/LumioTam.apk) (Full) · [All releases](https://github.com/dragony1905/lumio/releases/latest) · Android 8.0+ · free · no ads
 
@@ -271,7 +272,7 @@ This module helps you prepare; it does not replace official guidance (AFAD in Tu
 
 | Permission | Why |
 |---|---|
-| Notifications | Medicine, expiry, bill, water, focus, note and journal reminders |
+| Notifications | Medicine, expiry, bill, water, focus, note, journal and habit reminders |
 | Exact alarms | Medicine reminders at the exact time |
 | Start at boot | Re-arm reminders after a restart |
 | Vibrate | Reminders and Buzzly's custom vibrations |

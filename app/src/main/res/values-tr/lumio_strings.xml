@@ -119,4 +119,6 @@
     <string name="lumio_mod_qr_subtitle">QR kod okuma ve oluşturma</string>
     <string name="lumio_mod_gunluk_title">Günlük</string>
     <string name="lumio_mod_gunluk_subtitle">Günlük ruh hali ve notlar, kilitli</string>
+    <string name="lumio_mod_habit_title">Alışkanlık Takibi</string>
+    <string name="lumio_mod_habit_subtitle">Günlük alışkanlıklar, seriler ve hatırlatmalar</string>
 </resources>

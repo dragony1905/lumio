@@ -91,6 +91,16 @@ object Modules {
             open = { ctx -> Intent(ctx, com.dragony.gunluk.ui.MainActivity::class.java) },
         ),
         LumioModule(
+            id = "habit",
+            title = R.string.lumio_mod_habit_title,
+            subtitle = R.string.lumio_mod_habit_subtitle,
+            icon = R.drawable.lumio_ic_check,
+            gradientStart = 0xFF10B981.toInt(),
+            gradientEnd = 0xFF84CC16.toInt(),
+            category = LumioCategory.HEALTH,
+            open = { ctx -> Intent(ctx, com.dragony.aliskanliktakibi.ui.MainActivity::class.java) },
+        ),
+        LumioModule(
             id = "deprem",
             title = R.string.lumio_mod_deprem_title,
             subtitle = R.string.lumio_mod_deprem_subtitle,
