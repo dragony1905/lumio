@@ -151,6 +151,16 @@ object Modules {
             open = { ctx -> Intent(ctx, com.dragony.butcetakibi.ui.MainActivity::class.java) },
         ),
         LumioModule(
+            id = "arac",
+            title = R.string.lumio_mod_arac_title,
+            subtitle = R.string.lumio_mod_arac_subtitle,
+            icon = R.drawable.lumio_ic_car,
+            gradientStart = 0xFF0EA5E9.toInt(),
+            gradientEnd = 0xFF1E3A8A.toInt(),
+            category = LumioCategory.MONEY,
+            open = { ctx -> Intent(ctx, com.dragony.aracbakim.ui.MainActivity::class.java) },
+        ),
+        LumioModule(
             id = "odak",
             title = R.string.lumio_mod_odak_title,
             subtitle = R.string.lumio_mod_odak_subtitle,

@@ -126,4 +126,6 @@
     <string name="lumio_mod_gunluk_subtitle">Daily mood and notes, with a lock</string>
     <string name="lumio_mod_habit_title">Habit Tracker</string>
     <string name="lumio_mod_habit_subtitle">Daily habits, streaks and reminders</string>
+    <string name="lumio_mod_arac_title">Car Care</string>
+    <string name="lumio_mod_arac_subtitle">Service, fuel and costs, by date and km</string>
 </resources>
