@@ -141,6 +141,16 @@ object Modules {
             open = { ctx -> Intent(ctx, com.dragony.alisverislistesi.ui.MainActivity::class.java) },
         ),
         LumioModule(
+            id = "tarif",
+            title = R.string.lumio_mod_tarif_title,
+            subtitle = R.string.lumio_mod_tarif_subtitle,
+            icon = R.drawable.lumio_ic_chef,
+            gradientStart = 0xFFF97316.toInt(),
+            gradientEnd = 0xFFEF4444.toInt(),
+            category = LumioCategory.TOOLS,
+            open = { ctx -> Intent(ctx, com.dragony.tarifdefteri.ui.MainActivity::class.java) },
+        ),
+        LumioModule(
             id = "butce",
             title = R.string.lumio_mod_butce_title,
             subtitle = R.string.lumio_mod_butce_subtitle,

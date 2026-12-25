@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tarif ekle / düzenle (EditRecipeActivity) -->
+<resources>
+    <string name="tarif_edit_new">Yeni tarif</string>
+    <string name="tarif_edit_heading_edit">Tarifi düzenle</string>
+
+    <!-- Fotoğraf -->
+    <string name="tarif_edit_photo_add">Fotoğraf ekle (isteğe bağlı)</string>
+    <string name="tarif_edit_photo_preparing">Hazırlanıyor…</string>
+    <string name="tarif_edit_photo_change">Değiştir</string>
+    <string name="tarif_edit_photo_remove">Fotoğrafı kaldır</string>
+    <string name="tarif_edit_photo_cd">Tarif fotoğrafı. Fotoğraf seçmek için dokun.</string>
+    <string name="tarif_edit_photo_failed">Bu fotoğraf açılamadı</string>
+
+    <!-- Ad -->
+    <string name="tarif_edit_section_title">Ad</string>
+    <string name="tarif_edit_title_hint">Tarifin adı, ör. Mercimek Çorbası</string>
+    <string name="tarif_edit_err_title">Tarife bir ad ver</string>
+
+    <!-- Porsiyon ve süre -->
+    <string name="tarif_edit_section_numbers">Porsiyon ve süre</string>
+    <string name="tarif_edit_unit_people">kişi</string>
+    <string name="tarif_edit_unit_min">dk</string>
+    <string name="tarif_edit_total_fmt">Toplam %1$s</string>
+    <string name="tarif_edit_total_none">Süreler isteğe bağlı</string>
+    <string name="tarif_edit_servings_note">Boş bırakırsan 4 kişilik sayılır</string>
+    <string name="tarif_edit_row_servings">Porsiyon:</string>
+    <string name="tarif_edit_row_prep">Hazırlık:</string>
+    <string name="tarif_edit_row_cook">Pişirme:</string>
+    <string name="tarif_edit_row_switch_cd">Dakikalar %1$s süresine yazılır. Değiştirmek için dokun.</string>
+    <string name="tarif_edit_preset_minutes_cd">%1$d dakika</string>
+
+    <!-- Malzemeler -->
+    <string name="tarif_edit_ing_hint">2 su bardağı un\n1 adet yumurta\nSosu için:\n1 yemek kaşığı salça</string>
+    <string name="tarif_edit_ing_help">Her satıra bir malzeme. Grup başlığı için satırı iki nokta (:) ile bitir.</string>
+    <string name="tarif_edit_ing_preview_title">Şöyle anlaşıldı:</string>
+    <plurals name="tarif_edit_scalable_count">
+        <item quantity="one">%d tanesinde miktar var (porsiyona göre değişir)</item>
+        <item quantity="other">%d tanesinde miktar var (porsiyona göre değişir)</item>
+    </plurals>
+
+    <!-- Adımlar -->
+    <string name="tarif_edit_steps_hint">Mercimeği yıka.\nSoğanı tereyağında kavur.\nSuyu ekle, 25 dakika pişir.</string>
+    <string name="tarif_edit_steps_help">Her satıra bir adım. Süre yazarsan (ör. 15 dakika) pişirirken zamanlayıcı çıkar.</string>
+    <plurals name="tarif_edit_timer_count">
+        <item quantity="one">%d adımda zamanlayıcı</item>
+        <item quantity="other">%d adımda zamanlayıcı</item>
+    </plurals>
+
+    <!-- Notlar -->
+    <string name="tarif_edit_notes_hint">Püf noktası, kaynak, kimden öğrendin…</string>
+
+    <!-- Sil / çık -->
+    <string name="tarif_edit_delete">Tarifi sil</string>
+    <string name="tarif_edit_delete_title">Tarif silinsin mi?</string>
+    <string name="tarif_edit_delete_message">“%1$s” ve fotoğrafı bu telefondan silinecek. Bu geri alınamaz.</string>
+    <string name="tarif_edit_discard_title">Değişiklikler kaydedilmedi</string>
+    <string name="tarif_edit_discard_message">Şimdi çıkarsan yaptığın değişiklikler kaybolur.</string>
+    <string name="tarif_edit_discard_confirm">Çık</string>
+</resources>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar ekranı (SettingsActivity). tarif_set_lang_tr / tarif_set_lang_en çevrilmez, yalnızca values/ içinde. -->
+<resources>
+    <string name="tarif_set_title">Ayarlar</string>
+
+    <string name="tarif_set_section_appearance">Görünüm</string>
+    <string name="tarif_set_theme_system">Sistem</string>
+    <string name="tarif_set_theme_light">Açık</string>
+    <string name="tarif_set_theme_dark">Koyu</string>
+    <string name="tarif_set_theme_black">Düz siyah</string>
+    <string name="tarif_set_theme_white">Düz beyaz</string>
+    <string name="tarif_set_accent">Renk</string>
+    <string name="tarif_set_accent_ocean">Okyanus</string>
+    <string name="tarif_set_accent_teal">Turkuaz</string>
+    <string name="tarif_set_accent_lavender">Lavanta</string>
+    <string name="tarif_set_accent_rose">Gül</string>
+    <string name="tarif_set_accent_sunset">Gün batımı</string>
+
+    <string name="tarif_set_section_cook">Pişirme modu</string>
+    <string name="tarif_set_keep_screen">Ekranı açık tut</string>
+    <string name="tarif_set_keep_screen_sub">Yemek yaparken ekran kararmaz, kilitlenmez</string>
+    <string name="tarif_set_big_text">Büyük yazı</string>
+    <string name="tarif_set_big_text_sub">Adımlar iri harflerle gösterilir, uzaktan da rahat okunur</string>
+
+    <string name="tarif_set_section_shopping">Alışveriş listesi</string>
+    <string name="tarif_set_skip_pantry">Su ve tuzu işaretleme</string>
+    <string name="tarif_set_skip_pantry_sub">Alışveriş listesine aktarırken su, tuz gibi temel malzemeler işaretsiz gelir</string>
+    <string name="tarif_set_shop_info">Alışveriş Listesi uygulamasıyla çalışır</string>
+    <string name="tarif_set_shop_info_sub">Malzemeleri paylaş, ardından Alışveriş Listesi uygulamasında “Metinden ekle”ye dokunarak hepsini tek seferde ekle.</string>
+
+    <string name="tarif_set_section_language">Dil</string>
+    <string name="tarif_set_lang_system">Sistem</string>
+
+    <string name="tarif_set_section_data">Veriler</string>
+    <string name="tarif_set_backup">Yedekle</string>
+    <string name="tarif_set_backup_sub">Tüm tariflerini fotoğraflarıyla birlikte bir dosyaya kaydet</string>
+    <string name="tarif_set_backup_done">Yedek kaydedildi</string>
+    <string name="tarif_set_backup_failed">Yedek kaydedilemedi</string>
+    <string name="tarif_set_restore">Yedekten geri yükle</string>
+    <string name="tarif_set_restore_sub">Yedek dosyasındaki tarifleri ekler; defterde olanlar güncellenir</string>
+    <plurals name="tarif_set_restore_done">
+        <item quantity="one">%d tarif geri yüklendi</item>
+        <item quantity="other">%d tarif geri yüklendi</item>
+    </plurals>
+    <string name="tarif_set_restore_invalid">Bu geçerli bir yedek dosyası değil</string>
+    <string name="tarif_set_restore_failed">Dosya okunamadı</string>
+    <string name="tarif_set_samples">Hazır tarifleri geri yükle</string>
+    <string name="tarif_set_samples_sub">Sildiğin hazır tarifleri deftere geri ekler</string>
+    <plurals name="tarif_set_samples_done">
+        <item quantity="one">%d tarif eklendi</item>
+        <item quantity="other">%d tarif eklendi</item>
+    </plurals>
+    <string name="tarif_set_samples_none">Hazır tariflerin hepsi zaten defterde</string>
+    <string name="tarif_set_reset">Tüm tarifleri sil</string>
+    <string name="tarif_set_reset_title">Tüm tarifler silinsin mi?</string>
+    <string name="tarif_set_reset_message">Tüm tarifler ve fotoğrafları silinecek. Bu işlem geri alınamaz.</string>
+    <string name="tarif_set_cancel">Vazgeç</string>
+    <string name="tarif_set_delete">Sil</string>
+    <string name="tarif_set_reset_done">Tüm tarifler silindi</string>
+    <plurals name="tarif_set_storage_recipes">
+        <item quantity="one">%d tarif</item>
+        <item quantity="other">%d tarif</item>
+    </plurals>
+    <plurals name="tarif_set_storage_photos">
+        <item quantity="one">%d fotoğraf</item>
+        <item quantity="other">%d fotoğraf</item>
+    </plurals>
+
+    <string name="tarif_set_section_about">Hakkında</string>
+    <string name="tarif_set_version">Sürüm</string>
+    <string name="tarif_set_source">Kaynak kod</string>
+    <string name="tarif_set_source_sub">GitHub\'da ücretsiz ve açık kaynak</string>
+    <string name="tarif_set_data_local">Veriler sadece bu telefonda saklanır; internet izni yok.</string>
+    <string name="tarif_set_open_failed">Bu ekran açılamadı</string>
+</resources>

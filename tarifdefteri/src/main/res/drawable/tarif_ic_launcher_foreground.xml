@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Open recipe book with a wooden spoon on a frosted glass disc; kept inside the 66dp safe circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- frosted glass disc -->
+    <path
+        android:fillColor="#1FFFFFFF"
+        android:pathData="M54,85a31,31 0,1 0,0 -62a31,31 0,1 0,0 62z"
+        android:strokeColor="#40FFFFFF"
+        android:strokeWidth="1" />
+    <!-- glass sheen on the disc -->
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M27,48C29,33 40,24 54,24C68,24 79,33 81,48C70,42 38,42 27,48Z" />
+    <group
+        android:pivotX="54"
+        android:pivotY="56"
+        android:scaleX="1.08"
+        android:scaleY="1.08">
+    <!-- spoon, tilted, tucked behind the book -->
+    <group
+        android:pivotX="56"
+        android:pivotY="42"
+        android:rotation="-35">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M56,42L56,48.5"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#E6FFFFFF"
+            android:pathData="M56,28a5,6.8 0,1 0,0 13.6a5,6.8 0,1 0,0 -13.6z" />
+    </group>
+    <!-- left page -->
+    <path
+        android:fillColor="#59FFFFFF"
+        android:pathData="M54,49C48,45 40,44 31,45.5V74C40,72.5 48,73.5 54,77.5Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.4"
+        android:strokeLineJoin="round" />
+    <!-- right page -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M54,49C60,45 68,44 77,45.5V74C68,72.5 60,73.5 54,77.5Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.4"
+        android:strokeLineJoin="round" />
+    <!-- text lines, left page -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,53.5C40,53.2 44.5,53.8 49,55.5M36,59.5C40,59.2 44.5,59.8 49,61.5M36,65.5C39,65.3 41.5,65.6 44,66.4"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round" />
+    <!-- small heart on the right page -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M65.5,67.5C64,66 59.5,63.5 59.5,60.5C59.5,58.5 61,57.5 62.5,57.5C64,57.5 65,58.5 65.5,59.5C66,58.5 67,57.5 68.5,57.5C70,57.5 71.5,58.5 71.5,60.5C71.5,63.5 67,66 65.5,67.5Z" />
+    </group>
+</vector>

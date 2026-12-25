@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings screen (SettingsActivity). Turkish: values-tr/tarif_settings_strings.xml -->
+<resources>
+    <string name="tarif_set_title">Settings</string>
+
+    <string name="tarif_set_section_appearance">Appearance</string>
+    <string name="tarif_set_theme_system">System</string>
+    <string name="tarif_set_theme_light">Light</string>
+    <string name="tarif_set_theme_dark">Dark</string>
+    <string name="tarif_set_theme_black">Pure black</string>
+    <string name="tarif_set_theme_white">Pure white</string>
+    <string name="tarif_set_accent">Accent color</string>
+    <string name="tarif_set_accent_ocean">Ocean</string>
+    <string name="tarif_set_accent_teal">Teal</string>
+    <string name="tarif_set_accent_lavender">Lavender</string>
+    <string name="tarif_set_accent_rose">Rose</string>
+    <string name="tarif_set_accent_sunset">Sunset</string>
+
+    <string name="tarif_set_section_cook">Cook mode</string>
+    <string name="tarif_set_keep_screen">Keep the screen on</string>
+    <string name="tarif_set_keep_screen_sub">The screen won\'t dim or lock while you cook</string>
+    <string name="tarif_set_big_text">Large text</string>
+    <string name="tarif_set_big_text_sub">Steps are shown in extra large letters, easy to read from a distance</string>
+
+    <string name="tarif_set_section_shopping">Shopping list</string>
+    <string name="tarif_set_skip_pantry">Don\'t tick water and salt</string>
+    <string name="tarif_set_skip_pantry_sub">When you send ingredients to the shopping list, basics like water and salt start unticked</string>
+    <string name="tarif_set_shop_info">Works with the Shopping List app</string>
+    <string name="tarif_set_shop_info_sub">Share the ingredients, then in the Shopping List app tap “Add from text” to add them all at once.</string>
+
+    <string name="tarif_set_section_language">Language</string>
+    <string name="tarif_set_lang_system">System</string>
+    <string name="tarif_set_lang_tr" translatable="false">Türkçe</string>
+    <string name="tarif_set_lang_en" translatable="false">English</string>
+
+    <string name="tarif_set_section_data">Data</string>
+    <string name="tarif_set_backup">Back up</string>
+    <string name="tarif_set_backup_sub">Save all your recipes and their photos to a file</string>
+    <string name="tarif_set_backup_done">Backup saved</string>
+    <string name="tarif_set_backup_failed">Couldn\'t save the backup</string>
+    <string name="tarif_set_restore">Restore from backup</string>
+    <string name="tarif_set_restore_sub">Adds the recipes in a backup file; ones already in the book are updated</string>
+    <plurals name="tarif_set_restore_done">
+        <item quantity="one">%d recipe restored</item>
+        <item quantity="other">%d recipes restored</item>
+    </plurals>
+    <string name="tarif_set_restore_invalid">Not a valid backup file</string>
+    <string name="tarif_set_restore_failed">Couldn\'t read the file</string>
+    <string name="tarif_set_samples">Restore ready-made recipes</string>
+    <string name="tarif_set_samples_sub">Brings back the ready-made recipes you deleted</string>
+    <plurals name="tarif_set_samples_done">
+        <item quantity="one">%d recipe added</item>
+        <item quantity="other">%d recipes added</item>
+    </plurals>
+    <string name="tarif_set_samples_none">All the ready-made recipes are already in your book</string>
+    <string name="tarif_set_reset">Delete all recipes</string>
+    <string name="tarif_set_reset_title">Delete all recipes?</string>
+    <string name="tarif_set_reset_message">All recipes and their photos will be deleted. This can\'t be undone.</string>
+    <string name="tarif_set_cancel">Cancel</string>
+    <string name="tarif_set_delete">Delete</string>
+    <string name="tarif_set_reset_done">All recipes deleted</string>
+    <plurals name="tarif_set_storage_recipes">
+        <item quantity="one">%d recipe</item>
+        <item quantity="other">%d recipes</item>
+    </plurals>
+    <plurals name="tarif_set_storage_photos">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+
+    <string name="tarif_set_section_about">About</string>
+    <string name="tarif_set_version">Version</string>
+    <string name="tarif_set_source">Source code on GitHub</string>
+    <string name="tarif_set_source_sub">Free and open source</string>
+    <string name="tarif_set_data_local">Your data is stored only on this phone; the app has no internet permission.</string>
+    <string name="tarif_set_open_failed">Couldn\'t open this screen</string>
+</resources>

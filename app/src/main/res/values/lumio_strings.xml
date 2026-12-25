@@ -128,4 +128,6 @@
     <string name="lumio_mod_habit_subtitle">Daily habits, streaks and reminders</string>
     <string name="lumio_mod_arac_title">Car Care</string>
     <string name="lumio_mod_arac_subtitle">Service, fuel and costs, by date and km</string>
+    <string name="lumio_mod_tarif_title">Recipe Book</string>
+    <string name="lumio_mod_tarif_subtitle">Recipes, cooking mode and shopping</string>
 </resources>

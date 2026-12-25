@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ana ekran (MainActivity) metinleri. -->
+<resources>
+    <plurals name="tarif_main_fav_count">
+        <item quantity="one">%d favori</item>
+        <item quantity="other">%d favori</item>
+    </plurals>
+    <string name="tarif_main_search_hint">Tarif veya malzeme ara</string>
+    <string name="tarif_main_search_clear">Aramayı temizle</string>
+    <string name="tarif_main_recent">Son pişirilenler</string>
+    <string name="tarif_main_all">Tüm tarifler</string>
+    <string name="tarif_main_sort">Sırala</string>
+    <string name="tarif_main_sort_recent">Son değişen</string>
+    <string name="tarif_main_sort_name">A\'dan Z\'ye</string>
+    <string name="tarif_main_sort_time">Süre (kısa önce)</string>
+    <string name="tarif_main_sort_desc">Sıralama: %1$s</string>
+    <string name="tarif_main_no_match">Burada tarif yok</string>
+    <string name="tarif_main_no_match_hint">Başka bir kelime ya da filtre dene.</string>
+    <string name="tarif_main_empty_title">Henüz tarif yok</string>
+    <string name="tarif_main_empty_text">Tariflerini buraya yaz; malzemeler porsiyona göre kendiliğinden hesaplanır.</string>
+    <string name="tarif_main_empty_add">İlk tarifini ekle</string>
+    <string name="tarif_main_empty_restore">Hazır tarifleri geri yükle</string>
+    <plurals name="tarif_main_restored">
+        <item quantity="one">%d tarif geri yüklendi</item>
+        <item quantity="other">%d tarif geri yüklendi</item>
+    </plurals>
+    <string name="tarif_main_restored_none">Hazır tarifler zaten defterinde</string>
+    <string name="tarif_main_fav_add">Favorilere ekle</string>
+    <string name="tarif_main_card_desc">%1$s. %2$s</string>
+    <string name="tarif_main_card_desc_fav">%1$s. %2$s. Favori</string>
+    <string name="tarif_main_share_failed">Paylaşacak uygulama bulunamadı</string>
+</resources>

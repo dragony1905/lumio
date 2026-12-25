@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ids given in code to the settings rows that SettingsActivity inflates (for tests and TalkBack tools). -->
+<resources>
+    <item name="tarif_set_keep_screen" type="id" />
+    <item name="tarif_set_big_text" type="id" />
+    <item name="tarif_set_skip_pantry" type="id" />
+    <item name="tarif_set_backup" type="id" />
+    <item name="tarif_set_restore" type="id" />
+    <item name="tarif_set_restore_samples" type="id" />
+    <item name="tarif_set_reset" type="id" />
+    <item name="tarif_set_source_row" type="id" />
+</resources>

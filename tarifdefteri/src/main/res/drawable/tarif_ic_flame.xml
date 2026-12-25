@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Flame (cook time). Thin line icon; tint it from code. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M12,21.5C8.1,21.5 5.5,18.9 5.5,15.4C5.5,11.5 8.6,9.6 9.3,5.5C9.4,4.8 10.1,4.4 10.7,4.8C14.6,7.3 18.5,11 18.5,15.4C18.5,18.9 15.9,21.5 12,21.5Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M12,18.5C10.6,18.5 9.6,17.5 9.6,16.2C9.6,14.6 11,13.6 12,12C13,13.6 14.4,14.6 14.4,16.2C14.4,17.5 13.4,18.5 12,18.5Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

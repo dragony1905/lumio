@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cook mode: blobs behind; top bar, segmented progress, the current step in a large glass card,
+     the timer panel and the Back / Next pills. Glass backgrounds and the page content are set up
+     in CookActivity. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tarif_cook_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.dragony.tarifdefteri.ui.TarifBlobsView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/tarif_cook_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="16dp">
+
+        <!-- Top bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/tarif_cook_close"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:clickable="true"
+                android:contentDescription="@string/tarif_close"
+                android:focusable="true"
+                android:padding="12dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/tarif_ic_close"
+                app:tint="?attr/tarif_textPrimary" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tarif_cook_title"
+                    style="@style/Tarif.Text.Title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:accessibilityHeading="true"
+                    android:ellipsize="end"
+                    android:maxLines="1" />
+
+                <TextView
+                    android:id="@+id/tarif_cook_servings"
+                    style="@style/Tarif.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:ellipsize="end"
+                    android:maxLines="1" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/tarif_cook_ingredients"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:clickable="true"
+                android:contentDescription="@string/tarif_ingredients"
+                android:focusable="true"
+                android:padding="11dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/tarif_ic_list"
+                app:tint="?attr/tarif_textPrimary" />
+        </LinearLayout>
+
+        <!-- Segmented progress: one rounded segment per page, added in code -->
+        <LinearLayout
+            android:id="@+id/tarif_cook_progress"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginTop="18dp"
+            android:orientation="horizontal" />
+
+        <!-- Counter + the small timer chip -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:layout_marginTop="10dp"
+            android:clipChildren="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tarif_cook_counter"
+                style="@style/Tarif.Text.Section"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:accessibilityLiveRegion="polite"
+                android:fontFeatureSettings="tnum"
+                android:maxLines="1"
+                android:textAllCaps="false" />
+
+            <TextView
+                android:id="@+id/tarif_cook_timer_chip"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="@font/inter_semibold"
+                android:fontFeatureSettings="tnum"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textColor="?attr/tarif_textPrimary"
+                android:textSize="14sp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- The current page -->
+        <FrameLayout
+            android:id="@+id/tarif_cook_card"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="10dp"
+            android:layout_weight="1">
+
+            <com.dragony.tarifdefteri.ui.TarifCookSwipeScrollView
+                android:id="@+id/tarif_cook_scroll"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fillViewport="true"
+                android:overScrollMode="ifContentScrolls"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/tarif_cook_page"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="24dp"
+                    android:paddingTop="24dp"
+                    android:paddingEnd="24dp"
+                    android:paddingBottom="28dp">
+
+                    <TextView
+                        android:id="@+id/tarif_cook_step_num"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:fontFamily="@font/inter_bold"
+                        android:fontFeatureSettings="tnum"
+                        android:gravity="center"
+                        android:importantForAccessibility="no"
+                        android:includeFontPadding="false"
+                        android:textColor="#FFFFFFFF"
+                        android:textSize="24sp" />
+
+                    <!-- Start this step's timer -->
+                    <TextView
+                        android:id="@+id/tarif_cook_timer"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="16dp"
+                        android:clickable="true"
+                        android:drawablePadding="10dp"
+                        android:focusable="true"
+                        android:fontFamily="@font/inter_semibold"
+                        android:gravity="center_vertical"
+                        android:includeFontPadding="false"
+                        android:maxLines="1"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="20dp"
+                        android:textColor="?attr/tarif_textPrimary"
+                        android:textSize="15sp"
+                        android:visibility="gone" />
+                    <TextView
+                        android:id="@+id/tarif_cook_step_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:includeFontPadding="false"
+                        android:lineSpacingMultiplier="1.32"
+                        android:textColor="?attr/tarif_textPrimary"
+                        android:textIsSelectable="false"
+                        android:textSize="21sp" />
+
+                    <TextView
+                        android:id="@+id/tarif_cook_step_hint"
+                        style="@style/Tarif.Text.Muted"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:textSize="14sp"
+                        android:visibility="gone" />
+
+                    <!-- Prep page: ingredient checklist rows, added in code -->
+                    <LinearLayout
+                        android:id="@+id/tarif_cook_checklist"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:orientation="vertical"
+                        android:visibility="gone" />
+
+                </LinearLayout>
+            </com.dragony.tarifdefteri.ui.TarifCookSwipeScrollView>
+        </FrameLayout>
+
+        <!-- Timer panel (shown on the timer's own step) -->
+        <include
+            android:id="@+id/tarif_cook_timer_panel"
+            layout="@layout/tarif_cook_timer_panel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+        <!-- Back / Next -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tarif_cook_prev"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:drawablePadding="6dp"
+                android:focusable="true"
+                android:fontFamily="@font/inter_semibold"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingStart="14dp"
+                android:paddingEnd="18dp"
+                android:text="@string/tarif_cook_prev"
+                android:textColor="?attr/tarif_textPrimary"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/tarif_cook_next"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1.7"
+                android:clickable="true"
+                android:drawablePadding="6dp"
+                android:ellipsize="end"
+                android:focusable="true"
+                android:fontFamily="@font/inter_semibold"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingStart="18dp"
+                android:paddingEnd="14dp"
+                android:text="@string/tarif_cook_next"
+                android:textColor="#FFFFFFFF"
+                android:textSize="17sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Short celebration when finishing -->
+    <LinearLayout
+        android:id="@+id/tarif_cook_celebrate"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tarif_cook_celebrate_emoji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:text="🎉"
+            android:textSize="96sp" />
+
+        <TextView
+            android:id="@+id/tarif_cook_celebrate_text"
+            style="@style/Tarif.Text.LargeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:accessibilityLiveRegion="assertive"
+            android:gravity="center"
+            android:text="@string/tarif_cook_enjoy" />
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Recipe detail, shared dialogs and the shopping sheet. Turkish: values-tr/tarif_detail_strings.xml -->
+<resources>
+    <!-- Recipe detail -->
+    <string name="tarif_detail_more">More</string>
+    <string name="tarif_detail_fav_add">Add to favorites</string>
+    <string name="tarif_detail_fav_added">Added to favorites</string>
+    <string name="tarif_detail_fav_removed">Removed from favorites</string>
+    <string name="tarif_detail_dash" translatable="false">—</string>
+    <string name="tarif_detail_photo_desc">Photo of %1$s</string>
+    <string name="tarif_detail_servings_title">How many servings?</string>
+    <string name="tarif_detail_servings_suffix">servings</string>
+    <string name="tarif_detail_servings_desc">Servings: %1$s. Tap to type another number</string>
+    <string name="tarif_detail_less">Fewer servings</string>
+    <string name="tarif_detail_more_servings">More servings</string>
+    <string name="tarif_detail_written_for">Written for %1$s ·</string>
+    <string name="tarif_detail_reset">Reset</string>
+    <string name="tarif_detail_gathered">%1$s, ready</string>
+    <string name="tarif_detail_tap_to_check">Tap to tick off what you have ready</string>
+    <string name="tarif_detail_step_n">Step %1$d</string>
+    <string name="tarif_detail_timer_desc">Takes about %1$s</string>
+    <string name="tarif_detail_delete_title">Delete this recipe?</string>
+    <string name="tarif_detail_delete_message">“%1$s” will be deleted for good, together with its photo.</string>
+    <string name="tarif_detail_copied">Recipe copied</string>
+    <string name="tarif_detail_share_title">Share recipe</string>
+    <string name="tarif_detail_no_app">No app was found for this</string>
+
+    <!-- Shared dialogs -->
+    <string name="tarif_dlg_ok">OK</string>
+    <string name="tarif_dlg_number_desc">Number</string>
+    <string name="tarif_dlg_range">From %1$d to %2$d</string>
+
+    <!-- Shopping sheet -->
+    <string name="tarif_shop_subtitle">Amounts for %1$s</string>
+    <string name="tarif_shop_count">%1$d of %2$d selected</string>
+    <string name="tarif_shop_select_all">Select all</string>
+    <string name="tarif_shop_select_none">Clear all</string>
+    <string name="tarif_shop_pantry_note">Kitchen basics such as water and salt are left out. Tick them if you need them.</string>
+    <string name="tarif_shop_open">Open Shopping List</string>
+    <string name="tarif_shop_copied">Copied. In Shopping List, paste it with “Add from text”.</string>
+    <string name="tarif_shop_share_title">Share shopping list</string>
+    <string name="tarif_shop_clip_label">Shopping list</string>
+    <string name="tarif_shop_added_lumio">Added %1$d items to your shopping list</string>
+</resources>

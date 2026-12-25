@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cook mode (CookActivity). Turkish: values-tr/tarif_cook_strings.xml -->
+<resources>
+    <string name="tarif_cook_screen">Cooking mode</string>
+    <string name="tarif_cook_step_counter">Step %1$d of %2$d</string>
+    <string name="tarif_cook_prep_counter">Prep</string>
+    <string name="tarif_cook_ready_counter">Ready</string>
+    <string name="tarif_cook_step_a11y">Step %1$d</string>
+    <string name="tarif_cook_prep_title">Get your ingredients ready</string>
+    <string name="tarif_cook_prep_hint">Tap each one once it is on the counter.</string>
+    <string name="tarif_cook_prep_none">This recipe has no ingredient list.</string>
+    <string name="tarif_cook_no_steps">This recipe has no steps written down yet. Enjoy your meal!</string>
+    <string name="tarif_cook_next">Next</string>
+    <string name="tarif_cook_prev">Back</string>
+    <string name="tarif_cook_finish">Enjoy! Finish</string>
+    <string name="tarif_cook_enjoy">Enjoy your meal!</string>
+    <string name="tarif_cook_timer_start">Start %1$s timer</string>
+    <string name="tarif_cook_timer_start_plain">Start timer</string>
+    <string name="tarif_cook_timer_running">Timer running</string>
+    <string name="tarif_cook_timer_paused">Paused</string>
+    <string name="tarif_cook_timer_done">Time\'s up!</string>
+    <string name="tarif_cook_timer_note">The timer runs while this screen is open</string>
+    <string name="tarif_cook_timer_plus">+1 min</string>
+    <string name="tarif_cook_timer_pause">Pause</string>
+    <string name="tarif_cook_timer_resume">Resume</string>
+    <string name="tarif_cook_timer_stop">Stop timer</string>
+    <string name="tarif_cook_timer_chip">⏱ %1$s</string>
+    <string name="tarif_cook_timer_chip_done">⏰ Time\'s up!</string>
+    <string name="tarif_cook_timer_chip_a11y">Timer %1$s. Go to its step</string>
+    <string name="tarif_cook_timer_replace_title">Replace the timer?</string>
+    <string name="tarif_cook_timer_replace_msg">The running timer will stop and this step\'s timer will start.</string>
+    <string name="tarif_cook_timer_replace_ok">Start</string>
+    <string name="tarif_cook_checked">Ready</string>
+    <string name="tarif_cook_unchecked">Not ready</string>
+</resources>

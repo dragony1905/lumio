@@ -123,4 +123,6 @@
     <string name="lumio_mod_habit_subtitle">Günlük alışkanlıklar, seriler ve hatırlatmalar</string>
     <string name="lumio_mod_arac_title">Araç Bakım</string>
     <string name="lumio_mod_arac_subtitle">Bakım, yakıt ve masraflar, tarihe ve km\'ye göre</string>
+    <string name="lumio_mod_tarif_title">Tarif Defteri</string>
+    <string name="lumio_mod_tarif_subtitle">Tarifler, pişirme modu ve alışveriş</string>
 </resources>

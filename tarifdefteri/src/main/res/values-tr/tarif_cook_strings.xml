@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pişirme modu (CookActivity). -->
+<resources>
+    <string name="tarif_cook_screen">Pişirme modu</string>
+    <string name="tarif_cook_step_counter">Adım %1$d / %2$d</string>
+    <string name="tarif_cook_prep_counter">Hazırlık</string>
+    <string name="tarif_cook_ready_counter">Hazır</string>
+    <string name="tarif_cook_step_a11y">Adım %1$d</string>
+    <string name="tarif_cook_prep_title">Malzemeleri hazırla</string>
+    <string name="tarif_cook_prep_hint">Tezgâha koyduğun malzemeye dokunup işaretle.</string>
+    <string name="tarif_cook_prep_none">Bu tarifte malzeme listesi yok.</string>
+    <string name="tarif_cook_no_steps">Bu tarife henüz adım yazılmamış. Afiyet olsun!</string>
+    <string name="tarif_cook_next">Sonraki</string>
+    <string name="tarif_cook_prev">Geri</string>
+    <string name="tarif_cook_finish">Afiyet olsun! Bitir</string>
+    <string name="tarif_cook_enjoy">Afiyet olsun!</string>
+    <string name="tarif_cook_timer_start">%1$s zamanlayıcıyı başlat</string>
+    <string name="tarif_cook_timer_start_plain">Zamanlayıcıyı başlat</string>
+    <string name="tarif_cook_timer_running">Zamanlayıcı çalışıyor</string>
+    <string name="tarif_cook_timer_paused">Duraklatıldı</string>
+    <string name="tarif_cook_timer_done">Süre doldu!</string>
+    <string name="tarif_cook_timer_note">Zamanlayıcı bu ekran açıkken çalışır</string>
+    <string name="tarif_cook_timer_plus">+1 dk</string>
+    <string name="tarif_cook_timer_pause">Duraklat</string>
+    <string name="tarif_cook_timer_resume">Devam et</string>
+    <string name="tarif_cook_timer_stop">Zamanlayıcıyı kapat</string>
+    <string name="tarif_cook_timer_chip">⏱ %1$s</string>
+    <string name="tarif_cook_timer_chip_done">⏰ Süre doldu!</string>
+    <string name="tarif_cook_timer_chip_a11y">Zamanlayıcı %1$s. Adımına git</string>
+    <string name="tarif_cook_timer_replace_title">Zamanlayıcı değişsin mi?</string>
+    <string name="tarif_cook_timer_replace_msg">Çalışan zamanlayıcı kapanacak ve bu adımın zamanlayıcısı başlayacak.</string>
+    <string name="tarif_cook_timer_replace_ok">Başlat</string>
+    <string name="tarif_cook_checked">Hazır</string>
+    <string name="tarif_cook_unchecked">Hazır değil</string>
+</resources>

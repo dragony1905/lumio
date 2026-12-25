@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tarif_title">Tarifler</string>
+    <string name="tarif_back">Geri</string>
+    <string name="tarif_selected">%1$s, seçili</string>
+    <string name="tarif_settings">Ayarlar</string>
+    <string name="tarif_add">Yeni tarif</string>
+    <string name="tarif_on">Açık</string>
+    <string name="tarif_off">Kapalı</string>
+    <string name="tarif_save">Kaydet</string>
+    <string name="tarif_saved">Kaydedildi</string>
+    <string name="tarif_cancel">Vazgeç</string>
+    <string name="tarif_delete">Sil</string>
+    <string name="tarif_edit">Düzenle</string>
+    <string name="tarif_share">Paylaş</string>
+    <string name="tarif_copy">Kopyala</string>
+    <string name="tarif_copied">Kopyalandı</string>
+    <string name="tarif_done">Tamam</string>
+    <string name="tarif_close">Kapat</string>
+    <string name="tarif_undo">Geri al</string>
+    <string name="tarif_deleted">Tarif silindi</string>
+    <string name="tarif_favorite">Favori</string>
+    <string name="tarif_favorites">Favoriler</string>
+    <string name="tarif_unfavorite">Favorilerden çıkar</string>
+    <string name="tarif_ingredients">Malzemeler</string>
+    <string name="tarif_steps">Yapılışı</string>
+    <string name="tarif_notes">Notlar</string>
+    <string name="tarif_photo">Fotoğraf</string>
+    <string name="tarif_category">Kategori</string>
+    <string name="tarif_servings_label">Porsiyon</string>
+    <string name="tarif_prep">Hazırlık</string>
+    <string name="tarif_cook">Pişirme</string>
+    <string name="tarif_total">Toplam</string>
+    <string name="tarif_cook_mode">Pişirmeye başla</string>
+    <string name="tarif_to_shopping">Alışveriş listesine aktar</string>
+    <string name="tarif_sample_badge">Hazır tarif</string>
+
+    <string name="tarif_cat_all">Tümü</string>
+    <string name="tarif_cat_soup">Çorbalar</string>
+    <string name="tarif_cat_main">Ana yemekler</string>
+    <string name="tarif_cat_meat">Et yemekleri</string>
+    <string name="tarif_cat_chicken">Tavuk</string>
+    <string name="tarif_cat_veggie">Sebze &amp; zeytinyağlı</string>
+    <string name="tarif_cat_rice">Pilav &amp; makarna</string>
+    <string name="tarif_cat_pastry">Hamur işi</string>
+    <string name="tarif_cat_salad">Salata &amp; meze</string>
+    <string name="tarif_cat_dessert">Tatlılar</string>
+    <string name="tarif_cat_breakfast">Kahvaltılık</string>
+    <string name="tarif_cat_drink">İçecekler</string>
+    <string name="tarif_cat_other">Diğer</string>
+
+    <string name="tarif_minutes_short">%d dk</string>
+    <string name="tarif_hours_short">%d sa</string>
+    <string name="tarif_hours_minutes_short">%1$d sa %2$d dk</string>
+    <plurals name="tarif_servings">
+        <item quantity="one">%d kişilik</item>
+        <item quantity="other">%d kişilik</item>
+    </plurals>
+    <plurals name="tarif_recipe_count">
+        <item quantity="one">%d tarif</item>
+        <item quantity="other">%d tarif</item>
+    </plurals>
+    <plurals name="tarif_ingredient_count">
+        <item quantity="one">%d malzeme</item>
+        <item quantity="other">%d malzeme</item>
+    </plurals>
+    <plurals name="tarif_step_count">
+        <item quantity="one">%d adım</item>
+        <item quantity="other">%d adım</item>
+    </plurals>
+</resources>

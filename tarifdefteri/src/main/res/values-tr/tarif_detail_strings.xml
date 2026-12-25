@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tarif ayrıntısı -->
+    <string name="tarif_detail_more">Diğer</string>
+    <string name="tarif_detail_fav_add">Favorilere ekle</string>
+    <string name="tarif_detail_fav_added">Favorilere eklendi</string>
+    <string name="tarif_detail_fav_removed">Favorilerden çıkarıldı</string>
+    <string name="tarif_detail_photo_desc">%1$s fotoğrafı</string>
+    <string name="tarif_detail_servings_title">Kaç kişilik?</string>
+    <string name="tarif_detail_servings_suffix">kişilik</string>
+    <string name="tarif_detail_servings_desc">Porsiyon: %1$s. Başka bir sayı yazmak için dokun</string>
+    <string name="tarif_detail_less">Porsiyonu azalt</string>
+    <string name="tarif_detail_more_servings">Porsiyonu artır</string>
+    <string name="tarif_detail_written_for">Tarif %1$s yazıldı ·</string>
+    <string name="tarif_detail_reset">Sıfırla</string>
+    <string name="tarif_detail_gathered">%1$s, hazır</string>
+    <string name="tarif_detail_tap_to_check">Hazırladığın malzemeye dokunup işaretle</string>
+    <string name="tarif_detail_step_n">%1$d. adım</string>
+    <string name="tarif_detail_timer_desc">Yaklaşık %1$s sürer</string>
+    <string name="tarif_detail_delete_title">Tarif silinsin mi?</string>
+    <string name="tarif_detail_delete_message">“%1$s” fotoğrafıyla birlikte kalıcı olarak silinecek.</string>
+    <string name="tarif_detail_copied">Tarif kopyalandı</string>
+    <string name="tarif_detail_share_title">Tarifi paylaş</string>
+    <string name="tarif_detail_no_app">Bunun için uygulama bulunamadı</string>
+
+    <!-- Ortak pencereler -->
+    <string name="tarif_dlg_ok">Tamam</string>
+    <string name="tarif_dlg_number_desc">Sayı</string>
+    <string name="tarif_dlg_range">%1$d ile %2$d arası</string>
+
+    <!-- Alışveriş penceresi -->
+    <string name="tarif_shop_subtitle">%1$s için miktarlar</string>
+    <string name="tarif_shop_count">%2$d malzemeden %1$d tanesi seçili</string>
+    <string name="tarif_shop_select_all">Tümünü seç</string>
+    <string name="tarif_shop_select_none">Tümünü kaldır</string>
+    <string name="tarif_shop_pantry_note">Su, tuz gibi evde hep olan malzemeler seçilmedi. Gerekirse işaretleyebilirsin.</string>
+    <string name="tarif_shop_open">Alışveriş Listesi\'ni aç</string>
+    <string name="tarif_shop_copied">Kopyalandı. Alışveriş Listesi\'nde “Metinden ekle” ile yapıştır.</string>
+    <string name="tarif_shop_share_title">Alışveriş listesini paylaş</string>
+    <string name="tarif_shop_clip_label">Alışveriş listesi</string>
+    <string name="tarif_shop_added_lumio">%1$d malzeme alışveriş listesine eklendi</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Add / edit a recipe (EditRecipeActivity). Turkish: values-tr/tarif_edit_strings.xml -->
+<resources>
+    <string name="tarif_edit_new">New recipe</string>
+    <string name="tarif_edit_heading_edit">Edit recipe</string>
+
+    <!-- Photo -->
+    <string name="tarif_edit_photo_add">Add a photo (optional)</string>
+    <string name="tarif_edit_photo_preparing">Preparing…</string>
+    <string name="tarif_edit_photo_change">Change</string>
+    <string name="tarif_edit_photo_remove">Remove photo</string>
+    <string name="tarif_edit_photo_cd">Recipe photo. Tap to pick a photo.</string>
+    <string name="tarif_edit_photo_failed">This photo could not be opened</string>
+
+    <!-- Name -->
+    <string name="tarif_edit_section_title">Name</string>
+    <string name="tarif_edit_title_hint">Recipe name, e.g. Lentil Soup</string>
+    <string name="tarif_edit_err_title">Give the recipe a name</string>
+
+    <!-- Servings and time -->
+    <string name="tarif_edit_section_numbers">Servings &amp; time</string>
+    <string name="tarif_edit_unit_people">people</string>
+    <string name="tarif_edit_unit_min">min</string>
+    <string name="tarif_edit_total_fmt">Total %1$s</string>
+    <string name="tarif_edit_total_none">Times are optional</string>
+    <string name="tarif_edit_servings_note">Left empty, it counts as 4 servings</string>
+    <string name="tarif_edit_row_servings">Servings:</string>
+    <string name="tarif_edit_row_prep">Prep:</string>
+    <string name="tarif_edit_row_cook">Cook:</string>
+    <string name="tarif_edit_row_switch_cd">Minutes go to %1$s. Tap to switch.</string>
+    <string name="tarif_edit_preset_minutes_cd">%1$d minutes</string>
+
+    <!-- Ingredients -->
+    <string name="tarif_edit_ing_hint">2 cups flour\n1 egg\nFor the sauce:\n1 tbsp tomato paste</string>
+    <string name="tarif_edit_ing_help">One ingredient per line. End a line with a colon (:) to make it a group heading.</string>
+    <string name="tarif_edit_ing_preview_title">Read as:</string>
+    <plurals name="tarif_edit_scalable_count">
+        <item quantity="one">%d with an amount (scales with servings)</item>
+        <item quantity="other">%d with an amount (scale with servings)</item>
+    </plurals>
+
+    <!-- Steps -->
+    <string name="tarif_edit_steps_hint">Wash the lentils.\nFry the onion in butter.\nAdd the water and cook for 25 minutes.</string>
+    <string name="tarif_edit_steps_help">One step per line. Write a time (e.g. 15 minutes) and a timer appears while you cook.</string>
+    <plurals name="tarif_edit_timer_count">
+        <item quantity="one">timer in %d step</item>
+        <item quantity="other">timers in %d steps</item>
+    </plurals>
+
+    <!-- Notes -->
+    <string name="tarif_edit_notes_hint">Tips, source, who taught you…</string>
+
+    <!-- Delete / leave -->
+    <string name="tarif_edit_delete">Delete recipe</string>
+    <string name="tarif_edit_delete_title">Delete this recipe?</string>
+    <string name="tarif_edit_delete_message">“%1$s” and its photo will be removed from this phone. This can’t be undone.</string>
+    <string name="tarif_edit_discard_title">Changes not saved</string>
+    <string name="tarif_edit_discard_message">If you leave now, your changes will be lost.</string>
+    <string name="tarif_edit_discard_confirm">Leave</string>
+</resources>
