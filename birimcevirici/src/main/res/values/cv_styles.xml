@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Tappable unit / currency name with a chevron -->
-    <style name="cv_UnitPill">
+    <style name="birim_cv_UnitPill">
         <item name="android:background">@drawable/birim_bg_unit_pill</item>
         <item name="android:paddingStart">14dp</item>
         <item name="android:paddingEnd">12dp</item>
@@ -22,7 +22,7 @@
     </style>
 
     <!-- Small glass pill used for quick values and actions -->
-    <style name="cv_SmallPill">
+    <style name="birim_cv_SmallPill">
         <item name="android:background">@drawable/birim_bg_unit_pill</item>
         <item name="android:paddingStart">14dp</item>
         <item name="android:paddingEnd">14dp</item>

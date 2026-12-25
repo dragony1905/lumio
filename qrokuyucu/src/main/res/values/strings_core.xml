@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qr_app_name">QR Scanner</string>
+    <string name="qr_action_settings">Settings</string>
+    <string name="qr_action_add">Add</string>
+</resources>

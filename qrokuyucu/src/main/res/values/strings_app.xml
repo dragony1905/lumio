@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qr_app_search">Search</string>
+    <string name="qr_app_clear">Clear</string>
+    <string name="qr_app_no_match">Nothing matches your search</string>
+    <string name="qr_app_copied">Copied: %s</string>
+</resources>

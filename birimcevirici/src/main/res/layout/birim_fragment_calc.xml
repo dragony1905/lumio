@@ -86,7 +86,7 @@
 
         <TextView
             android:id="@+id/calc_to_converter"
-            style="@style/cv_SmallPill"
+            style="@style/birim_cv_SmallPill"
             android:layout_width="0dp"
             android:layout_height="36dp"
             android:layout_weight="1"
@@ -99,7 +99,7 @@
 
         <TextView
             android:id="@+id/calc_to_currency"
-            style="@style/cv_SmallPill"
+            style="@style/birim_cv_SmallPill"
             android:layout_width="0dp"
             android:layout_height="36dp"
             android:layout_marginStart="8dp"

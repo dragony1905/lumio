@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Kamera: yalnızca Tara'ya basınca istenir. Telefonda kamera yoksa da kurulur (galeriden okunur). -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    <!-- Kod okununca kısa titreşim (kurulumda kendiliğinden verilir) -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- QR resmini galeriye kaydetmek: yalnızca Android 9 ve altında gerekir -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <!-- Wi-Fi / telefon / harita / takvim uygulamalarını göstermek için (Android 11+ paket görünürlüğü) -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="mailto" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="geo" />
+        </intent>
+    </queries>
+
+    <application>
+
+        <activity
+            android:theme="@style/Theme.Qr"
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize|stateHidden">
+        </activity>
+
+        <activity
+            android:theme="@style/Theme.Qr"
+            android:name=".ui.ResultActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+
+        <activity
+            android:theme="@style/Theme.Qr"
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+
+        <!-- Oluşturulan QR resmini paylaşmak için (cache/shared/) -->
+        <provider
+            android:name=".ui.QrFileProvider"
+            android:authorities="${applicationId}.qrfiles"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/qr_file_paths" />
+        </provider>
+    </application>
+</manifest>

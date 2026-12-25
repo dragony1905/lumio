@@ -171,6 +171,16 @@ object Modules {
             open = { ctx -> Intent(ctx, com.dragony.birimcevirici.ui.MainActivity::class.java) },
         ),
         LumioModule(
+            id = "qr",
+            title = R.string.lumio_mod_qr_title,
+            subtitle = R.string.lumio_mod_qr_subtitle,
+            icon = R.drawable.lumio_ic_qr,
+            gradientStart = 0xFF334155.toInt(),
+            gradientEnd = 0xFF6366F1.toInt(),
+            category = LumioCategory.TOOLS,
+            open = { ctx -> Intent(ctx, com.dragony.qrokuyucu.ui.MainActivity::class.java) },
+        ),
+        LumioModule(
             id = "booster",
             title = R.string.lumio_mod_booster_title,
             subtitle = R.string.lumio_mod_booster_subtitle,

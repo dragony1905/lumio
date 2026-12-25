@@ -120,4 +120,6 @@
     <string name="lumio_mod_gunler_subtitle">Birthdays, anniversaries and countdowns</string>
     <string name="lumio_mod_birim_title">Unit Converter</string>
     <string name="lumio_mod_birim_subtitle">Units, currency and a calculator</string>
+    <string name="lumio_mod_qr_title">QR Scanner</string>
+    <string name="lumio_mod_qr_subtitle">Scan and create QR codes</string>
 </resources>

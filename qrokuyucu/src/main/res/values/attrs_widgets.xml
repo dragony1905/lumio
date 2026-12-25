@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Styleables for the settings widgets (agent S). Attribute names are prefixed to avoid clashes. -->
+<resources>
+    <declare-styleable name="QrGlassSwitch">
+        <!-- Initial state -->
+        <attr name="qr_gs_checked" format="boolean" />
+        <!-- Track color when on (default: ?attr/qr_brandColor) -->
+        <attr name="qr_gs_onColor" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="QrGlassSegmentedControl">
+        <!-- A string-array with the segment labels -->
+        <attr name="qr_seg_entries" format="reference" />
+        <attr name="qr_seg_selectedIndex" format="integer" />
+    </declare-styleable>
+</resources>

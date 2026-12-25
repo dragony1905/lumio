@@ -375,7 +375,7 @@ class CalcFragment : Fragment(R.layout.birim_fragment_calc), Refreshable {
             list.addView(row.root)
         }
         if (items.isNotEmpty()) {
-            val clear = TextView(ctx, null, 0, R.style.cv_SmallPill).apply {
+            val clear = TextView(ctx, null, 0, R.style.birim_cv_SmallPill).apply {
                 setText(R.string.birim_calc_history_clear)
                 setTextColor(ctx.attrColor(R.attr.birim_brandColor))
                 setOnClickListener {

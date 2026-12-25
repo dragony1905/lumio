@@ -40,7 +40,7 @@
 
             <TextView
                 android:id="@+id/cu_refresh"
-                style="@style/cv_SmallPill"
+                style="@style/birim_cv_SmallPill"
                 android:layout_width="wrap_content"
                 android:layout_height="36dp"
                 android:drawableStart="@drawable/birim_ic_refresh"
@@ -89,7 +89,7 @@
 
                                 <TextView
                                     android:id="@+id/cu_from_unit"
-                                    style="@style/cv_UnitPill"
+                                    style="@style/birim_cv_UnitPill"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content" />
 
@@ -159,7 +159,7 @@
 
                                 <TextView
                                     android:id="@+id/cu_to_unit"
-                                    style="@style/cv_UnitPill"
+                                    style="@style/birim_cv_UnitPill"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content" />
 

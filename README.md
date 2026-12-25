@@ -21,7 +21,7 @@
   <a href="https://github.com/dragony1905/lumio/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/dragony1905/lumio/build.yml?branch=main&style=flat-square&label=derleme" alt="Derleme durumu"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/Kotlin-Material%203-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin · Material 3">
-  <img src="https://img.shields.io/badge/mod%C3%BCl-14-DB2777?style=flat-square" alt="14 modül">
+  <img src="https://img.shields.io/badge/mod%C3%BCl-15-DB2777?style=flat-square" alt="15 modül">
 </p>
 
 <p align="center">
@@ -54,6 +54,7 @@ Lumio'yu açınca buzlu cam kartlardan oluşan bir ana ekran karşılar. İstedi
 | ⏱️ **Odak Zamanlayıcı** | Pomodoro oturumları, molalar ve odak istatistikleri. |
 | 📝 **Notlar** | Notlar, kontrol listeleri ve hatırlatmalı görevler. |
 | 🎁 **Önemli Günler** | Doğum günleri, yıl dönümleri ve geri sayımlar; gününden önce hatırlatma. |
+| 🔳 **QR Okuyucu** | QR kod ve barkod okuma, galeriden okuma, QR kod oluşturma ve geçmiş. |
 | 🔁 **Birim Çevirici** | Uzunluk, ağırlık, sıcaklık gibi birimler, döviz kurları ve hesap makinesi. |
 | 🌙 **Uyku ve Alarm** | Alarmlar (kilit ekranında da çalar), yatma saati hatırlatması ve uyku günlüğü. |
 
@@ -152,6 +153,7 @@ Tema ve dil ayarı **Ayarlar**'dadır ve **bütün modüllerde** aynı anda geç
 | Açılışta başlat | Telefon yeniden başlayınca hatırlatmaları tekrar kurmak için |
 | Titreşim | Hatırlatmalarda ve Buzzly'nin kişiye özel titreşimleri için |
 | Konum | Sadece Deprem Çantam'da **Konumumu gönder**'e bastığında, mesaja konumunu eklemek için |
+| Kamera | Yalnızca QR Okuyucu'da Tara'ya basınca istenir |
 | İnternet | Hesap, ORBİT çevrimiçi (sıralama, arkadaşlar), Buzzly acil durum butonu ve Birim Çevirici döviz kurları için |
 | Telefon durumu + arama kaydı | Buzzly: arayanın kim olduğunu tanımak için |
 | Tam ekran uyarı | Buzzly acil durum uyarısı ve çalan alarmı kilit ekranında göstermek için |
@@ -204,7 +206,7 @@ gradle assembleTamDebug        # LumioTam.apk
 
 <br>
 
-**Lumio** bundles fourteen apps in one APK: **Important Days**, **Unit Converter**, **ORBİT**, **Medicine Reminder**, **Water Tracker**, **Sleep and Alarm**, **Emergency Kit**, **Bill Tracker**, **Budget**, **Buzzly**, **Shopping List**, **Focus Timer**, **Notes** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
+**Lumio** bundles fifteen apps in one APK: **Important Days**, **Unit Converter**, **QR Scanner**, **ORBİT**, **Medicine Reminder**, **Water Tracker**, **Sleep and Alarm**, **Emergency Kit**, **Bill Tracker**, **Budget**, **Buzzly**, **Shopping List**, **Focus Timer**, **Notes** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
 
 **[⬇️ Download Lumio.apk](https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk)** (recommended) · [LumioTam.apk](https://github.com/dragony1905/lumio/releases/latest/download/LumioTam.apk) (Full) · [All releases](https://github.com/dragony1905/lumio/releases/latest) · Android 8.0+ · free · no ads
 
@@ -273,6 +275,7 @@ This module helps you prepare; it does not replace official guidance (AFAD in Tu
 | Start at boot | Re-arm reminders after a restart |
 | Vibrate | Reminders and Buzzly's custom vibrations |
 | Location | Only when you tap **Send my location** in Emergency Kit |
+| Camera | Asked only when you tap Scan in QR Scanner |
 | Internet | Account, ORBİT online (leaderboard, friends), Buzzly emergency, Unit Converter exchange rates |
 | Phone state + call log | Buzzly: recognize who is calling |
 | Full-screen alert | Buzzly emergency alert and ringing alarms over the lock screen |

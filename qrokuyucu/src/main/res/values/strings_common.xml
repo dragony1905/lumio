@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qr_b_back">Back</string>
+    <string name="qr_b_cancel">Cancel</string>
+    <string name="qr_b_delete">Delete</string>
+    <string name="qr_b_save">Save</string>
+    <string name="qr_b_no_app">No app found to open this</string>
+    <string name="qr_b_settings_title">Settings</string>
+    <string name="qr_b_set_language">Language</string>
+    <string name="qr_b_lang_system">Phone language</string>
+    <string name="qr_b_lang_tr">Türkçe</string>
+    <string name="qr_b_lang_en">English</string>
+    <string name="qr_b_set_about">About</string>
+    <string name="qr_b_version">Version %s</string>
+    <string name="qr_b_download">Download the latest version</string>
+    <string name="qr_b_github">Source code on GitHub</string>
+</resources>

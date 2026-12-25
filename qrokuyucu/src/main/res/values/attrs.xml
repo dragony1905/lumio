@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Theme attributes for the switchable themes (accent x surface). Set in Theme.Qr and in the
+     ThemeOverlay.Qr.* overlays that ThemeManager applies at runtime. Use ?attr/... in XML and
+     attrColor(R.attr....) / MaterialColors.getColor(...) in Kotlin. -->
+<resources>
+    <!-- Glass surfaces -->
+    <attr name="qr_glassFill" format="color" />
+    <attr name="qr_glassFillStrong" format="color" />
+    <attr name="qr_glassStroke" format="color" />
+    <attr name="qr_glassSheen" format="color" />
+    <attr name="qr_glassTint" format="color" />
+    <attr name="qr_glassDialog" format="color" />
+    <attr name="qr_glassPressed" format="color" />
+    <!-- Fill of text fields and unchecked chips -->
+    <attr name="qr_glassField" format="color" />
+
+    <!-- Drifting background blobs and window gradient -->
+    <attr name="qr_blob1" format="color" />
+    <attr name="qr_blob2" format="color" />
+    <attr name="qr_blob3" format="color" />
+    <attr name="qr_blob4" format="color" />
+    <attr name="qr_bgTop" format="color" />
+    <attr name="qr_bgMid" format="color" />
+    <attr name="qr_bgBottom" format="color" />
+    <!-- false on the plain black / plain white surfaces: no blobs, no blur -->
+    <attr name="qr_showGlassBlobs" format="boolean" />
+
+    <!-- Text & brand -->
+    <attr name="qr_textMuted" format="color" />
+    <attr name="qr_brandColor" format="color" />
+    <attr name="qr_brandColor2" format="color" />
+    <attr name="qr_brandColorLight" format="color" />
+    <attr name="qr_onBrand" format="color" />
+
+    <!-- Status -->
+    <attr name="qr_statusPaid" format="color" />
+    <attr name="qr_statusDue" format="color" />
+    <attr name="qr_statusOverdue" format="color" />
+    <attr name="qr_statusUpcoming" format="color" />
+
+    <!-- Charts -->
+    <attr name="qr_chartTrack" format="color" />
+    <attr name="qr_chartBarInactive" format="color" />
+    <!-- Second chart color (subscriptions in the bills / subscriptions split) -->
+    <attr name="qr_chartAccent" format="color" />
+</resources>

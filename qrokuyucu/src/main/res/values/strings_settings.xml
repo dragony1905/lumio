@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qr_s_title">Settings</string>
+    <string name="qr_s_section_appearance">Appearance</string>
+    <string name="qr_s_section_general">General</string>
+    <string name="qr_s_accent">Color</string>
+    <string name="qr_s_theme_note">Pure black looks sharp and saves battery on OLED screens. Pure white keeps everything clean and bright.</string>
+    <string name="qr_s_lang_system">System</string>
+    <string name="qr_s_download_sub">The newest APK, straight from GitHub</string>
+    <string name="qr_s_switch_on">On</string>
+    <string name="qr_s_switch_off">Off</string>
+
+    <!-- General -->
+    <string name="qr_st_haptics">Haptics</string>
+    <string name="qr_st_haptics_sub">A light buzz when a code is read and on taps</string>
+    <string name="qr_st_beep">Beep sound</string>
+    <string name="qr_st_beep_sub">A short beep when a code is read</string>
+    <string name="qr_st_language_note">“System” uses your phone\'s language.</string>
+
+    <!-- Scanning -->
+    <string name="qr_st_section_scan">Scanning</string>
+    <string name="qr_st_auto_camera">Start camera automatically</string>
+    <string name="qr_st_auto_camera_sub">On the Scan tab, if permission was given</string>
+    <string name="qr_st_auto_copy">Copy automatically</string>
+    <string name="qr_st_auto_copy_sub">What you scan goes to the clipboard</string>
+    <string name="qr_st_link_warnings">Link safety warnings</string>
+    <string name="qr_st_link_warnings_sub">Show safety hints before you open a link</string>
+    <string name="qr_st_camera_permission">Camera permission</string>
+    <string name="qr_st_camera_permission_sub">Change it in the app\'s system settings</string>
+    <string name="qr_st_permission_granted">Allowed</string>
+    <string name="qr_st_permission_denied">Not allowed</string>
+    <string name="qr_st_scan_note">Links are never opened by themselves: you always see the result first. You can also read codes from photos without the camera permission.</string>
+
+    <!-- History -->
+    <string name="qr_st_section_history">History</string>
+    <string name="qr_st_save_history">Save history</string>
+    <string name="qr_st_save_history_sub">Codes you scan and create</string>
+    <string name="qr_st_export_csv">Export history (CSV)</string>
+    <string name="qr_st_export_chooser">Share history</string>
+    <string name="qr_st_export_failed">Couldn\'t export the history</string>
+    <string name="qr_st_clear_history">Clear history</string>
+    <plurals name="qr_st_history_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="qr_st_history_empty">No items</string>
+    <string name="qr_st_history_empty_toast">History is empty</string>
+    <string name="qr_st_clear_sub_fav">%1$s · %2$d starred</string>
+    <string name="qr_st_clear_title">Clear history</string>
+    <string name="qr_st_clear_keep_fav">Keep starred, delete the rest</string>
+    <string name="qr_st_clear_everything">Delete everything, starred too</string>
+    <string name="qr_st_clear_confirm_title">Clear the history?</string>
+    <string name="qr_st_clear_confirm_keep">Starred items stay, everything else is deleted. This can\'t be undone.</string>
+    <string name="qr_st_clear_confirm_all">All items, starred ones too, are deleted. This can\'t be undone.</string>
+    <string name="qr_st_cleared">History cleared</string>
+    <string name="qr_st_history_note">History is kept only on this phone. When saving is off, new codes aren\'t saved; existing items stay.</string>
+
+    <!-- About -->
+    <string name="qr_st_privacy">No account, no ads, no internet permission. Codes are read and created on your phone; the camera is used only while scanning.</string>
+</resources>

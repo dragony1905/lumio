@@ -347,7 +347,7 @@ class CurrencyFragment : Fragment(R.layout.birim_fragment_currency), Refreshable
         val ctx = context ?: return
         quick.removeAllViews()
         listOf(1.0, 10.0, 100.0, 500.0, 1000.0).forEachIndexed { i, q ->
-            val t = TextView(ctx, null, 0, R.style.cv_SmallPill).apply {
+            val t = TextView(ctx, null, 0, R.style.birim_cv_SmallPill).apply {
                 text = Num.format(q, Num.locale(ctx), -1, true)
                 setPadding(ctx.dp(4), 0, ctx.dp(4), 0)
                 androidx.core.widget.TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(

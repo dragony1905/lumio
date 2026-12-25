@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qr_app_search">Ara</string>
+    <string name="qr_app_clear">Temizle</string>
+    <string name="qr_app_no_match">Aramana uyan bir şey yok</string>
+    <string name="qr_app_copied">Kopyalandı: %s</string>
+</resources>

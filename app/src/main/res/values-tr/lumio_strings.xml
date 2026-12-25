@@ -115,4 +115,6 @@
     <string name="lumio_mod_gunler_subtitle">Doğum günleri, yıl dönümleri ve geri sayım</string>
     <string name="lumio_mod_birim_title">Birim Çevirici</string>
     <string name="lumio_mod_birim_subtitle">Birimler, döviz ve hesap makinesi</string>
+    <string name="lumio_mod_qr_title">QR Okuyucu</string>
+    <string name="lumio_mod_qr_subtitle">QR kod okuma ve oluşturma</string>
 </resources>

@@ -68,7 +68,7 @@
 
                                 <TextView
                                     android:id="@+id/cv_from_unit"
-                                    style="@style/cv_UnitPill"
+                                    style="@style/birim_cv_UnitPill"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content" />
 
@@ -138,7 +138,7 @@
 
                                 <TextView
                                     android:id="@+id/cv_to_unit"
-                                    style="@style/cv_UnitPill"
+                                    style="@style/birim_cv_UnitPill"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content" />
 
