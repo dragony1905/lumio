@@ -125,4 +125,6 @@
     <string name="lumio_mod_arac_subtitle">Bakım, yakıt ve masraflar, tarihe ve km\'ye göre</string>
     <string name="lumio_mod_tarif_title">Tarif Defteri</string>
     <string name="lumio_mod_tarif_subtitle">Tarifler, pişirme modu ve alışveriş</string>
+    <string name="lumio_mod_bitki_title">Bitki Bakımı</string>
+    <string name="lumio_mod_bitki_subtitle">Sulama ve bakım hatırlatmaları</string>
 </resources>

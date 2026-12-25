@@ -29,6 +29,7 @@ gunluk:$P/com.dragony.gunluk.ui.MainActivity
 habit:$P/com.dragony.aliskanliktakibi.ui.MainActivity
 arac:$P/com.dragony.aracbakim.ui.MainActivity
 tarif:$P/com.dragony.tarifdefteri.ui.MainActivity
+bitki:$P/com.dragony.bitkibakimi.ui.MainActivity
 "
 for t in 0 1 2 3 4; do
   adb shell am start -W -n $P/.ui.HomeActivity --ei lumio_tab $t >/dev/null 2>&1

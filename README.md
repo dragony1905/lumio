@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Lumio — Faydalı uygulamalar, tek yerde. 19 uygulama: Sağlık, Güvenlik, Para, Araçlar ve Eğlence" width="100%">
+  <img src="docs/banner.svg" alt="Lumio — Faydalı uygulamalar, tek yerde. 20 uygulama: Sağlık, Güvenlik, Para, Araçlar ve Eğlence" width="100%">
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
   <a href="https://github.com/dragony1905/lumio/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/dragony1905/lumio/build.yml?branch=main&style=flat-square&label=derleme" alt="Derleme durumu"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/Kotlin-Material%203-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin · Material 3">
-  <img src="https://img.shields.io/badge/mod%C3%BCl-19-DB2777?style=flat-square" alt="19 modül">
+  <img src="https://img.shields.io/badge/mod%C3%BCl-20-DB2777?style=flat-square" alt="20 modül">
 </p>
 
 <p align="center">
@@ -51,6 +51,7 @@ Lumio'yu açınca altta beş sekme seni karşılar: Sağlık, Güvenlik, Para, A
 | 💧 **Su Takibi** | Günlük su hedefin, hızlı ekleme bardakları, geçmiş grafiği ve hatırlatmalar. |
 | 🛒 **Alışveriş Listesi** | Market, pazar gibi listeler; ürünler reyonlara göre gruplanır, listeyi paylaşabilirsin. |
 | 🍳 **Tarif Defteri** | Tariflerini sakla, porsiyonu değiştir, adım adım pişirme modu ve zamanlayıcı. Malzemeleri tek dokunuşla Lumio'daki Alışveriş Listesi'ne ekle. |
+| 🪴 **Bitki Bakımı** | Bitkilerini ekle, sulama ve gübreleme takvimini tut, günü gelince hatırlatma al. |
 | 🚗 **Araç Bakım** | Araçlarının bakım, yakıt ve masraf kayıtları; tarihe ve kilometreye göre bakım hatırlatmaları. |
 | 📊 **Bütçe Takibi** | Gelir ve giderlerini kaydet, kategorilere aylık limit koy, grafiklerle gör. |
 | ⏱️ **Odak Zamanlayıcı** | Pomodoro oturumları, molalar ve odak istatistikleri. |
@@ -152,7 +153,7 @@ Tema ve dil ayarı **Ayarlar**'dadır ve **bütün modüllerde** aynı anda geç
 
 | İzin | Neden |
 |---|---|
-| Bildirim göstermek | İlaç, son kullanma, fatura, su, odak, not, günlük, alışkanlık ve araç bakım hatırlatmaları için |
+| Bildirim göstermek | İlaç, son kullanma, fatura, su, odak, not, günlük, alışkanlık, araç bakım ve bitki bakımı hatırlatmaları için |
 | Tam zamanlı alarm | İlaç hatırlatmasının tam saatinde gelmesi için |
 | Açılışta başlat | Telefon yeniden başlayınca hatırlatmaları tekrar kurmak için |
 | Titreşim | Hatırlatmalarda ve Buzzly'nin kişiye özel titreşimleri için |
@@ -210,7 +211,7 @@ gradle assembleTamDebug        # LumioTam.apk
 
 <br>
 
-**Lumio** bundles nineteen apps in one APK: **Recipe Book**, **Car Care**, **Habit Tracker**, **Journal**, **Important Days**, **Unit Converter**, **QR Scanner**, **ORBİT**, **Medicine Reminder**, **Water Tracker**, **Sleep and Alarm**, **Emergency Kit**, **Bill Tracker**, **Budget**, **Buzzly**, **Shopping List**, **Focus Timer**, **Notes** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
+**Lumio** bundles twenty apps in one APK: **Plant Care**, **Recipe Book**, **Car Care**, **Habit Tracker**, **Journal**, **Important Days**, **Unit Converter**, **QR Scanner**, **ORBİT**, **Medicine Reminder**, **Water Tracker**, **Sleep and Alarm**, **Emergency Kit**, **Bill Tracker**, **Budget**, **Buzzly**, **Shopping List**, **Focus Timer**, **Notes** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
 
 **[⬇️ Download Lumio.apk](https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk)** (recommended) · [LumioTam.apk](https://github.com/dragony1905/lumio/releases/latest/download/LumioTam.apk) (Full) · [All releases](https://github.com/dragony1905/lumio/releases/latest) · Android 8.0+ · free · no ads
 
@@ -274,7 +275,7 @@ This module helps you prepare; it does not replace official guidance (AFAD in Tu
 
 | Permission | Why |
 |---|---|
-| Notifications | Medicine, expiry, bill, water, focus, note, journal, habit and car care reminders |
+| Notifications | Medicine, expiry, bill, water, focus, note, journal, habit, car care and plant care reminders |
 | Exact alarms | Medicine reminders at the exact time |
 | Start at boot | Re-arm reminders after a restart |
 | Vibrate | Reminders and Buzzly's custom vibrations |
