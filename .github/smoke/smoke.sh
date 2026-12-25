@@ -42,6 +42,15 @@ for s in $screens; do
   adb shell am force-stop $P
   sleep 2
 done
+# koyu tema: seçili segment yazısı okunuyor mu
+adb shell cmd uimode night yes; sleep 3
+for s in birimset:$P/com.dragony.birimcevirici.ui.SettingsActivity qrset:$P/com.dragony.qrokuyucu.ui.SettingsActivity faturaset:$P/com.dragony.faturatakibi.ui.SettingsActivity; do
+  name=${s%%:*}; comp=${s#*:}
+  adb shell am start -W -n "$comp" >/dev/null 2>&1; sleep 8
+  adb exec-out screencap -p > $OUT/${name}_dark.png
+  adb shell am force-stop $P; sleep 2
+done
+adb shell cmd uimode night no; sleep 2
 # ana ekrandan bir karta dokunma: ilk kart (ORBİT) ve ikinci kart
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 8
 adb exec-out screencap -p > $OUT/launch.png
