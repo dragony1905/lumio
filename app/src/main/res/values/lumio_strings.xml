@@ -114,4 +114,6 @@
     <string name="lumio_mod_odak_subtitle">Pomodoro sessions and focus stats</string>
     <string name="lumio_mod_notlar_title">Notes</string>
     <string name="lumio_mod_notlar_subtitle">Notes, lists and reminder tasks</string>
+    <string name="lumio_mod_uyku_title">Sleep and Alarm</string>
+    <string name="lumio_mod_uyku_subtitle">Alarms, bedtime and sleep log</string>
 </resources>

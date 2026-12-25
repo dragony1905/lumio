@@ -21,6 +21,7 @@ alisveris:$P/com.dragony.alisverislistesi.ui.MainActivity
 odak:$P/com.dragony.odakzamanlayici.ui.MainActivity
 notlar:$P/com.dragony.notlar.ui.MainActivity
 butce:$P/com.dragony.butcetakibi.ui.MainActivity
+uyku:$P/com.dragony.uykualarm.ui.MainActivity
 "
 for t in 0 1 2 3 4; do
   adb shell am start -W -n $P/.ui.HomeActivity --ei lumio_tab $t >/dev/null 2>&1

@@ -109,4 +109,6 @@
     <string name="lumio_mod_odak_subtitle">Pomodoro ve odak istatistikleri</string>
     <string name="lumio_mod_notlar_title">Notlar</string>
     <string name="lumio_mod_notlar_subtitle">Not, liste ve hatırlatmalı görevler</string>
+    <string name="lumio_mod_uyku_title">Uyku ve Alarm</string>
+    <string name="lumio_mod_uyku_subtitle">Alarmlar, yatma saati ve uyku günlüğü</string>
 </resources>

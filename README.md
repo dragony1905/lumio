@@ -21,7 +21,7 @@
   <a href="https://github.com/dragony1905/lumio/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/dragony1905/lumio/build.yml?branch=main&style=flat-square&label=derleme" alt="Derleme durumu"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/Kotlin-Material%203-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin · Material 3">
-  <img src="https://img.shields.io/badge/mod%C3%BCl-11-DB2777?style=flat-square" alt="11 modül">
+  <img src="https://img.shields.io/badge/mod%C3%BCl-12-DB2777?style=flat-square" alt="12 modül">
 </p>
 
 <p align="center">
@@ -53,6 +53,7 @@ Lumio'yu açınca buzlu cam kartlardan oluşan bir ana ekran karşılar. İstedi
 | 📊 **Bütçe Takibi** | Gelir ve giderlerini kaydet, kategorilere aylık limit koy, grafiklerle gör. |
 | ⏱️ **Odak Zamanlayıcı** | Pomodoro oturumları, molalar ve odak istatistikleri. |
 | 📝 **Notlar** | Notlar, kontrol listeleri ve hatırlatmalı görevler. |
+| 🌙 **Uyku ve Alarm** | Alarmlar (kilit ekranında da çalar), yatma saati hatırlatması ve uyku günlüğü. |
 
 ### 🪐 ORBİT
 
@@ -151,7 +152,8 @@ Tema ve dil ayarı **Ayarlar**'dadır ve **bütün modüllerde** aynı anda geç
 | Konum | Sadece Deprem Çantam'da **Konumumu gönder**'e bastığında, mesaja konumunu eklemek için |
 | İnternet | Hesap, ORBİT çevrimiçi (sıralama, arkadaşlar) ve Buzzly acil durum butonu için |
 | Telefon durumu + arama kaydı | Buzzly: arayanın kim olduğunu tanımak için |
-| Tam ekran uyarı | Buzzly acil durum uyarısını ekranda göstermek için |
+| Tam ekran uyarı | Buzzly acil durum uyarısı ve çalan alarmı kilit ekranında göstermek için |
+| Ekranı uyandırma + medya oynatma hizmeti | Uyku ve Alarm: alarm sesini çalmak için |
 | Ses ayarlarını değiştirme + ön plan hizmeti | Ses Yükseltici için |
 | SMS alma — **sadece LumioTam** | Buzzly: SMS gelince kişiye özel titremek için |
 | Bildirim erişimi — **sadece LumioTam** | Buzzly: WhatsApp / Instagram mesajlarında titremek için |
@@ -200,7 +202,7 @@ gradle assembleTamDebug        # LumioTam.apk
 
 <br>
 
-**Lumio** bundles eleven apps in one APK: **ORBİT**, **Medicine Reminder**, **Water Tracker**, **Emergency Kit**, **Bill Tracker**, **Budget**, **Buzzly**, **Shopping List**, **Focus Timer**, **Notes** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
+**Lumio** bundles twelve apps in one APK: **ORBİT**, **Medicine Reminder**, **Water Tracker**, **Sleep and Alarm**, **Emergency Kit**, **Bill Tracker**, **Budget**, **Buzzly**, **Shopping List**, **Focus Timer**, **Notes** and **Sound Booster**. Each one opens from a Liquid Glass home screen, and they all share one theme, one language setting and one account.
 
 **[⬇️ Download Lumio.apk](https://github.com/dragony1905/lumio/releases/latest/download/Lumio.apk)** (recommended) · [LumioTam.apk](https://github.com/dragony1905/lumio/releases/latest/download/LumioTam.apk) (Full) · [All releases](https://github.com/dragony1905/lumio/releases/latest) · Android 8.0+ · free · no ads
 
@@ -271,7 +273,8 @@ This module helps you prepare; it does not replace official guidance (AFAD in Tu
 | Location | Only when you tap **Send my location** in Emergency Kit |
 | Internet | Account, ORBİT online (leaderboard, friends), Buzzly emergency |
 | Phone state + call log | Buzzly: recognize who is calling |
-| Full-screen alert | Buzzly emergency alert |
+| Full-screen alert | Buzzly emergency alert and ringing alarms over the lock screen |
+| Wake lock + media playback service | Sleep and Alarm: play the alarm sound |
 | Modify audio settings + foreground service | Sound Booster |
 | Receive SMS — **LumioTam only** | Buzzly: vibrate for SMS |
 | Notification access — **LumioTam only** | Buzzly: vibrate for WhatsApp / Instagram messages |
