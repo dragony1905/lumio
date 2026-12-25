@@ -13,12 +13,7 @@ import com.dragony.faturatakibi.ui.ThemeManager
 object FaturaModule {
     fun init(app: Application) {
         val ctx: Context = app
-        // Light / dark / pure black / pure white, before any activity is created
-        ThemeManager.applyNightMode(ctx)
-        val lang = Settings.language(ctx)
-        if (lang.isNotBlank()) {
-            AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(lang))
-        }
+        // Lumio: tema ve dil LumioApp'te ana iş parçacığında ayarlanır; bu kısım arka planda çalışır
         Notifier.ensureChannels(ctx)
         Scheduler.schedule(ctx)
     }

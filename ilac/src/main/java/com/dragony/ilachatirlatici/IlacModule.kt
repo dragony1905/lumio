@@ -12,11 +12,7 @@ import com.dragony.ilachatirlatici.data.Settings
 object IlacModule {
     fun init(app: Application) {
         val ctx: Context = app
-        val lang = Settings.language(ctx)
-        if (lang.isNotBlank() && AppCompatDelegate.getApplicationLocales().isEmpty) {
-            AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(lang))
-        }
-        ThemeHelper.applyNightMode(ctx)
+        // Lumio: tema ve dil LumioApp'te ana iş parçacığında ayarlanır; bu kısım arka planda çalışır
         Notifier.createChannels(LocaleHelper.wrap(ctx))
         Scheduler.rescheduleAll(ctx)
     }

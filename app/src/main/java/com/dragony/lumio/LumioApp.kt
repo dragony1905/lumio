@@ -24,18 +24,25 @@ class LumioApp : Application() {
         if (lang.isNotBlank() && AppCompatDelegate.getApplicationLocales().isEmpty) {
             AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(lang))
         }
-        initSafely("ilac") { IlacModule.init(this) }
-        initSafely("deprem") { DepremModule.init(this) }
-        initSafely("fatura") { FaturaModule.init(this) }
-        initSafely("su") { com.dragony.sutakibi.SuModule.init(this) }
+        // Ana iş parçacığında kalması gerekenler: Günlük kilidi ekranlar açılmadan kurulur,
+        // odak zamanlayıcısı açık ekranlara haber verdiği için burada geri yüklenir.
+        initSafely("gunluk-lock") { com.dragony.gunluk.lock.GnlLock.install(this) }
         initSafely("odak") { com.dragony.odakzamanlayici.OdakModule.init(this) }
-        initSafely("notlar") { com.dragony.notlar.NotlarModule.init(this) }
-        initSafely("butce") { com.dragony.butcetakibi.ButceModule.init(this) }
-        initSafely("uyku") { com.dragony.uykualarm.UykuModule.init(this) }
-        initSafely("gunler") { com.dragony.onemligunler.GunModule.init(this) }
-        initSafely("gunluk") { com.dragony.gunluk.GnlModule.init(this) }
-        initSafely("habit") { com.dragony.aliskanliktakibi.HabitModule.init(this) }
-        initSafely("arac") { com.dragony.aracbakim.AracModule.init(this) }
+        // Bildirim kanalları ve hatırlatma alarmları diske dokunur: açılışı yavaşlatmasın diye arka planda
+        val app = this
+        Thread({
+            initSafely("ilac") { IlacModule.init(app) }
+            initSafely("deprem") { DepremModule.init(app) }
+            initSafely("fatura") { FaturaModule.init(app) }
+            initSafely("su") { com.dragony.sutakibi.SuModule.init(app) }
+            initSafely("notlar") { com.dragony.notlar.NotlarModule.init(app) }
+            initSafely("butce") { com.dragony.butcetakibi.ButceModule.init(app) }
+            initSafely("uyku") { com.dragony.uykualarm.UykuModule.init(app) }
+            initSafely("gunler") { com.dragony.onemligunler.GunModule.init(app) }
+            initSafely("gunluk") { com.dragony.gunluk.GnlModule.init(app) }
+            initSafely("habit") { com.dragony.aliskanliktakibi.HabitModule.init(app) }
+            initSafely("arac") { com.dragony.aracbakim.AracModule.init(app) }
+        }, "lumio-init").start()
         // Keep the shared ORBİT account session fresh; runs in the background, errors ignored
         initSafely("account") { LumioAccount.refreshIfNeeded(this) }
     }

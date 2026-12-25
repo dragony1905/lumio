@@ -57,6 +57,9 @@ adb shell cmd uimode night no; sleep 2
 # ana ekrandan bir karta dokunma: ilk kart (ORBİT) ve ikinci kart
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 8
 adb exec-out screencap -p > $OUT/launch.png
+adb shell dumpsys alarm > $OUT/alarms.txt 2>&1 || true
+echo "--- lumio alarmları: $(grep -c 'com.dragony.lumio' $OUT/alarms.txt)" | tee -a $OUT/steps.txt
+adb shell dumpsys notification > $OUT/notif.txt 2>&1 || true
 adb logcat -d -b crash > $OUT/crash.txt
 adb logcat -d '*:E' > $OUT/errors.txt
 adb logcat -d > $OUT/full.txt

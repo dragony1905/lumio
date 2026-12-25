@@ -12,11 +12,7 @@ import com.dragony.depremcantasi.data.Settings
 object DepremModule {
     fun init(app: Application) {
         val ctx: Context = app
-        val lang = Settings.language(ctx)
-        if (lang.isNotBlank() && AppCompatDelegate.getApplicationLocales().isEmpty) {
-            AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(lang))
-        }
-        ThemeHelper.applyNightMode(ctx)
+        // Lumio: tema ve dil LumioApp'te ana iş parçacığında ayarlanır; bu kısım arka planda çalışır
         Notifier.createChannels(LocaleHelper.wrap(ctx))
         Scheduler.schedule(ctx)
     }
