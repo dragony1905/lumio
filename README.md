@@ -275,6 +275,8 @@ This module helps you prepare; it does not replace official guidance (AFAD in Tu
 
 **🎨 Shared theme** (in Settings, applies to every module): System / Light / Dark / Pure black (AMOLED) / Pure white, and 5 accent colors: ocean, teal, lavender, rose, sunset. Inter font, iOS-style controls, Turkish and English.
 
+**💾 Backup:** Settings → Backup saves the data of every app (notes, lists, recipes, reminders, settings) to one `.zip` file in a place you choose. Lumio never uploads it, and your account sign-in is not included. Restore from backup brings everything back on a new phone.
+
 **🔒 Privacy and permissions:** the data of every module stays on your phone. Internet is used only for your account, ORBİT online features, the Buzzly emergency button and Unit Converter exchange rates.
 
 | Permission | Why |
