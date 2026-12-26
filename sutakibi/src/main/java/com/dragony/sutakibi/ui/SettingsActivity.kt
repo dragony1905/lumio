@@ -191,7 +191,16 @@ class SettingsActivity : SuActivity() {
         val goal = group()
         goal.row(R.drawable.su_ic_target, getString(R.string.su_goal), stepper(getString(R.string.su_goal),
             minus = { changeGoal(-1) }, plus = { changeGoal(+1) },
-        ) { SuUnits.format(SuSettings.goal(this), unit()) })
+        ) { SuUnits.format(SuSettings.goal(this), unit()) }) {
+            AmountDialog.show(
+                this, getString(R.string.su_goal), SuSettings.goal(this), getString(R.string.su_save),
+                minMl = SuSettings.GOAL_MIN, maxMl = SuSettings.GOAL_MAX, quickMl = listOf(1500, 2000, 2500, 3000),
+            ) { ml ->
+                SuSettings.setGoal(this, ml)
+                SuStore.goalChanged(this)
+                updateAll()
+            }
+        }
         goal.row(R.drawable.su_ic_scale, getString(R.string.su_weight), stepper(getString(R.string.su_weight),
             minus = {
                 val w = SuSettings.weight(this)
@@ -204,7 +213,7 @@ class SettingsActivity : SuActivity() {
         ) {
             val w = SuSettings.weight(this)
             if (w == 0) getString(R.string.su_weight_unset) else getString(R.string.su_weight_value, w)
-        })
+        }) { askWeight() }
         val suggestionText = label(R.style.Su_Text_Caption)
         val useButton = pill(getString(R.string.su_use_suggestion), primary = true) {
             val s = SuSettings.suggestedGoal(SuSettings.weight(this))
@@ -433,6 +442,18 @@ class SettingsActivity : SuActivity() {
     }
 
     /* ---------------- Actions ---------------- */
+
+    /** Weight is typed in one go, with a few common values to tap. */
+    private fun askWeight() {
+        val w = SuSettings.weight(this)
+        AmountDialog.showWhole(
+            this, getString(R.string.su_weight), if (w > 0) w else null, "kg",
+            SuSettings.WEIGHT_MIN, SuSettings.WEIGHT_MAX, listOf(50, 60, 70, 80), getString(R.string.su_save),
+        ) { kg ->
+            SuSettings.setWeight(this, kg)
+            updateAll()
+        }
+    }
 
     private fun changeGoal(direction: Int) {
         val unit = SuSettings.unit(this)

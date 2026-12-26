@@ -24,15 +24,69 @@ import com.google.android.material.color.MaterialColors
  */
 object AmountDialog {
 
+    /** An amount of water in the current unit, between one sip and the largest glass (or the goal range). */
     fun show(
         activity: Activity,
         title: String,
         initialMl: Int?,
         confirmLabel: String,
+        minMl: Int = SuSettings.GLASS_MIN,
+        maxMl: Int = SuSettings.GLASS_MAX,
+        quickMl: List<Int> = SuSettings.glasses(activity),
+        onDone: (Int) -> Unit,
+    ) {
+        val unit = SuSettings.unit(activity)
+        showNumber(
+            activity = activity,
+            title = title,
+            initialText = initialMl?.let { SuUnits.plain(it, unit) },
+            suffix = SuUnits.label(unit),
+            quick = quickMl.map { SuUnits.format(it, unit) to SuUnits.plain(it, unit) },
+            decimal = unit == "oz",
+            parse = { text -> SuUnits.parse(text, unit)?.takeIf { it in minMl..maxMl } },
+            errorText = activity.getString(R.string.su_invalid_amount, SuUnits.format(minMl, unit), SuUnits.format(maxMl, unit)),
+            confirmLabel = confirmLabel,
+            onDone = onDone,
+        )
+    }
+
+    /** A typed whole number such as body weight. */
+    fun showWhole(
+        activity: Activity,
+        title: String,
+        initial: Int?,
+        suffix: String,
+        min: Int,
+        max: Int,
+        quick: List<Int>,
+        confirmLabel: String,
+        onDone: (Int) -> Unit,
+    ) = showNumber(
+        activity = activity,
+        title = title,
+        initialText = initial?.toString(),
+        suffix = suffix,
+        quick = quick.map { "$it $suffix" to it.toString() },
+        decimal = false,
+        parse = { text -> text.trim().toIntOrNull()?.takeIf { it in min..max } },
+        errorText = activity.getString(R.string.su_invalid_amount, "$min $suffix", "$max $suffix"),
+        confirmLabel = confirmLabel,
+        onDone = onDone,
+    )
+
+    private fun showNumber(
+        activity: Activity,
+        title: String,
+        initialText: String?,
+        suffix: String,
+        quick: List<Pair<String, String>>,
+        decimal: Boolean,
+        parse: (String) -> Int?,
+        errorText: String,
+        confirmLabel: String,
         onDone: (Int) -> Unit,
     ) {
         val ctx = activity
-        val unit = SuSettings.unit(ctx)
         val dialog = Dialog(activity, R.style.Su_Dialog)
 
         val card = ctx.vertical {
@@ -42,36 +96,36 @@ object AmountDialog {
         card.addView(ctx.label(R.style.Su_Text_Title, title), lp(MATCH, WRAP))
 
         val field = EditText(ctx).apply {
-            inputType = InputType.TYPE_CLASS_NUMBER or InputType.TYPE_NUMBER_FLAG_DECIMAL
+            inputType = InputType.TYPE_CLASS_NUMBER or (if (decimal) InputType.TYPE_NUMBER_FLAG_DECIMAL else 0)
             imeOptions = EditorInfo.IME_ACTION_DONE
             typeface = ctx.interFont(R.font.inter_bold)
             textSize = 30f
             gravity = Gravity.CENTER
             setTextColor(ctx.attrColor(R.attr.su_textPrimary, Color.BLACK))
             setHintTextColor(ctx.attrColor(R.attr.su_textMuted, Color.GRAY))
-            hint = ctx.getString(R.string.su_amount_hint)
+            hint = "0"
             background = SuGlass.trackPill(ctx, 20f)
             setPadding(ctx.dp(16), ctx.dp(14), ctx.dp(16), ctx.dp(14))
             isSingleLine = true
-            if (initialMl != null) {
-                setText(SuUnits.plain(initialMl, unit))
-                setSelection(text.length)
+            if (initialText != null) {
+                setText(initialText)
+                selectAll()
             }
         }
         val fieldRow = ctx.horizontal {
             addView(field, lp(0, WRAP) { weight = 1f })
-            addView(ctx.label(R.style.Su_Text_Title, SuUnits.label(unit)).apply {
+            addView(ctx.label(R.style.Su_Text_Title, suffix).apply {
                 setTextColor(ctx.attrColor(R.attr.su_textMuted, Color.GRAY))
             }, lp(WRAP, WRAP) { marginStart = ctx.dp(12) })
         }
         card.addView(fieldRow, lp(MATCH, WRAP) { topMargin = ctx.dp(16) })
 
-        // Quick fills with the saved glass sizes
+        // Quick fills
         val chips = ctx.horizontal { gravity = Gravity.CENTER }
-        SuSettings.glasses(ctx).forEachIndexed { i, ml ->
+        quick.forEachIndexed { i, (labelText, fill) ->
             chips.addView(
-                ctx.pill(SuUnits.format(ml, unit), primary = false) {
-                    field.setText(SuUnits.plain(ml, unit))
+                ctx.pill(labelText, primary = false) {
+                    field.setText(fill)
                     field.setSelection(field.text.length)
                 }.apply { setPadding(ctx.dp(8), ctx.dp(6), ctx.dp(8), ctx.dp(6)) },
                 lp(0, WRAP) {
@@ -80,7 +134,7 @@ object AmountDialog {
                 },
             )
         }
-        card.addView(chips, lp(MATCH, WRAP) { topMargin = ctx.dp(12) })
+        if (quick.isNotEmpty()) card.addView(chips, lp(MATCH, WRAP) { topMargin = ctx.dp(12) })
 
         val error = ctx.label(R.style.Su_Text_Caption).apply {
             setTextColor(0xFFE11D48.toInt())
@@ -89,19 +143,15 @@ object AmountDialog {
         card.addView(error, lp(MATCH, WRAP) { topMargin = ctx.dp(8) })
 
         fun submit() {
-            val ml = SuUnits.parse(field.text.toString(), unit)
-            if (ml == null || ml < SuSettings.GLASS_MIN || ml > SuSettings.GLASS_MAX) {
-                error.text = ctx.getString(
-                    R.string.su_invalid_amount,
-                    SuUnits.format(SuSettings.GLASS_MIN, unit),
-                    SuUnits.format(SuSettings.GLASS_MAX, unit),
-                )
+            val value = parse(field.text.toString())
+            if (value == null) {
+                error.text = errorText
                 error.visibility = android.view.View.VISIBLE
                 field.performHapticFeedback(android.view.HapticFeedbackConstants.REJECT)
                 return
             }
             dialog.dismiss()
-            onDone(ml)
+            onDone(value)
         }
 
         field.setOnEditorActionListener { _, action, _ ->
