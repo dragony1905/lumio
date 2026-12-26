@@ -1,0 +1,15 @@
+[yedek] ekran 320 x 640
+[yedek] dokunuldu: ^(Back up all apps|Tüm uygulamaları yedekle)$ 92 254
+[yedek] dokunuldu: ^(SAVE|Save|KAYDET|Kaydet)$ 262 616
+[yedek] yedek dosyası: lumio-yedek-2026-12-26.zip
+-rw-rw---- 1 u0_a178 media_rw 7128 2026-12-26 00:54 /sdcard/Download/lumio-yedek-2026-12-26.zip
+      108  2026-12-26 00:54   shared_prefs/qr_settings.xml
+      113  2026-12-26 00:54   shared_prefs/tarif_prefs.xml
+     6178  2026-12-26 00:54   files/tarif_recipes.json
+---------                     -------
+    13229                     18 files
+[yedek] dokunuldu: ^(Restore from backup|Yedekten geri yükle)$ 109 317
+[yedek] dokunuldu: lumio-yed 109 381
+[yedek] dokunuldu: ^(Restore|Geri yükle)$ 217 407
+[yedek] süreç önce=8409 sonra=8844
+    topResumedActivity=ActivityRecord{5d9f030 u0 com.dragony.lumio/.ui.HomeActivity t35}

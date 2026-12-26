@@ -1,0 +1,208 @@
+=== home (com.dragony.lumio/.ui.HomeActivity)
+Starting: Intent { cmp=com.dragony.lumio/.ui.HomeActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/.ui.HomeActivity
+TotalTime: 2380
+WaitTime: 2383
+Complete
+    topResumedActivity=ActivityRecord{18f4b55 u0 com.dragony.lumio/.ui.HomeActivity t9}
+=== settings (com.dragony.lumio/.ui.SettingsActivity)
+Starting: Intent { cmp=com.dragony.lumio/.ui.SettingsActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/.ui.SettingsActivity
+TotalTime: 1852
+WaitTime: 1856
+Complete
+    topResumedActivity=ActivityRecord{4831cc6 u0 com.dragony.lumio/.ui.SettingsActivity t10}
+=== account (com.dragony.lumio/.ui.AccountActivity)
+Starting: Intent { cmp=com.dragony.lumio/.ui.AccountActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/.ui.AccountActivity
+TotalTime: 1877
+WaitTime: 1885
+Complete
+    topResumedActivity=ActivityRecord{1ca7434 u0 com.dragony.lumio/.ui.AccountActivity t11}
+=== orbit (com.dragony.lumio/com.orbit.game.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.orbit.game.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.orbit.game.MainActivity
+TotalTime: 2163
+WaitTime: 2167
+Complete
+    topResumedActivity=ActivityRecord{a093d19 u0 com.dragony.lumio/com.orbit.game.MainActivity t12}
+=== ilac (com.dragony.lumio/com.dragony.ilachatirlatici.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.ilachatirlatici.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.ilachatirlatici.ui.MainActivity
+TotalTime: 1204
+WaitTime: 1208
+Complete
+    topResumedActivity=ActivityRecord{58d3ec2 u0 com.dragony.lumio/com.dragony.ilachatirlatici.ui.MainActivity t13}
+=== deprem (com.dragony.lumio/com.dragony.depremcantasi.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.depremcantasi.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.depremcantasi.ui.MainActivity
+TotalTime: 1568
+WaitTime: 1574
+Complete
+    topResumedActivity=ActivityRecord{d92d2c1 u0 com.dragony.lumio/com.dragony.depremcantasi.ui.MainActivity t14}
+=== fatura (com.dragony.lumio/com.dragony.faturatakibi.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.faturatakibi.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.faturatakibi.ui.MainActivity
+TotalTime: 1517
+WaitTime: 1520
+Complete
+    topResumedActivity=ActivityRecord{b2fc7cc u0 com.dragony.lumio/com.dragony.faturatakibi.ui.MainActivity t15}
+=== buzzly (com.dragony.lumio/com.cagri.titresim.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.cagri.titresim.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.cagri.titresim.MainActivity
+TotalTime: 1324
+WaitTime: 1327
+Complete
+    topResumedActivity=ActivityRecord{35e6308 u0 com.dragony.lumio/com.cagri.titresim.MainActivity t16}
+=== booster (com.dragony.lumio/com.dragony.sesyukseltici.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.sesyukseltici.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.sesyukseltici.MainActivity
+TotalTime: 1398
+WaitTime: 1400
+Complete
+    topResumedActivity=ActivityRecord{7f28f96 u0 com.dragony.lumio/com.dragony.sesyukseltici.MainActivity t17}
+=== su (com.dragony.lumio/com.dragony.sutakibi.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.sutakibi.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.sutakibi.ui.MainActivity
+TotalTime: 1515
+WaitTime: 1517
+Complete
+    topResumedActivity=ActivityRecord{cf70ff1 u0 com.dragony.lumio/com.dragony.sutakibi.ui.MainActivity t18}
+=== alisveris (com.dragony.lumio/com.dragony.alisverislistesi.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.alisverislistesi.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.alisverislistesi.ui.MainActivity
+TotalTime: 1049
+WaitTime: 1051
+Complete
+    topResumedActivity=ActivityRecord{c82f8db u0 com.dragony.lumio/com.dragony.alisverislistesi.ui.MainActivity t19}
+=== odak (com.dragony.lumio/com.dragony.odakzamanlayici.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.odakzamanlayici.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.odakzamanlayici.ui.MainActivity
+TotalTime: 1534
+WaitTime: 1536
+Complete
+    topResumedActivity=ActivityRecord{7b21fba u0 com.dragony.lumio/com.dragony.odakzamanlayici.ui.MainActivity t20}
+=== notlar (com.dragony.lumio/com.dragony.notlar.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.notlar.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.notlar.ui.MainActivity
+TotalTime: 1428
+WaitTime: 1449
+Complete
+    topResumedActivity=ActivityRecord{2a462f9 u0 com.dragony.lumio/com.dragony.notlar.ui.MainActivity t21}
+=== butce (com.dragony.lumio/com.dragony.butcetakibi.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.butcetakibi.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.butcetakibi.ui.MainActivity
+TotalTime: 1636
+WaitTime: 1660
+Complete
+    topResumedActivity=ActivityRecord{f5bdf40 u0 com.dragony.lumio/com.dragony.butcetakibi.ui.MainActivity t22}
+=== uyku (com.dragony.lumio/com.dragony.uykualarm.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.uykualarm.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.uykualarm.ui.MainActivity
+TotalTime: 1284
+WaitTime: 1292
+Complete
+    topResumedActivity=ActivityRecord{add25b7 u0 com.dragony.lumio/com.dragony.uykualarm.ui.MainActivity t23}
+=== gunler (com.dragony.lumio/com.dragony.onemligunler.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.onemligunler.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.onemligunler.ui.MainActivity
+TotalTime: 1264
+WaitTime: 1271
+Complete
+    topResumedActivity=ActivityRecord{df66212 u0 com.dragony.lumio/com.dragony.onemligunler.ui.MainActivity t24}
+=== birim (com.dragony.lumio/com.dragony.birimcevirici.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.birimcevirici.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.birimcevirici.ui.MainActivity
+TotalTime: 1616
+WaitTime: 1619
+Complete
+    topResumedActivity=ActivityRecord{194ba97 u0 com.dragony.lumio/com.dragony.birimcevirici.ui.MainActivity t25}
+=== qr (com.dragony.lumio/com.dragony.qrokuyucu.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.qrokuyucu.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.qrokuyucu.ui.MainActivity
+TotalTime: 1559
+WaitTime: 1584
+Complete
+    topResumedActivity=ActivityRecord{5cdf719 u0 com.dragony.lumio/com.dragony.qrokuyucu.ui.MainActivity t26}
+=== gunluk (com.dragony.lumio/com.dragony.gunluk.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.gunluk.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.gunluk.ui.MainActivity
+TotalTime: 1525
+WaitTime: 1529
+Complete
+    topResumedActivity=ActivityRecord{2940ced u0 com.dragony.lumio/com.dragony.gunluk.ui.MainActivity t27}
+=== habit (com.dragony.lumio/com.dragony.aliskanliktakibi.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.aliskanliktakibi.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.aliskanliktakibi.ui.MainActivity
+TotalTime: 1511
+WaitTime: 1512
+Complete
+    topResumedActivity=ActivityRecord{b02e692 u0 com.dragony.lumio/com.dragony.aliskanliktakibi.ui.MainActivity t28}
+=== arac (com.dragony.lumio/com.dragony.aracbakim.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.aracbakim.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.aracbakim.ui.MainActivity
+TotalTime: 1404
+WaitTime: 1418
+Complete
+    topResumedActivity=ActivityRecord{6776133 u0 com.dragony.lumio/com.dragony.aracbakim.ui.MainActivity t29}
+=== tarif (com.dragony.lumio/com.dragony.tarifdefteri.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.tarifdefteri.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.tarifdefteri.ui.MainActivity
+TotalTime: 1562
+WaitTime: 1593
+Complete
+    topResumedActivity=ActivityRecord{ad8ca25 u0 com.dragony.lumio/com.dragony.tarifdefteri.ui.MainActivity t30}
+=== bitki (com.dragony.lumio/com.dragony.bitkibakimi.ui.MainActivity)
+Starting: Intent { cmp=com.dragony.lumio/com.dragony.bitkibakimi.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.lumio/com.dragony.bitkibakimi.ui.MainActivity
+TotalTime: 1454
+WaitTime: 1458
+Complete
+    topResumedActivity=ActivityRecord{344ebfc u0 com.dragony.lumio/com.dragony.bitkibakimi.ui.MainActivity t31}
+--- lumio alarmları: 8
